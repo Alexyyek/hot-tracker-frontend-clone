@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-11-26",
       "title": "AI日报",
-      "mainLine": "今日筛出 12 条 AI 技术信号，优先看 「Quoting Jack Despain Zhou」、「Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「Quoting Jack Despain Zhou」、「The New York Times warns photographers not to update Photoshop over AI features」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Jack Despain Zhou",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：The New York Times warns photographers not to update Photoshop over AI features"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：The New York Times warns photographers not to update Photoshop over AI features",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
       ],
       "watchItems": [
         "跟进：Quoting Jack Despain Zhou",
-        "跟进：Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks",
         "跟进：The New York Times warns photographers not to update Photoshop over AI features",
         "跟进：Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-        "跟进：Quoting Scott Aaronson"
+        "跟进：How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+        "跟进：Where scientists draw the line on AI agents"
       ],
       "sections": [
         {
@@ -31,16 +31,6 @@
                 "local_be855d917ea3924c393be4f4"
               ],
               "confidence": 86
-            },
-            {
-              "title": "Quoting Scott Aaronson",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwen…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_c9586a38dd568f68c5e54d1c"
-              ],
-              "confidence": 78
             },
             {
               "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
@@ -65,18 +55,23 @@
           ]
         },
         {
-          "title": "Agent 与研发提效",
+          "title": "行业与公司",
           "items": [
             {
-              "title": "Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Microsoft has published the technical architecture of ARTEX, an AI framework in wide use since July 2026 that runs cyberattacks with specialized agents and almost no human involvement. State-backed groups from China and…",
+              "title": "The New York Times warns photographers not to update Photoshop over AI features",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News.I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly …",
               "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_41f48f4cd0bf4981b14941a5"
+                "local_bc5101c09bf499f7cf5bfb49"
               ],
-              "confidence": 78
-            },
+              "confidence": 74
+            }
+          ]
+        },
+        {
+          "title": "Agent 与研发提效",
+          "items": [
             {
               "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
               "summary": "来自Hugging Face的本地采集条目。",
@@ -116,31 +111,24 @@
                 "local_312a2d8f5b58205043b343ae"
               ],
               "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
+            },
             {
-              "title": "The New York Times warns photographers not to update Photoshop over AI features",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News.I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly …",
+              "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+              "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the v…",
               "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_bc5101c09bf499f7cf5bfb49"
+                "local_cc87e9d81b4ca6728a0771aa"
               ],
-              "confidence": 74
+              "confidence": 92
             }
           ]
         }
       ],
       "referencedFeedItemIds": [
         "local_be855d917ea3924c393be4f4",
-        "local_41f48f4cd0bf4981b14941a5",
         "local_bc5101c09bf499f7cf5bfb49",
         "local_0fb5073737394762c82d4ce6",
-        "local_c9586a38dd568f68c5e54d1c",
         "local_cef6a8931303362de7843536",
         "local_9b42734684497066dbf700a7",
         "local_0210693fd9f6750efba24dbd",
@@ -149,7 +137,7 @@
         "local_7e133790ee1711c5a6c147fc",
         "local_7ee37ea108c52db17eb70292"
       ],
-      "generatedAt": "2026-11-28T10:23:45.532Z",
+      "generatedAt": "2026-11-28T18:33:44.029Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -187,13 +175,13 @@
       "referencedFeedItemIds": [
         "local_cef6a8931303362de7843536"
       ],
-      "generatedAt": "2026-11-28T10:23:45.532Z",
+      "generatedAt": "2026-11-28T18:33:44.029Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-11-28T10:23:45.532Z",
+  "generatedAt": "2026-11-28T18:33:44.029Z",
   "collectorName": "local-source-collector"
 }
