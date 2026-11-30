@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-11-27",
       "title": "AI日报",
-      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「datasette-mcp 0.4」、「LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「datasette-mcp 0.4」、「Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：datasette-mcp 0.4",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：All You Need Is Yiji: A Grand Unified Theory of Ontological Lag"
       ],
       "watchItems": [
         "跟进：datasette-mcp 0.4",
-        "跟进：LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-        "跟进：Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-        "跟进：BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-        "跟进：Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries"
+        "跟进：Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+        "跟进：All You Need Is Yiji: A Grand Unified Theory of Ontological Lag",
+        "跟进：PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics",
+        "跟进：BlenderFaceBench: Evaluating Multimodal Coding Agents on Interactive Fine-Grained 3D Head Reconstruction"
       ],
       "sections": [
         {
@@ -33,52 +33,42 @@
               "confidence": 74
             },
             {
-              "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-              "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word…",
+              "title": "Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+              "summary": "Large language model (LLM) agents have become capable of discovering and exploiting vulnerabilities in real-world software with limited human intervention. This widens an asymmetry that already favors attackers, who need a single overlooked vulnerability, whereas defenders must …",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_4e2af35267ae7500fe5be0e3"
+                "local_d5d3e5302543d718b8ef6785"
               ],
               "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-              "summary": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view. The target layout specifies where the object sho…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_c4f245168058338da7cc193c"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-              "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural l…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_0dddaf7cfe11ceec49b5e33f"
-              ],
-              "confidence": 78
             },
             {
-              "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-              "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain …",
+              "title": "All You Need Is Yiji: A Grand Unified Theory of Ontological Lag",
+              "summary": "Large language models and coding agents are transforming how intellectual work is produced, evaluated, and paid for. However, existing theories of professional obsolescence rely on complex economic or sociological models involving labor markets, institutions, and technology diff…",
               "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_f8bf5dee711d7d40591a677e"
+                "local_6d9037438c32d27f677c89ab"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics",
+              "summary": "Coding agents can turn text briefs into playable games whose initial builds often lack content depth and visual polish. A fixed rubric can miss opportunities for improvement that emerge as a game changes, and short gameplay recordings can omit the states needed to verify an impr…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_1faa99c97fb1d31a20e8e32f"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "BlenderFaceBench: Evaluating Multimodal Coding Agents on Interactive Fine-Grained 3D Head Reconstruction",
+              "summary": "We introduce BlenderFaceBench, an interactive benchmark for evaluating the fine-grained 3D geometry reconstruction capabilities of multimodal coding agents. The benchmark contains 130 canonicalized heads across four data domains: ICT, FaceScape public, FLAME, and MPFB. Given a s…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_8e280f75fc9e3dc605356697"
               ],
               "confidence": 92
             }
@@ -87,12 +77,12 @@
       ],
       "referencedFeedItemIds": [
         "local_c6dd4ba24b0da527fe25eaf9",
-        "local_c4f245168058338da7cc193c",
-        "local_0dddaf7cfe11ceec49b5e33f",
-        "local_f8bf5dee711d7d40591a677e",
-        "local_4e2af35267ae7500fe5be0e3"
+        "local_d5d3e5302543d718b8ef6785",
+        "local_6d9037438c32d27f677c89ab",
+        "local_1faa99c97fb1d31a20e8e32f",
+        "local_8e280f75fc9e3dc605356697"
       ],
-      "generatedAt": "2026-11-29T22:59:33.676Z",
+      "generatedAt": "2026-11-30T04:16:39.993Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -103,18 +93,18 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-11-27",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「datasette-mcp 0.4」、「LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「datasette-mcp 0.4」、「Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：datasette-mcp 0.4",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：All You Need Is Yiji: A Grand Unified Theory of Ontological Lag"
       ],
       "watchItems": [
         "跟进：datasette-mcp 0.4",
-        "跟进：LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-        "跟进：Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-        "跟进：BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-        "跟进：Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries"
+        "跟进：Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+        "跟进：All You Need Is Yiji: A Grand Unified Theory of Ontological Lag",
+        "跟进：PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics",
+        "跟进：BlenderFaceBench: Evaluating Multimodal Coding Agents on Interactive Fine-Grained 3D Head Reconstruction"
       ],
       "sections": [
         {
@@ -131,52 +121,42 @@
               "confidence": 74
             },
             {
-              "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-              "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word…",
+              "title": "Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+              "summary": "Large language model (LLM) agents have become capable of discovering and exploiting vulnerabilities in real-world software with limited human intervention. This widens an asymmetry that already favors attackers, who need a single overlooked vulnerability, whereas defenders must …",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_4e2af35267ae7500fe5be0e3"
+                "local_d5d3e5302543d718b8ef6785"
               ],
               "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-              "summary": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view. The target layout specifies where the object sho…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_c4f245168058338da7cc193c"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-              "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural l…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_0dddaf7cfe11ceec49b5e33f"
-              ],
-              "confidence": 78
             },
             {
-              "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-              "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain …",
+              "title": "All You Need Is Yiji: A Grand Unified Theory of Ontological Lag",
+              "summary": "Large language models and coding agents are transforming how intellectual work is produced, evaluated, and paid for. However, existing theories of professional obsolescence rely on complex economic or sociological models involving labor markets, institutions, and technology diff…",
               "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_f8bf5dee711d7d40591a677e"
+                "local_6d9037438c32d27f677c89ab"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics",
+              "summary": "Coding agents can turn text briefs into playable games whose initial builds often lack content depth and visual polish. A fixed rubric can miss opportunities for improvement that emerge as a game changes, and short gameplay recordings can omit the states needed to verify an impr…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_1faa99c97fb1d31a20e8e32f"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "BlenderFaceBench: Evaluating Multimodal Coding Agents on Interactive Fine-Grained 3D Head Reconstruction",
+              "summary": "We introduce BlenderFaceBench, an interactive benchmark for evaluating the fine-grained 3D geometry reconstruction capabilities of multimodal coding agents. The benchmark contains 130 canonicalized heads across four data domains: ICT, FaceScape public, FLAME, and MPFB. Given a s…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_8e280f75fc9e3dc605356697"
               ],
               "confidence": 92
             }
@@ -185,18 +165,18 @@
       ],
       "referencedFeedItemIds": [
         "local_c6dd4ba24b0da527fe25eaf9",
-        "local_c4f245168058338da7cc193c",
-        "local_0dddaf7cfe11ceec49b5e33f",
-        "local_f8bf5dee711d7d40591a677e",
-        "local_4e2af35267ae7500fe5be0e3"
+        "local_d5d3e5302543d718b8ef6785",
+        "local_6d9037438c32d27f677c89ab",
+        "local_1faa99c97fb1d31a20e8e32f",
+        "local_8e280f75fc9e3dc605356697"
       ],
-      "generatedAt": "2026-11-29T22:59:33.676Z",
+      "generatedAt": "2026-11-30T04:16:39.993Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-11-29T22:59:33.676Z",
+  "generatedAt": "2026-11-30T04:16:39.993Z",
   "collectorName": "local-source-collector"
 }

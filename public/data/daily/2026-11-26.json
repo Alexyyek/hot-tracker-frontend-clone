@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-11-26",
       "title": "AI日报",
-      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「Quoting Jack Despain Zhou」、「The New York Times warns photographers not to update Photoshop over AI features」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「Quoting Jack Despain Zhou」、「Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Jack Despain Zhou",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：The New York Times warns photographers not to update Photoshop over AI features",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling"
       ],
       "watchItems": [
         "跟进：Quoting Jack Despain Zhou",
-        "跟进：The New York Times warns photographers not to update Photoshop over AI features",
         "跟进：Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
         "跟进：How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
-        "跟进：Where scientists draw the line on AI agents"
+        "跟进：Where scientists draw the line on AI agents",
+        "跟进：Verifiable Social Reasoning for LLM Assistants"
       ],
       "sections": [
         {
@@ -55,21 +55,6 @@
           ]
         },
         {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "The New York Times warns photographers not to update Photoshop over AI features",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News.I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly …",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_bc5101c09bf499f7cf5bfb49"
-              ],
-              "confidence": 74
-            }
-          ]
-        },
-        {
           "title": "Agent 与研发提效",
           "items": [
             {
@@ -91,53 +76,18 @@
                 "local_9b42734684497066dbf700a7"
               ],
               "confidence": 70
-            },
-            {
-              "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
-              "summary": "Agent patches are larger than developers', which is widely read as over-editing. But patch size does not say whether the extra edits are needed, what they are, or where they come from. We introduce Delta Residue Attribution (DRA), which replays agent trajectories, traces every b…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_0210693fd9f6750efba24dbd"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
-              "summary": "Real-to-simulation transfer, which builds simulations from real-world observations, has long been studied in research and industry. Recently, coding agents have become capable of generating simulation programs from video recordings, and several benchmarks have been proposed to e…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_312a2d8f5b58205043b343ae"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-              "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the v…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_cc87e9d81b4ca6728a0771aa"
-              ],
-              "confidence": 92
             }
           ]
         }
       ],
       "referencedFeedItemIds": [
         "local_be855d917ea3924c393be4f4",
-        "local_bc5101c09bf499f7cf5bfb49",
         "local_0fb5073737394762c82d4ce6",
         "local_cef6a8931303362de7843536",
         "local_9b42734684497066dbf700a7",
-        "local_0210693fd9f6750efba24dbd",
-        "local_312a2d8f5b58205043b343ae",
-        "local_cc87e9d81b4ca6728a0771aa",
-        "local_7e133790ee1711c5a6c147fc",
         "local_7ee37ea108c52db17eb70292"
       ],
-      "generatedAt": "2026-11-29T22:59:33.683Z",
+      "generatedAt": "2026-11-30T04:16:40.004Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -175,13 +125,13 @@
       "referencedFeedItemIds": [
         "local_cef6a8931303362de7843536"
       ],
-      "generatedAt": "2026-11-29T22:59:33.684Z",
+      "generatedAt": "2026-11-30T04:16:40.004Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-11-29T22:59:33.684Z",
+  "generatedAt": "2026-11-30T04:16:40.004Z",
   "collectorName": "local-source-collector"
 }
