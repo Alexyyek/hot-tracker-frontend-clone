@@ -5,7 +5,7 @@
       "topicId": "ai",
       "reportDate": "2026-11-30",
       "title": "AI日报",
-      "mainLine": "今日筛出 8 条 AI 技术信号，优先看 「Predicting Alignment Generalization with Value Representations」、「Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「Predicting Alignment Generalization with Value Representations」、「Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Predicting Alignment Generalization with Value Representations",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
@@ -15,8 +15,8 @@
         "跟进：Predicting Alignment Generalization with Value Representations",
         "跟进：Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
         "跟进：Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
-        "跟进：FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
-        "跟进：Iris Content Guard: Conversation Review at Scale"
+        "跟进：InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+        "跟进：ClayBench: Evaluating Text-to-Clay-to-Video Generation"
       ],
       "sections": [
         {
@@ -33,12 +33,12 @@
               "confidence": 92
             },
             {
-              "title": "Iris Content Guard: Conversation Review at Scale",
-              "summary": "Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over large volumes of logs. We introduce Iris Content Guard (ICG), an open-weight saf…",
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
               "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_d0b49778949c63a589977daa"
+                "local_102873f6dbf4fdc7c5856b06"
               ],
               "confidence": 92
             }
@@ -73,42 +73,52 @@
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
-              "summary": "Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware agents gain little: across three VDMs and two benchmarks, the best o…",
+              "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+              "summary": "Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within or across fields to propose new explanations or mechanisms for solving problems. …",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_2c99bd76e14995c059f53947"
+                "local_6e77ce4a6d33bdb3355a9d50"
               ],
               "confidence": 92
             },
             {
-              "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
-              "summary": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. Howev…",
+              "title": "ClayBench: Evaluating Text-to-Clay-to-Video Generation",
+              "summary": "Video generation models synthesize photorealistic shots, yet their 4D geometry frequently deviates from complex instructions governing subject staging, occlusion order, camera motion, and event timing. A two-stage code-then-paint pipeline addresses this gap: a coding agent first…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_e1ab45a633e8194feee94529"
+                "local_e608db67a225e728c51cbe4f"
               ],
               "confidence": 92
             },
             {
-              "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
-              "summary": "Agentic long-video understanding requires an agent to locate sparse, temporally distributed evidence to answer complex questions. Despite advances, existing video agents commonly rely on text-centric, flat memories and select actions myopically, without evaluating whether an act…",
+              "title": "One Policy, Four Interception Points: Differential Testing of Agent Governance",
+              "summary": "Governance layers for AI agents decide, before an agent's action runs, whether it may run, and record why. They can sit at four interception points: inside the agent's process (through a software development kit, SDK), in front of a Model Context Protocol (MCP) server, on the ne…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_4c8c94ed262824a619748968"
+                "local_00ce38325fe6a598998b9b46"
               ],
               "confidence": 92
             },
             {
-              "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back i…",
+              "title": "Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models",
+              "summary": "Generative models have shown promise in constructing interactive world. However, these worlds can appear visually plausible and exhibit desired outcomes without faithfully modeling the underlying physical interactions that produce them. This gap between visual plausibility and s…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_5e5baa96153ef90aae4a3539"
+                "local_8874b69d8be8495563e59ee1"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Netomi unlocks the agentic web for the enterprise",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_62794fb6a6422cf6de030c02"
               ],
               "confidence": 92
             }
@@ -119,13 +129,15 @@
         "local_5dadcfec8b3b87b7df5b6481",
         "local_7a6574014e439d9d09933f2f",
         "local_e11f25d43885607c8c67884c",
-        "local_2c99bd76e14995c059f53947",
-        "local_d0b49778949c63a589977daa",
-        "local_e1ab45a633e8194feee94529",
-        "local_4c8c94ed262824a619748968",
+        "local_6e77ce4a6d33bdb3355a9d50",
+        "local_e608db67a225e728c51cbe4f",
+        "local_00ce38325fe6a598998b9b46",
+        "local_8874b69d8be8495563e59ee1",
+        "local_62794fb6a6422cf6de030c02",
+        "local_102873f6dbf4fdc7c5856b06",
         "local_5e5baa96153ef90aae4a3539"
       ],
-      "generatedAt": "2026-11-30T16:14:55.114Z",
+      "generatedAt": "2026-12-01T06:58:47.411Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -136,110 +148,24 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-11-30",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 8 条 AI 技术信号，优先看 「Predicting Alignment Generalization with Value Representations」、「Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 1 条 AI 技术信号，优先看 「Netomi unlocks the agentic web for the enterprise」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Predicting Alignment Generalization with Value Representations",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Netomi unlocks the agentic web for the enterprise"
       ],
       "watchItems": [
-        "跟进：Predicting Alignment Generalization with Value Representations",
-        "跟进：Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-        "跟进：Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
-        "跟进：FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
-        "跟进：Iris Content Guard: Conversation Review at Scale"
+        "跟进：Netomi unlocks the agentic web for the enterprise"
       ],
       "sections": [
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "Predicting Alignment Generalization with Value Representations",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：We generally want our AI assistants to be helpful, honest, and harmless - but when we train models in this way, what kinds of unexpected side effects might emerge, and what could go wrong? With LLM usage becoming increa…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_5dadcfec8b3b87b7df5b6481"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Iris Content Guard: Conversation Review at Scale",
-              "summary": "Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over large volumes of logs. We introduce Iris Content Guard (ICG), an open-weight saf…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_d0b49778949c63a589977daa"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that w…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_7a6574014e439d9d09933f2f"
-              ],
-              "confidence": 78
-            },
-            {
-              "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza. The committee didn't rely on AI detection tools like Pangram to re…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_e11f25d43885607c8c67884c"
-              ],
-              "confidence": 82
-            }
-          ]
-        },
         {
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
-              "summary": "Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware agents gain little: across three VDMs and two benchmarks, the best o…",
+              "title": "Netomi unlocks the agentic web for the enterprise",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_2c99bd76e14995c059f53947"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
-              "summary": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. Howev…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_e1ab45a633e8194feee94529"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
-              "summary": "Agentic long-video understanding requires an agent to locate sparse, temporally distributed evidence to answer complex questions. Despite advances, existing video agents commonly rely on text-centric, flat memories and select actions myopically, without evaluating whether an act…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_4c8c94ed262824a619748968"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back i…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_5e5baa96153ef90aae4a3539"
+                "local_62794fb6a6422cf6de030c02"
               ],
               "confidence": 92
             }
@@ -247,22 +173,15 @@
         }
       ],
       "referencedFeedItemIds": [
-        "local_5dadcfec8b3b87b7df5b6481",
-        "local_7a6574014e439d9d09933f2f",
-        "local_e11f25d43885607c8c67884c",
-        "local_2c99bd76e14995c059f53947",
-        "local_d0b49778949c63a589977daa",
-        "local_e1ab45a633e8194feee94529",
-        "local_4c8c94ed262824a619748968",
-        "local_5e5baa96153ef90aae4a3539"
+        "local_62794fb6a6422cf6de030c02"
       ],
-      "generatedAt": "2026-11-30T16:14:55.114Z",
+      "generatedAt": "2026-12-01T06:58:47.411Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-11-30T16:14:55.115Z",
+  "generatedAt": "2026-12-01T06:58:47.411Z",
   "collectorName": "local-source-collector"
 }
