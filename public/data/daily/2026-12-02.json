@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-02",
       "title": "AI日报",
-      "mainLine": "今日筛出 20 条 AI 技术信号，优先看 「Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning」、「Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 12 条 AI 技术信号，优先看 「Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning」、「Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Delete the Paper, Beat the Authors: Introducing FrontierCS 2"
       ],
       "watchItems": [
         "跟进：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
         "跟进：Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-        "跟进：OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-        "跟进：Google Deepmind&#039;s new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
-        "跟进：Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?"
+        "跟进：Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+        "跟进：Momentic builds software tests that adapt as products change",
+        "跟进：Bringing dots to more people in ChatGPT"
       ],
       "sections": [
         {
@@ -43,50 +43,40 @@
               "confidence": 70
             },
             {
-              "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The Cha…",
+              "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+              "summary": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · C…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_fb72b5a93691a49bb6748525"
+                "local_4183a3fce185687dd1c33632"
               ],
               "confidence": 92
             },
             {
-              "title": "Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?",
-              "summary": "Traditionally, creating a realistic intrusion detection dataset requires significant effort to prepare a testbed with appropriate per-device configurations. In this paper, we explore the possibility of automating the process of creating realistic datasets for SDNs through AI age…",
+              "title": "Momentic builds software tests that adapt as products change",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_4e79bb42598ffedd2e5261a8"
+                "local_df882c8d6ac339e437ab4b66"
               ],
-              "confidence": 92
+              "confidence": 78
             },
             {
-              "title": "Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries",
-              "summary": "Autonomous coding agents connected via the Model Context Protocol (MCP) routinely spawn shells, run test suites, edit configuration files, and open network sockets, making normal software engineering look like post-exploitation activity to Endpoint Detection and Response (EDR) t…",
+              "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_50b5eb624bedca2f6ece466b"
+                "local_7c87c7ac524d19dd59c02281"
               ],
-              "confidence": 92
+              "confidence": 82
             }
           ]
         },
         {
           "title": "行业与公司",
           "items": [
-            {
-              "title": "Google Deepmind&#039;s new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_cedbbcc4681a2dde0c057031"
-              ],
-              "confidence": 86
-            },
             {
               "title": "Bringing dots to more people in ChatGPT",
               "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
@@ -103,16 +93,6 @@
           "title": "模型与基础设施",
           "items": [
             {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_a3ff7aef5db20c0e2498d9ff"
-              ],
-              "confidence": 92
-            },
-            {
               "title": "ty 1.0",
               "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of li…",
               "insightLabel": "关注",
@@ -128,17 +108,9 @@
       "referencedFeedItemIds": [
         "local_8ba18b5526c7dbfd71f10039",
         "local_59d47f9c10e10a143aa8d0b4",
-        "local_fb72b5a93691a49bb6748525",
-        "local_cedbbcc4681a2dde0c057031",
-        "local_4e79bb42598ffedd2e5261a8",
-        "local_50b5eb624bedca2f6ece466b",
         "local_4183a3fce185687dd1c33632",
-        "local_91987e902d364b68a2de6b68",
-        "local_0bbc93276ba7a5290757c80c",
         "local_df882c8d6ac339e437ab4b66",
         "local_2510d24ef513bff771735073",
-        "local_a3ff7aef5db20c0e2498d9ff",
-        "local_ea437d71e59cc2f0542926a5",
         "local_7c87c7ac524d19dd59c02281",
         "local_44f4209502b5fb5dbffca28a",
         "local_db007fed22bdda76c7106ab3",
@@ -147,7 +119,7 @@
         "local_df02313e657671d27d54c3d0",
         "local_b3c3c6bb1e088e46c8e9b567"
       ],
-      "generatedAt": "2026-12-03T04:22:44.822Z",
+      "generatedAt": "2026-12-04T05:39:24.627Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -158,17 +130,17 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-02",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX」、「每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？_阿里巴巴_凌敏_InfoQ精选视频」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 9 条 AI 技术信号，优先看 「Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX」、「Momentic builds software tests that adapt as products change」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？_阿里巴巴_凌敏_InfoQ精选视频",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Momentic builds software tests that adapt as products change"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Momentic builds software tests that adapt as products change",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Bringing dots to more people in ChatGPT"
       ],
       "watchItems": [
         "跟进：Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-        "跟进：每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？_阿里巴巴_凌敏_InfoQ精选视频",
         "跟进：Momentic builds software tests that adapt as products change",
         "跟进：Bringing dots to more people in ChatGPT",
+        "跟进：NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
         "跟进：NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents"
       ],
       "sections": [
@@ -184,16 +156,6 @@
                 "local_59d47f9c10e10a143aa8d0b4"
               ],
               "confidence": 70
-            },
-            {
-              "title": "每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？_阿里巴巴_凌敏_InfoQ精选视频",
-              "summary": "每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_0bbc93276ba7a5290757c80c"
-              ],
-              "confidence": 82
             },
             {
               "title": "Momentic builds software tests that adapt as products change",
@@ -224,6 +186,16 @@
                 "local_44f4209502b5fb5dbffca28a"
               ],
               "confidence": 82
+            },
+            {
+              "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_1147e7c58ba5af138c7fdf13"
+              ],
+              "confidence": 92
             }
           ]
         },
@@ -245,7 +217,6 @@
       ],
       "referencedFeedItemIds": [
         "local_59d47f9c10e10a143aa8d0b4",
-        "local_0bbc93276ba7a5290757c80c",
         "local_df882c8d6ac339e437ab4b66",
         "local_2510d24ef513bff771735073",
         "local_7c87c7ac524d19dd59c02281",
@@ -255,13 +226,13 @@
         "local_df02313e657671d27d54c3d0",
         "local_b3c3c6bb1e088e46c8e9b567"
       ],
-      "generatedAt": "2026-12-03T04:22:44.822Z",
+      "generatedAt": "2026-12-04T05:39:24.627Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-03T04:22:44.822Z",
+  "generatedAt": "2026-12-04T05:39:24.627Z",
   "collectorName": "local-source-collector"
 }
