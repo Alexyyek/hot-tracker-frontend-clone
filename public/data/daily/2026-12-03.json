@@ -5,7 +5,7 @@
       "topicId": "ai",
       "reportDate": "2026-12-03",
       "title": "AI日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「How we measure alignment」、「LLM Rankings」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 9 条 AI 技术信号，优先看 「How we measure alignment」、「LLM Rankings」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：How we measure alignment",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LLM Rankings",
@@ -15,8 +15,8 @@
         "跟进：How we measure alignment",
         "跟进：LLM Rankings",
         "跟进：RAG vs MCP: We Tested Both on the Same 40 Questions",
-        "跟进：Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-        "跟进：datasette 1.0a47"
+        "跟进：datasette 1.0a47",
+        "跟进：Jensen Huang Joins Agent Safety Panel at GTC Washington, D.C."
       ],
       "sections": [
         {
@@ -51,16 +51,6 @@
                 "local_4a144d69ea6a0cc9fe159525"
               ],
               "confidence": 90
-            },
-            {
-              "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can…",
-              "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
-              "sourceFeedItemIds": [
-                "local_bb6e2a307948125b84924847"
-              ],
-              "confidence": 78
             }
           ]
         },
@@ -74,16 +64,6 @@
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
                 "local_910fb9589291d34aa24d0a72"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_0034e2ec51f49491f3e0a7f2"
               ],
               "confidence": 92
             },
@@ -154,16 +134,14 @@
         "local_b8f8d2893d9f35d718450279",
         "local_72f6b9bac83b24f5ab3f3ce6",
         "local_910fb9589291d34aa24d0a72",
-        "local_0034e2ec51f49491f3e0a7f2",
         "local_4a144d69ea6a0cc9fe159525",
         "local_4ac675b8a8a2ec8268cdfffb",
         "local_ef810724165c9fe17c00295d",
-        "local_bb6e2a307948125b84924847",
         "local_dfa7f1b17c1eb18d5d3d69fa",
         "local_c121f0bc19bd881983f24ef0",
         "local_207af6e1fc81f16e50808e50"
       ],
-      "generatedAt": "2026-12-04T05:39:24.619Z",
+      "generatedAt": "2026-12-04T14:13:04.960Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -261,13 +239,13 @@
         "local_c121f0bc19bd881983f24ef0",
         "local_207af6e1fc81f16e50808e50"
       ],
-      "generatedAt": "2026-12-04T05:39:24.619Z",
+      "generatedAt": "2026-12-04T14:13:04.960Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-04T05:39:24.619Z",
+  "generatedAt": "2026-12-04T14:13:04.960Z",
   "collectorName": "local-source-collector"
 }
