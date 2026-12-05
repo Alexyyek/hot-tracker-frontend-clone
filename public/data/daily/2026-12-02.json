@@ -9,12 +9,12 @@
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Delete the Paper, Beat the Authors: Introducing FrontierCS 2"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference"
       ],
       "watchItems": [
         "跟进：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
         "跟进：Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-        "跟进：Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+        "跟进：How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
         "跟进：Momentic builds software tests that adapt as products change",
         "跟进：Bringing dots to more people in ChatGPT"
       ],
@@ -43,16 +43,6 @@
               "confidence": 70
             },
             {
-              "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-              "summary": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · C…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_4183a3fce185687dd1c33632"
-              ],
-              "confidence": 92
-            },
-            {
               "title": "Momentic builds software tests that adapt as products change",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
               "insightLabel": "关注",
@@ -71,12 +61,32 @@
                 "local_7c87c7ac524d19dd59c02281"
               ],
               "confidence": 82
+            },
+            {
+              "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_44f4209502b5fb5dbffca28a"
+              ],
+              "confidence": 82
             }
           ]
         },
         {
           "title": "行业与公司",
           "items": [
+            {
+              "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operat…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_41cb0b39c5153a5c0c65e82d"
+              ],
+              "confidence": 92
+            },
             {
               "title": "Bringing dots to more people in ChatGPT",
               "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
@@ -93,7 +103,7 @@
       "referencedFeedItemIds": [
         "local_8ba18b5526c7dbfd71f10039",
         "local_59d47f9c10e10a143aa8d0b4",
-        "local_4183a3fce185687dd1c33632",
+        "local_41cb0b39c5153a5c0c65e82d",
         "local_df882c8d6ac339e437ab4b66",
         "local_2510d24ef513bff771735073",
         "local_7c87c7ac524d19dd59c02281",
@@ -102,7 +112,7 @@
         "local_df02313e657671d27d54c3d0",
         "local_b3c3c6bb1e088e46c8e9b567"
       ],
-      "generatedAt": "2026-12-05T03:44:10.722Z",
+      "generatedAt": "2026-12-05T12:45:08.988Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -208,13 +218,13 @@
         "local_df02313e657671d27d54c3d0",
         "local_b3c3c6bb1e088e46c8e9b567"
       ],
-      "generatedAt": "2026-12-05T03:44:10.722Z",
+      "generatedAt": "2026-12-05T12:45:08.988Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-05T03:44:10.723Z",
+  "generatedAt": "2026-12-05T12:45:08.988Z",
   "collectorName": "local-source-collector"
 }
