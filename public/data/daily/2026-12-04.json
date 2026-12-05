@@ -16,7 +16,7 @@
         "跟进：Alibaba&#039;s new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
         "跟进：Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research",
         "跟进：Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research",
-        "跟进：Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal"
+        "跟进：Copanion: Towards a Trustworthy Autonomous Research Agent"
       ],
       "sections": [
         {
@@ -43,32 +43,12 @@
               "confidence": 92
             },
             {
-              "title": "Diffusion-Based View Synthesis Revisited",
-              "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion mod…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_662ee7590ccca188758ab853"
-              ],
-              "confidence": 86
-            },
-            {
               "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
               "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relations…",
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
                 "local_382bf9b55ac391b87e7361aa"
-              ],
-              "confidence": 70
-            },
-            {
-              "title": "datasette-graphql 3.1a0",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_80f3d3f3870807971417d11a"
               ],
               "confidence": 70
             }
@@ -94,6 +74,16 @@
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
                 "local_9864f136878beef8bb294c12"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_39708cc9365e55d818fde783"
               ],
               "confidence": 92
             }
@@ -123,6 +113,16 @@
               "confidence": 92
             },
             {
+              "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+              "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their e…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_e5d9572bbb66a54573ed89c5"
+              ],
+              "confidence": 92
+            },
+            {
               "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
               "summary": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and LiDAR as scene models that are complete, wi…",
               "insightLabel": "关注",
@@ -141,16 +141,6 @@
                 "local_07b356325a567926c84a6f4d"
               ],
               "confidence": 92
-            },
-            {
-              "title": "Agentic Geometric Perception",
-              "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and moti…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_a9524e9de8f3f76a13ec6136"
-              ],
-              "confidence": 92
             }
           ]
         }
@@ -160,13 +150,13 @@
         "local_a85791c985b42c27111a3487",
         "local_26ec37a23af7c671ab45979e",
         "local_3d64cf7c48f81aadfc353b3b",
+        "local_e5d9572bbb66a54573ed89c5",
         "local_9864f136878beef8bb294c12",
         "local_bd4ce99ad97e9a0fdbd728c8",
         "local_2976ada97d2050b2c51afb33",
-        "local_662ee7590ccca188758ab853",
+        "local_39708cc9365e55d818fde783",
         "local_07b356325a567926c84a6f4d",
         "local_382bf9b55ac391b87e7361aa",
-        "local_80f3d3f3870807971417d11a",
         "local_a9524e9de8f3f76a13ec6136",
         "local_a7cd15539653311733374943",
         "local_a2ab8b5573fc31be7bcd2b5c",
@@ -174,7 +164,7 @@
         "local_511af67300204b0638be6e9f",
         "local_66020b6ca8e3652ce530bd83"
       ],
-      "generatedAt": "2026-12-04T22:06:27.733Z",
+      "generatedAt": "2026-12-05T03:44:10.709Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -250,13 +240,13 @@
         "local_511af67300204b0638be6e9f",
         "local_66020b6ca8e3652ce530bd83"
       ],
-      "generatedAt": "2026-12-04T22:06:27.733Z",
+      "generatedAt": "2026-12-05T03:44:10.709Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-04T22:06:27.733Z",
+  "generatedAt": "2026-12-05T03:44:10.709Z",
   "collectorName": "local-source-collector"
 }
