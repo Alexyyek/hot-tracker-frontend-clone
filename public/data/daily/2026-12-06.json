@@ -5,72 +5,87 @@
       "topicId": "ai",
       "reportDate": "2026-12-06",
       "title": "AI日报",
-      "mainLine": "今日筛出 24 条 AI 技术信号，优先看 「Agentic AI examples: Real-world use cases across industries」、「What is Agentic AI? Definition, Examples, and How It Works」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 8 条 AI 技术信号，优先看 「Less news coverage pushed Claude users to seek more voting guidance」、「The Making of Claude Code」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Agentic AI examples: Real-world use cases across industries",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：What is Agentic AI? Definition, Examples, and How It Works",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI agents explained: What they are and how they work"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Less news coverage pushed Claude users to seek more voting guidance",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：The Making of Claude Code",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：The Making of Claude Code"
       ],
       "watchItems": [
-        "跟进：Agentic AI examples: Real-world use cases across industries",
-        "跟进：What is Agentic AI? Definition, Examples, and How It Works",
-        "跟进：AI agents explained: What they are and how they work",
-        "跟进：Reimagining Independence: How Meta&#x2019;s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
-        "跟进：金句抢先看"
+        "跟进：Less news coverage pushed Claude users to seek more voting guidance",
+        "跟进：The Making of Claude Code",
+        "跟进：The Making of Claude Code",
+        "跟进：AI models may be building Plato&#039;s vision of one shared factual world",
+        "跟进：A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web"
       ],
       "sections": [
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "Less news coverage pushed Claude users to seek more voting guidance",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often …",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_ed448f811a52a1a481e02b52"
+              ],
+              "confidence": 92
+            }
+          ]
+        },
         {
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "Agentic AI examples: Real-world use cases across industries",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Agentic AI examples across health, finance, productivity, and more.",
+              "title": "The Making of Claude Code",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：The inside story of how Claude Code went from an internal CLI to Anthropic&#x27;s coding agent, told by researchers, engineers and early users who built it.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_ff2c83467327f0f395c9e133"
+                "local_b95f21e74bcf97eec490295c"
               ],
               "confidence": 92
             },
             {
-              "title": "What is Agentic AI? Definition, Examples, and How It Works",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：What is agentic AI? Learn how autonomous AI agents work, how they differ from generative AI, and discover real examples of agentic AI in everyday life.",
+              "title": "The Making of Claude Code",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：The inside story of how Claude Code went from an internal CLI to Anthropic&#x27;s coding agent, told by researchers, engineers and early users who built it.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_33a9ddbd5bbea8cf25a72f33"
+                "local_2ffb3675994189b5a96b5057"
               ],
               "confidence": 92
             },
             {
-              "title": "AI agents explained: What they are and how they work",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：AI agents explained: A beginner-friendly guide to what AI agents are, how they work, their key types, benefits, and real-world use cases.",
+              "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 t…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_d497fcbee33c390d19082954"
+                "local_252e80adc7adb7f6b2e30f3a"
+              ],
+              "confidence": 90
+            },
+            {
+              "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite dat…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_60938a0ff46116e03e5a29a3"
               ],
               "confidence": 92
             },
             {
-              "title": "金句抢先看",
-              "summary": "金句抢先看 | 每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？",
+              "title": "datasette-llm 0.2a0",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the sta…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_05cbd6bab4610dea94e862b0"
+                "local_51d3b72bea3315dae79b8363"
               ],
-              "confidence": 74
-            },
-            {
-              "title": "每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？_阿里巴巴_凌敏_InfoQ精选视频",
-              "summary": "每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_75775c169f976a1eebf16726"
-              ],
-              "confidence": 82
+              "confidence": 92
             }
           ]
         },
@@ -78,110 +93,39 @@
           "title": "行业与公司",
           "items": [
             {
-              "title": "Reimagining Independence: How Meta&#x2019;s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：In the heart of Pittsburgh, a quiet revolution is underway — one that promises to redefine what independence means for people with disabilities. At the center of this movement is the Human Engineering Research Laborator…",
+              "title": "AI models may be building Plato&#039;s vision of one shared factual world",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain acce…",
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_77227ab8e7c03f4ae84a8d69"
-              ],
-              "confidence": 78
-            },
-            {
-              "title": "Putting Task Expertise into RL Achieves State-of-the-Art Performance on Text-to-SQL",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：An expert-verified training set and a reshaped reward let RLVR on Tinker train a single model past human-level text-to-SQL accuracy, at a fraction of frontier cost.",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_bbe11bacb234d76a44a96cb1"
-              ],
-              "confidence": 82
-            }
-          ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "Moonshot AI - 博客",
-              "summary": "Moonshot AI 大模型开放平台，提供基于 Moonshot AI 大模型的长文本数据处理 API，开放平台支持灵活的 API 调用，带来领先的技术体验。",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_3fd6c9406815b2d5e0a9746d"
-              ],
-              "confidence": 78
-            },
-            {
-              "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_8b99fed4c7afc2b36f95ae7e"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully…",
-              "insightLabel": "关注",
-              "insightText": "优先找可复用的工程范式、组织实践和系统架构细节，低相关议题可直接跳过。",
-              "sourceFeedItemIds": [
-                "local_4427a090200833cc9a993d36"
+                "local_6a69dce2f30f93884e0fcfe7"
               ],
               "confidence": 86
             },
             {
-              "title": "AI Model Benchmarks",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Independent, continuously-run benchmarks of OpenRouter models, providers, and search engines. Browse every leaderboard with live model and run counts.",
+              "title": "Quoting Joint statement from OpenAI and Anthropic",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics…",
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_0c711269775a5446487c1e8c"
+                "local_c145b543d7b241488f3bb439"
               ],
-              "confidence": 82
-            },
-            {
-              "title": "Learning to Replicate Expert Judgment in Financial Tasks",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：With expert-labeled data and fine-tuning on Tinker, a custom model outperforms frontier LLMs on financial information-filtering tasks at a fraction of the cost.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_2dea008ca2469d800731b278"
-              ],
-              "confidence": 74
+              "confidence": 92
             }
           ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_ff2c83467327f0f395c9e133",
-        "local_33a9ddbd5bbea8cf25a72f33",
-        "local_d497fcbee33c390d19082954",
-        "local_77227ab8e7c03f4ae84a8d69",
-        "local_05cbd6bab4610dea94e862b0",
-        "local_75775c169f976a1eebf16726",
-        "local_2c4d14fd720637c0594be20e",
-        "local_f65139778d9c6777c57efce6",
-        "local_3fd6c9406815b2d5e0a9746d",
-        "local_24879d0f342510c4edb66832",
-        "local_3cf0f6093500364474a2bd70",
-        "local_31842f3a70ad4fb96d39b7af",
-        "local_2aad6e78e8073f258190e427",
-        "local_8b99fed4c7afc2b36f95ae7e",
-        "local_4427a090200833cc9a993d36",
-        "local_8c723cc014e08ee35ef1bba6",
-        "local_b7fd297c25fd8352df5dcf89",
-        "local_d8ef20798e0321737279e917",
-        "local_0c711269775a5446487c1e8c",
-        "local_bbe11bacb234d76a44a96cb1",
-        "local_2dea008ca2469d800731b278",
-        "local_307a14a6d71c86b159321e32",
-        "local_15ae8562d0fb4be9a3e7fa0e",
-        "local_b95f21e74bcf97eec490295c"
+        "local_ed448f811a52a1a481e02b52",
+        "local_b95f21e74bcf97eec490295c",
+        "local_2ffb3675994189b5a96b5057",
+        "local_6a69dce2f30f93884e0fcfe7",
+        "local_252e80adc7adb7f6b2e30f3a",
+        "local_60938a0ff46116e03e5a29a3",
+        "local_51d3b72bea3315dae79b8363",
+        "local_c145b543d7b241488f3bb439"
       ],
-      "generatedAt": "2026-12-06T11:51:41.774Z",
+      "generatedAt": "2026-12-06T20:30:57.881Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -192,140 +136,24 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-06",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 21 条 AI 技术信号，优先看 「Agentic AI examples: Real-world use cases across industries」、「What is Agentic AI? Definition, Examples, and How It Works」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 1 条 AI 技术信号，优先看 「The Making of Claude Code」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Agentic AI examples: Real-world use cases across industries",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：What is Agentic AI? Definition, Examples, and How It Works",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI agents explained: What they are and how they work"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：The Making of Claude Code"
       ],
       "watchItems": [
-        "跟进：Agentic AI examples: Real-world use cases across industries",
-        "跟进：What is Agentic AI? Definition, Examples, and How It Works",
-        "跟进：AI agents explained: What they are and how they work",
-        "跟进：Reimagining Independence: How Meta&#x2019;s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
-        "跟进：金句抢先看"
+        "跟进：The Making of Claude Code"
       ],
       "sections": [
         {
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "Agentic AI examples: Real-world use cases across industries",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Agentic AI examples across health, finance, productivity, and more.",
+              "title": "The Making of Claude Code",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：The inside story of how Claude Code went from an internal CLI to Anthropic&#x27;s coding agent, told by researchers, engineers and early users who built it.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_ff2c83467327f0f395c9e133"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "What is Agentic AI? Definition, Examples, and How It Works",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：What is agentic AI? Learn how autonomous AI agents work, how they differ from generative AI, and discover real examples of agentic AI in everyday life.",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_33a9ddbd5bbea8cf25a72f33"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "AI agents explained: What they are and how they work",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：AI agents explained: A beginner-friendly guide to what AI agents are, how they work, their key types, benefits, and real-world use cases.",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_d497fcbee33c390d19082954"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "金句抢先看",
-              "summary": "金句抢先看 | 每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_05cbd6bab4610dea94e862b0"
-              ],
-              "confidence": 74
-            },
-            {
-              "title": "每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？_阿里巴巴_凌敏_InfoQ精选视频",
-              "summary": "每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_75775c169f976a1eebf16726"
-              ],
-              "confidence": 82
-            }
-          ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "Reimagining Independence: How Meta&#x2019;s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：In the heart of Pittsburgh, a quiet revolution is underway — one that promises to redefine what independence means for people with disabilities. At the center of this movement is the Human Engineering Research Laborator…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_77227ab8e7c03f4ae84a8d69"
-              ],
-              "confidence": 78
-            },
-            {
-              "title": "Seed News - ByteDance Seed Team",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_408fba1aa1f34add4252481e"
-              ],
-              "confidence": 70
-            }
-          ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "Moonshot AI - 博客",
-              "summary": "Moonshot AI 大模型开放平台，提供基于 Moonshot AI 大模型的长文本数据处理 API，开放平台支持灵活的 API 调用，带来领先的技术体验。",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_3fd6c9406815b2d5e0a9746d"
-              ],
-              "confidence": 78
-            },
-            {
-              "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_8b99fed4c7afc2b36f95ae7e"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully…",
-              "insightLabel": "关注",
-              "insightText": "优先找可复用的工程范式、组织实践和系统架构细节，低相关议题可直接跳过。",
-              "sourceFeedItemIds": [
-                "local_4427a090200833cc9a993d36"
-              ],
-              "confidence": 86
-            },
-            {
-              "title": "Seed2.0 Model Card: Towards Intelligence Frontier for Real-World Complexity - Publications - ByteDance Seed Team",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：We present Seed2.0, a model series that takes a meaningful step toward solving complex, real-world tasks. Our approach begins with identifying users&#x27; genuine needs and constructing a reliable, forward-looking evalu…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_bc1210907cb5970bea457ed5"
+                "local_2ffb3675994189b5a96b5057"
               ],
               "confidence": 92
             }
@@ -333,35 +161,15 @@
         }
       ],
       "referencedFeedItemIds": [
-        "local_ff2c83467327f0f395c9e133",
-        "local_33a9ddbd5bbea8cf25a72f33",
-        "local_d497fcbee33c390d19082954",
-        "local_77227ab8e7c03f4ae84a8d69",
-        "local_05cbd6bab4610dea94e862b0",
-        "local_75775c169f976a1eebf16726",
-        "local_2c4d14fd720637c0594be20e",
-        "local_f65139778d9c6777c57efce6",
-        "local_3fd6c9406815b2d5e0a9746d",
-        "local_24879d0f342510c4edb66832",
-        "local_3cf0f6093500364474a2bd70",
-        "local_31842f3a70ad4fb96d39b7af",
-        "local_2aad6e78e8073f258190e427",
-        "local_8b99fed4c7afc2b36f95ae7e",
-        "local_4427a090200833cc9a993d36",
-        "local_bc1210907cb5970bea457ed5",
-        "local_9e700a60d8b293e390ac8816",
-        "local_408fba1aa1f34add4252481e",
-        "local_2ffb3675994189b5a96b5057",
-        "local_4a7d855b17d17593bc51f110",
-        "local_85f793f20c50c3c543b9418e"
+        "local_2ffb3675994189b5a96b5057"
       ],
-      "generatedAt": "2026-12-06T11:51:41.774Z",
+      "generatedAt": "2026-12-06T20:30:57.881Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-06T11:51:41.774Z",
+  "generatedAt": "2026-12-06T20:30:57.881Z",
   "collectorName": "local-source-collector"
 }
