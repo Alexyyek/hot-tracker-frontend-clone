@@ -5,7 +5,7 @@
       "topicId": "ai",
       "reportDate": "2026-12-05",
       "title": "AI日报",
-      "mainLine": "今日筛出 12 条 AI 技术信号，优先看 「Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast」、「Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast」、「Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
@@ -108,29 +108,14 @@
               "confidence": 92
             },
             {
-              "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide…",
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_799a4f8f7eb70d0c1b56db7f"
+                "local_20c76277deec63ef790b8e35"
               ],
-              "confidence": 70
-            }
-          ]
-        },
-        {
-          "title": "Agent 与研发提效",
-          "items": [
-            {
-              "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_d66becc27466dc7efed21e38"
-              ],
-              "confidence": 78
+              "confidence": 92
             }
           ]
         }
@@ -144,12 +129,11 @@
         "local_79feb5191a291583bbf3b0b8",
         "local_18a9659fa36b7fa0e1f8cedd",
         "local_77b738f0df8576a3cd06d029",
-        "local_d66becc27466dc7efed21e38",
-        "local_799a4f8f7eb70d0c1b56db7f",
+        "local_20c76277deec63ef790b8e35",
         "local_1c768608516ace784cd26beb",
         "local_9e73dba7900cb41f05220735"
       ],
-      "generatedAt": "2026-12-05T21:23:06.167Z",
+      "generatedAt": "2026-12-06T02:50:00.825Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -225,13 +209,13 @@
         "local_1c768608516ace784cd26beb",
         "local_9e73dba7900cb41f05220735"
       ],
-      "generatedAt": "2026-12-05T21:23:06.167Z",
+      "generatedAt": "2026-12-06T02:50:00.825Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-05T21:23:06.167Z",
+  "generatedAt": "2026-12-06T02:50:00.826Z",
   "collectorName": "local-source-collector"
 }
