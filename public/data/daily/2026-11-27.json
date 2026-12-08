@@ -28,7 +28,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_26bd30af4cce84c6a985962f"
+                "local_64b7399ca733a9dbceabdde9"
               ],
               "confidence": 92
             },
@@ -38,7 +38,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_f0757d4041c90fd1c6f3afed"
+                "local_8a5646aec76acbcddfb94925"
               ],
               "confidence": 92
             },
@@ -48,7 +48,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_965bec3bcb1ccc230e59cd99"
+                "local_5f84d488d1cf40efd8789732"
               ],
               "confidence": 92
             },
@@ -58,7 +58,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_57e06e477470d5b86a1602d9"
+                "local_ca72bbda0ec6a6c144189f29"
               ],
               "confidence": 82
             },
@@ -68,7 +68,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_3859c31928ac0d6248fa8b91"
+                "local_c7f6a7259a9d5b42450f1683"
               ],
               "confidence": 90
             }
@@ -83,7 +83,7 @@
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_c260d57669d1b3276363cc60"
+                "local_61a21fa1db214d965f13890c"
               ],
               "confidence": 78
             },
@@ -93,7 +93,7 @@
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_540f46dc9a05f050cd2a5e92"
+                "local_057df20ea8d2801a6670735a"
               ],
               "confidence": 82
             }
@@ -108,19 +108,39 @@
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_20913c055324e1fcdc07d21e"
+                "local_e6b132c8a745087bbced50c3"
               ],
               "confidence": 78
             },
             {
-              "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under…",
+              "title": "Bringing Health AI to the Edge with MedGemma 2",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly p…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_0e4a64158fdf68ec3e9cd205"
+              ],
+              "confidence": 74
+            },
+            {
+              "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constrain…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_f1be74af7f1388ff38c2b41c"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "On-device structured decisions in Google AI Edge Gallery",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Googl…",
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_8b99fed4c7afc2b36f95ae7e"
+                "local_8778e8da824bc544259e85d8"
               ],
-              "confidence": 92
+              "confidence": 74
             },
             {
               "title": "AI Model Benchmarks",
@@ -128,60 +148,40 @@
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_5454c8f541ddecfd7cd5cc05"
+                "local_4607fce1df58bf63bad78210"
               ],
               "confidence": 82
-            },
-            {
-              "title": "Learning to Replicate Expert Judgment in Financial Tasks",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：With expert-labeled data and fine-tuning on Tinker, a custom model outperforms frontier LLMs on financial information-filtering tasks at a fraction of the cost.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_0bfc4fd518c1ffed82babeaa"
-              ],
-              "confidence": 74
-            },
-            {
-              "title": "Training LLMs to Predict World Events (Guest Post with Mantic)",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Mantic have been using Tinker since it launched. This guest post is a technical deep dive on what they have built so far. The top AI forecasting systems are approaching superforecaster-level accuracy on geopolitics and …",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_c05ae4f4e54d65ffecdf5309"
-              ],
-              "confidence": 92
             }
           ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_26bd30af4cce84c6a985962f",
-        "local_f0757d4041c90fd1c6f3afed",
-        "local_965bec3bcb1ccc230e59cd99",
-        "local_c260d57669d1b3276363cc60",
-        "local_57e06e477470d5b86a1602d9",
-        "local_3859c31928ac0d6248fa8b91",
-        "local_b7e3ac6fcba8b20ff9460a06",
-        "local_6fa4819865581a8ec2f8bbbb",
-        "local_20913c055324e1fcdc07d21e",
-        "local_9d40e3f2549cad8d20a785c6",
-        "local_a7ffb844dfebe7c92d6dcef6",
-        "local_2aad6e78e8073f258190e427",
-        "local_8b99fed4c7afc2b36f95ae7e",
-        "local_862d138b786b6f5608ccbd9f",
-        "local_31842f3a70ad4fb96d39b7af",
-        "local_ba6e5f7170fd157b007a4807",
-        "local_3c17a102e875fc4f4af555fd",
-        "local_e56d0584985a23579918047c",
-        "local_5454c8f541ddecfd7cd5cc05",
-        "local_540f46dc9a05f050cd2a5e92",
-        "local_0bfc4fd518c1ffed82babeaa",
-        "local_c05ae4f4e54d65ffecdf5309",
-        "local_d8a77c76bfe0258b2182c31a",
-        "local_e67ea26dbdc4bd8a9728acfb"
+        "local_64b7399ca733a9dbceabdde9",
+        "local_8a5646aec76acbcddfb94925",
+        "local_5f84d488d1cf40efd8789732",
+        "local_61a21fa1db214d965f13890c",
+        "local_ca72bbda0ec6a6c144189f29",
+        "local_c7f6a7259a9d5b42450f1683",
+        "local_9f5f37baa1d9eb982a80edc8",
+        "local_5039706458619399b6c5d13f",
+        "local_e6b132c8a745087bbced50c3",
+        "local_70fcf40a1e3151d3348e6763",
+        "local_b658455e22b1b122ba3d1046",
+        "local_0e4a64158fdf68ec3e9cd205",
+        "local_f1be74af7f1388ff38c2b41c",
+        "local_7304bb8900f3982feb7f9f28",
+        "local_8778e8da824bc544259e85d8",
+        "local_af309184937bc587a41e585c",
+        "local_2724d397410f7811671d0b53",
+        "local_0ef6e0f05b8fc3256d4dda34",
+        "local_4607fce1df58bf63bad78210",
+        "local_057df20ea8d2801a6670735a",
+        "local_3cdcc835d239e9fab5646426",
+        "local_b0da7a075ca9e248cf3f219e",
+        "local_94e1dfdfa9df8e8ec22569f4",
+        "local_6861d1eb9302d563b30e503e"
       ],
-      "generatedAt": "2026-12-08T11:57:04.568Z",
+      "generatedAt": "2026-12-08T23:36:09.141Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -215,7 +215,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_26bd30af4cce84c6a985962f"
+                "local_64b7399ca733a9dbceabdde9"
               ],
               "confidence": 92
             },
@@ -225,7 +225,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_f0757d4041c90fd1c6f3afed"
+                "local_8a5646aec76acbcddfb94925"
               ],
               "confidence": 92
             },
@@ -235,7 +235,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_965bec3bcb1ccc230e59cd99"
+                "local_5f84d488d1cf40efd8789732"
               ],
               "confidence": 92
             },
@@ -245,7 +245,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_57e06e477470d5b86a1602d9"
+                "local_ca72bbda0ec6a6c144189f29"
               ],
               "confidence": 82
             },
@@ -255,7 +255,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_3859c31928ac0d6248fa8b91"
+                "local_c7f6a7259a9d5b42450f1683"
               ],
               "confidence": 90
             }
@@ -270,7 +270,7 @@
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_c260d57669d1b3276363cc60"
+                "local_61a21fa1db214d965f13890c"
               ],
               "confidence": 78
             },
@@ -280,7 +280,7 @@
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_806282e2392b9102ae382ff0"
+                "local_edbf9107c8671accb166782b"
               ],
               "confidence": 70
             }
@@ -295,19 +295,39 @@
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_20913c055324e1fcdc07d21e"
+                "local_e6b132c8a745087bbced50c3"
               ],
               "confidence": 78
             },
             {
-              "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under…",
+              "title": "Bringing Health AI to the Edge with MedGemma 2",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly p…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_0e4a64158fdf68ec3e9cd205"
+              ],
+              "confidence": 74
+            },
+            {
+              "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constrain…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_f1be74af7f1388ff38c2b41c"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "On-device structured decisions in Google AI Edge Gallery",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Googl…",
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_8b99fed4c7afc2b36f95ae7e"
+                "local_8778e8da824bc544259e85d8"
               ],
-              "confidence": 92
+              "confidence": 74
             },
             {
               "title": "Seed2.0 Model Card: Towards Intelligence Frontier for Real-World Complexity - Publications - ByteDance Seed Team",
@@ -315,7 +335,7 @@
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_d368e263409c84865633b3b2"
+                "local_3a3190f2d4ee4189e475e482"
               ],
               "confidence": 92
             }
@@ -323,34 +343,34 @@
         }
       ],
       "referencedFeedItemIds": [
-        "local_26bd30af4cce84c6a985962f",
-        "local_f0757d4041c90fd1c6f3afed",
-        "local_965bec3bcb1ccc230e59cd99",
-        "local_c260d57669d1b3276363cc60",
-        "local_57e06e477470d5b86a1602d9",
-        "local_3859c31928ac0d6248fa8b91",
-        "local_b7e3ac6fcba8b20ff9460a06",
-        "local_6fa4819865581a8ec2f8bbbb",
-        "local_20913c055324e1fcdc07d21e",
-        "local_9d40e3f2549cad8d20a785c6",
-        "local_a7ffb844dfebe7c92d6dcef6",
-        "local_2aad6e78e8073f258190e427",
-        "local_8b99fed4c7afc2b36f95ae7e",
-        "local_862d138b786b6f5608ccbd9f",
-        "local_31842f3a70ad4fb96d39b7af",
-        "local_d368e263409c84865633b3b2",
-        "local_4016d69a24a69316686cddae",
-        "local_806282e2392b9102ae382ff0",
-        "local_e7c21ead190e9b450fa77b97",
-        "local_e99a603b8c44be36e77f2855"
+        "local_64b7399ca733a9dbceabdde9",
+        "local_8a5646aec76acbcddfb94925",
+        "local_5f84d488d1cf40efd8789732",
+        "local_61a21fa1db214d965f13890c",
+        "local_ca72bbda0ec6a6c144189f29",
+        "local_c7f6a7259a9d5b42450f1683",
+        "local_9f5f37baa1d9eb982a80edc8",
+        "local_5039706458619399b6c5d13f",
+        "local_e6b132c8a745087bbced50c3",
+        "local_70fcf40a1e3151d3348e6763",
+        "local_b658455e22b1b122ba3d1046",
+        "local_0e4a64158fdf68ec3e9cd205",
+        "local_f1be74af7f1388ff38c2b41c",
+        "local_7304bb8900f3982feb7f9f28",
+        "local_8778e8da824bc544259e85d8",
+        "local_3a3190f2d4ee4189e475e482",
+        "local_ea77330bd660cf36d18a783a",
+        "local_edbf9107c8671accb166782b",
+        "local_b7d66e3b08dc621e24886c25",
+        "local_45696fdebd5179f455b26c8c"
       ],
-      "generatedAt": "2026-12-08T11:57:04.568Z",
+      "generatedAt": "2026-12-08T23:36:09.141Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-08T11:57:04.568Z",
+  "generatedAt": "2026-12-08T23:36:09.142Z",
   "collectorName": "local-source-collector"
 }
