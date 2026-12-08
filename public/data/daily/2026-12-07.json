@@ -5,23 +5,33 @@
       "topicId": "ai",
       "reportDate": "2026-12-07",
       "title": "AI日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「Burj Khalifa builder bets on AI agents and warns labs they&#039;ll face lawsuits if they can&#039;t keep their models in check」、「Investor Marc Ganzi blasts Germany&#039;s 50 percent renewable rule for data centers while warning the US grid is tapped out」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 9 条 AI 技术信号，优先看 「SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers」、「Burj Khalifa builder bets on AI agents and warns labs they&#039;ll face lawsuits if they can&#039;t keep their models in check」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Burj Khalifa builder bets on AI agents and warns labs they&#039;ll face lawsuits if they can&#039;t keep their models in check",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Investor Marc Ganzi blasts Germany&#039;s 50 percent renewable rule for data centers while warning the US grid is tapped out",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LLM UI Smells & How to Avoid Them"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Investor Marc Ganzi blasts Germany&#039;s 50 percent renewable rule for data centers while warning the US grid is tapped out"
       ],
       "watchItems": [
+        "跟进：SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
         "跟进：Burj Khalifa builder bets on AI agents and warns labs they&#039;ll face lawsuits if they can&#039;t keep their models in check",
         "跟进：Investor Marc Ganzi blasts Germany&#039;s 50 percent renewable rule for data centers while warning the US grid is tapped out",
-        "跟进：LLM UI Smells & How to Avoid Them",
-        "跟进：Carnegie Mellon at NeurIPS 2026",
-        "跟进：Rethinking Text-First Pretraining for Audio Language Models"
+        "跟进：datasette-llm 0.3a0",
+        "跟进：LLM UI Smells & How to Avoid Them"
       ],
       "sections": [
         {
           "title": "Agent 与研发提效",
           "items": [
+            {
+              "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+              "summary": "Software has become a cornerstone of modern society, making it critical to identify software bugs before they reach production systems. Fuzzing is one of the most widely adopted and powerful approaches for bug detection. While Large Language Models (LLMs) and agents have shown p…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_9cba5812935d72907d808364"
+              ],
+              "confidence": 92
+            },
             {
               "title": "Burj Khalifa builder bets on AI agents and warns labs they&#039;ll face lawsuits if they can&#039;t keep their models in check",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he compl…",
@@ -31,26 +41,6 @@
                 "local_24dc862f9d98070121761f12"
               ],
               "confidence": 86
-            },
-            {
-              "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
-              "summary": "Vision-language-action (VLA) models follow language commands across many scenes, yet struggle with vague or knowledge-intensive instructions, multi-step tasks and recovery. A vision-language orchestrator that hands a VLA one subgoal at a time can follow such instructions, but th…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_1b3cbb1bdde125817c372630"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
-              "summary": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated the…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_b5fe72a3692aa98d7b3661fe"
-              ],
-              "confidence": 92
             },
             {
               "title": "DeepSeek vs Claude: Price, Quality and Real Usage",
@@ -93,6 +83,16 @@
           "title": "模型与基础设施",
           "items": [
             {
+              "title": "datasette-llm 0.3a0",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. C…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_14aab6a312147f9a4dc62195"
+              ],
+              "confidence": 82
+            },
+            {
               "title": "LLM UI Smells & How to Avoid Them",
               "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design t…",
               "insightLabel": "关注",
@@ -113,26 +113,6 @@
               "confidence": 74
             },
             {
-              "title": "Rethinking Text-First Pretraining for Audio Language Models",
-              "summary": "How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through continued pretraining. This text…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_9b62192b765c15b858bf42ae"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
-              "summary": "Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax normalization. We introduce Level of Detail (LoD) Attention, a training-free approximation to dense softmax attent…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_148c8a36093a92214ccf9fc9"
-              ],
-              "confidence": 92
-            },
-            {
               "title": "LLM Rankings",
               "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
               "insightLabel": "关注",
@@ -146,19 +126,17 @@
         }
       ],
       "referencedFeedItemIds": [
+        "local_9cba5812935d72907d808364",
         "local_24dc862f9d98070121761f12",
         "local_74c59c0770275e62a4fb3d9d",
+        "local_14aab6a312147f9a4dc62195",
         "local_f6dd1f429d20d0f7b04d23b5",
         "local_b900a6dae640cc77d18ddb3b",
-        "local_9b62192b765c15b858bf42ae",
-        "local_148c8a36093a92214ccf9fc9",
-        "local_1b3cbb1bdde125817c372630",
-        "local_b5fe72a3692aa98d7b3661fe",
         "local_5955d25526f3e6d82ebc0a44",
         "local_4e80d233a2b18a77367e6cf3",
         "local_3daa12c7229bb49262b53f9a"
       ],
-      "generatedAt": "2026-12-08T00:52:56.305Z",
+      "generatedAt": "2026-12-08T11:57:04.517Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -169,23 +147,33 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-07",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「Burj Khalifa builder bets on AI agents and warns labs they&#039;ll face lawsuits if they can&#039;t keep their models in check」、「Investor Marc Ganzi blasts Germany&#039;s 50 percent renewable rule for data centers while warning the US grid is tapped out」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 9 条 AI 技术信号，优先看 「SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers」、「Burj Khalifa builder bets on AI agents and warns labs they&#039;ll face lawsuits if they can&#039;t keep their models in check」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Burj Khalifa builder bets on AI agents and warns labs they&#039;ll face lawsuits if they can&#039;t keep their models in check",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Investor Marc Ganzi blasts Germany&#039;s 50 percent renewable rule for data centers while warning the US grid is tapped out",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LLM UI Smells & How to Avoid Them"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Investor Marc Ganzi blasts Germany&#039;s 50 percent renewable rule for data centers while warning the US grid is tapped out"
       ],
       "watchItems": [
+        "跟进：SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
         "跟进：Burj Khalifa builder bets on AI agents and warns labs they&#039;ll face lawsuits if they can&#039;t keep their models in check",
         "跟进：Investor Marc Ganzi blasts Germany&#039;s 50 percent renewable rule for data centers while warning the US grid is tapped out",
-        "跟进：LLM UI Smells & How to Avoid Them",
-        "跟进：Carnegie Mellon at NeurIPS 2026",
-        "跟进：Rethinking Text-First Pretraining for Audio Language Models"
+        "跟进：datasette-llm 0.3a0",
+        "跟进：LLM UI Smells & How to Avoid Them"
       ],
       "sections": [
         {
           "title": "Agent 与研发提效",
           "items": [
+            {
+              "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+              "summary": "Software has become a cornerstone of modern society, making it critical to identify software bugs before they reach production systems. Fuzzing is one of the most widely adopted and powerful approaches for bug detection. While Large Language Models (LLMs) and agents have shown p…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_9cba5812935d72907d808364"
+              ],
+              "confidence": 92
+            },
             {
               "title": "Burj Khalifa builder bets on AI agents and warns labs they&#039;ll face lawsuits if they can&#039;t keep their models in check",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he compl…",
@@ -195,26 +183,6 @@
                 "local_24dc862f9d98070121761f12"
               ],
               "confidence": 86
-            },
-            {
-              "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
-              "summary": "Vision-language-action (VLA) models follow language commands across many scenes, yet struggle with vague or knowledge-intensive instructions, multi-step tasks and recovery. A vision-language orchestrator that hands a VLA one subgoal at a time can follow such instructions, but th…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_1b3cbb1bdde125817c372630"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
-              "summary": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated the…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_b5fe72a3692aa98d7b3661fe"
-              ],
-              "confidence": 92
             },
             {
               "title": "DeepSeek vs Claude: Price, Quality and Real Usage",
@@ -257,6 +225,16 @@
           "title": "模型与基础设施",
           "items": [
             {
+              "title": "datasette-llm 0.3a0",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. C…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_14aab6a312147f9a4dc62195"
+              ],
+              "confidence": 82
+            },
+            {
               "title": "LLM UI Smells & How to Avoid Them",
               "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design t…",
               "insightLabel": "关注",
@@ -277,26 +255,6 @@
               "confidence": 74
             },
             {
-              "title": "Rethinking Text-First Pretraining for Audio Language Models",
-              "summary": "How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through continued pretraining. This text…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_9b62192b765c15b858bf42ae"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
-              "summary": "Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax normalization. We introduce Level of Detail (LoD) Attention, a training-free approximation to dense softmax attent…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_148c8a36093a92214ccf9fc9"
-              ],
-              "confidence": 92
-            },
-            {
               "title": "LLM Rankings",
               "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
               "insightLabel": "关注",
@@ -310,25 +268,23 @@
         }
       ],
       "referencedFeedItemIds": [
+        "local_9cba5812935d72907d808364",
         "local_24dc862f9d98070121761f12",
         "local_74c59c0770275e62a4fb3d9d",
+        "local_14aab6a312147f9a4dc62195",
         "local_f6dd1f429d20d0f7b04d23b5",
         "local_b900a6dae640cc77d18ddb3b",
-        "local_9b62192b765c15b858bf42ae",
-        "local_148c8a36093a92214ccf9fc9",
-        "local_1b3cbb1bdde125817c372630",
-        "local_b5fe72a3692aa98d7b3661fe",
         "local_5955d25526f3e6d82ebc0a44",
         "local_4e80d233a2b18a77367e6cf3",
         "local_3daa12c7229bb49262b53f9a"
       ],
-      "generatedAt": "2026-12-08T00:52:56.305Z",
+      "generatedAt": "2026-12-08T11:57:04.517Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-08T00:52:56.305Z",
+  "generatedAt": "2026-12-08T11:57:04.517Z",
   "collectorName": "local-source-collector"
 }

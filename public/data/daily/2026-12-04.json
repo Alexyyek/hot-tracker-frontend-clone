@@ -5,43 +5,23 @@
       "topicId": "ai",
       "reportDate": "2026-12-04",
       "title": "AI日报",
-      "mainLine": "今日筛出 9 条 AI 技术信号，优先看 「Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents」、「Building an OWL 2 DL reasoner with coding agents: development method and system description」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 7 条 AI 技术信号，优先看 「Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research」、「Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Building an OWL 2 DL reasoner with coding agents: development method and system description",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：BAIR at NeurIPS 2026"
       ],
       "watchItems": [
-        "跟进：Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents",
-        "跟进：Building an OWL 2 DL reasoner with coding agents: development method and system description",
         "跟进：Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research",
         "跟进：Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research",
-        "跟进：BAIR at NeurIPS 2026"
+        "跟进：BAIR at NeurIPS 2026",
+        "跟进：Measuring model capabilities for pacing the frontier",
+        "跟进：Measuring model capabilities for pacing the frontier"
       ],
       "sections": [
         {
           "title": "Agent 与研发提效",
           "items": [
-            {
-              "title": "Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents",
-              "summary": "Coding agents open many pull requests (PRs), and some redo work that is already open, costing maintainers a needless review. Jinx is an open-source GitHub Action and CLI that compares a new PR with every open PR in the repository and posts one comment naming likely duplicates, e…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_7626627aff4b0a33f10a12c0"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Building an OWL 2 DL reasoner with coding agents: development method and system description",
-              "summary": "Kobayashi-MaRust (KM) is an OWL 2 DL reasoner of about a million lines of Rust and Lean 4, written by coding agents under the direction of one researcher between June and December 2026. On the ORE 2015 corpus it classifies all but two of the ontologies that have a reference answ…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_19a34fbc6b2909de05182001"
-              ],
-              "confidence": 92
-            },
             {
               "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 - MiniMax Research",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：We recently released MiniMax M4, setting a new state of the art among open-weight models across coding, long-horizon agentic tasks, and multimodal reasoning.",
@@ -69,6 +49,16 @@
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
                 "local_511af67300204b0638be6e9f"
+              ],
+              "confidence": 70
+            },
+            {
+              "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare session at NVIDIA GTC Washington, D.C.",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_66020b6ca8e3652ce530bd83"
               ],
               "confidence": 70
             }
@@ -111,8 +101,6 @@
         }
       ],
       "referencedFeedItemIds": [
-        "local_7626627aff4b0a33f10a12c0",
-        "local_19a34fbc6b2909de05182001",
         "local_26ec37a23af7c671ab45979e",
         "local_3d64cf7c48f81aadfc353b3b",
         "local_e8029851cea849a6520afef5",
@@ -121,7 +109,7 @@
         "local_511af67300204b0638be6e9f",
         "local_66020b6ca8e3652ce530bd83"
       ],
-      "generatedAt": "2026-12-08T00:52:56.322Z",
+      "generatedAt": "2026-12-08T11:57:04.533Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -214,13 +202,13 @@
         "local_511af67300204b0638be6e9f",
         "local_66020b6ca8e3652ce530bd83"
       ],
-      "generatedAt": "2026-12-08T00:52:56.322Z",
+      "generatedAt": "2026-12-08T11:57:04.533Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-08T00:52:56.322Z",
+  "generatedAt": "2026-12-08T11:57:04.533Z",
   "collectorName": "local-source-collector"
 }

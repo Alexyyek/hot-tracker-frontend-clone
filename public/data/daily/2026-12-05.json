@@ -5,7 +5,7 @@
       "topicId": "ai",
       "reportDate": "2026-12-05",
       "title": "AI日报",
-      "mainLine": "今日筛出 8 条 AI 技术信号，优先看 「Fantastic ML Discoveries and Where to Find Them」、「Safety Nudges: Supporting User Judgment in the Age of AI Chatbots」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 6 条 AI 技术信号，优先看 「Fantastic ML Discoveries and Where to Find Them」、「Safety Nudges: Supporting User Judgment in the Age of AI Chatbots」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Fantastic ML Discoveries and Where to Find Them",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
@@ -88,31 +88,6 @@
               "confidence": 90
             }
           ]
-        },
-        {
-          "title": "Agent 与研发提效",
-          "items": [
-            {
-              "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
-              "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Op…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_4d19c0bea12ce963ba6f33e3"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Generate First, Fix Together: A Future for Open Source? Insights from Mining the Agentic Development of ArtCraft",
-              "summary": "ArtCraft is an open-source project in which a small core team used coding agents to build replicas of widely used commercial applications. After reports in forums and tech media, hundreds of external contributors joined, many of them using agents themselves. We mine the GitHub r…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_4b5e9cd850b0120379238eac"
-              ],
-              "confidence": 92
-            }
-          ]
         }
       ],
       "referencedFeedItemIds": [
@@ -121,11 +96,9 @@
         "local_46de512be0c4c71d8e060b42",
         "local_f14bfca9e3890954a65dfdb8",
         "local_1c768608516ace784cd26beb",
-        "local_4d19c0bea12ce963ba6f33e3",
-        "local_4b5e9cd850b0120379238eac",
         "local_9e73dba7900cb41f05220735"
       ],
-      "generatedAt": "2026-12-08T00:52:56.316Z",
+      "generatedAt": "2026-12-08T11:57:04.528Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -201,13 +174,13 @@
         "local_1c768608516ace784cd26beb",
         "local_9e73dba7900cb41f05220735"
       ],
-      "generatedAt": "2026-12-08T00:52:56.316Z",
+      "generatedAt": "2026-12-08T11:57:04.528Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-08T00:52:56.316Z",
+  "generatedAt": "2026-12-08T11:57:04.528Z",
   "collectorName": "local-source-collector"
 }
