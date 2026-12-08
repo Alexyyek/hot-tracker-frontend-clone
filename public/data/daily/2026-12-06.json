@@ -5,45 +5,19 @@
       "topicId": "ai",
       "reportDate": "2026-12-06",
       "title": "AI日报",
-      "mainLine": "今日筛出 9 条 AI 技术信号，优先看 「Less news coverage pushed Claude users to seek more voting guidance」、「The Making of Claude Code」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 4 条 AI 技术信号，优先看 「The Making of Claude Code」、「The Making of Claude Code」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Less news coverage pushed Claude users to seek more voting guidance",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：The Making of Claude Code",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：The Making of Claude Code"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：The Making of Claude Code",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)"
       ],
       "watchItems": [
-        "跟进：Less news coverage pushed Claude users to seek more voting guidance",
         "跟进：The Making of Claude Code",
         "跟进：The Making of Claude Code",
-        "跟进：AI models may be building Plato&#039;s vision of one shared factual world",
-        "跟进：A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web"
+        "跟进：Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+        "跟进：datasette-llm 0.2a0"
       ],
       "sections": [
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "Less news coverage pushed Claude users to seek more voting guidance",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often …",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_ed448f811a52a1a481e02b52"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_a03a1cc6336bd9a8f1166416"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
         {
           "title": "Agent 与研发提效",
           "items": [
@@ -68,16 +42,6 @@
               "confidence": 92
             },
             {
-              "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 t…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_252e80adc7adb7f6b2e30f3a"
-              ],
-              "confidence": 90
-            },
-            {
               "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite dat…",
               "insightLabel": "关注",
@@ -98,45 +62,15 @@
               "confidence": 92
             }
           ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "AI models may be building Plato&#039;s vision of one shared factual world",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain acce…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_6a69dce2f30f93884e0fcfe7"
-              ],
-              "confidence": 86
-            },
-            {
-              "title": "Quoting Joint statement from OpenAI and Anthropic",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_c145b543d7b241488f3bb439"
-              ],
-              "confidence": 92
-            }
-          ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_ed448f811a52a1a481e02b52",
         "local_b95f21e74bcf97eec490295c",
         "local_2ffb3675994189b5a96b5057",
-        "local_6a69dce2f30f93884e0fcfe7",
-        "local_252e80adc7adb7f6b2e30f3a",
-        "local_a03a1cc6336bd9a8f1166416",
         "local_60938a0ff46116e03e5a29a3",
-        "local_51d3b72bea3315dae79b8363",
-        "local_c145b543d7b241488f3bb439"
+        "local_51d3b72bea3315dae79b8363"
       ],
-      "generatedAt": "2026-12-07T11:33:44.817Z",
+      "generatedAt": "2026-12-08T00:52:56.311Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -174,13 +108,13 @@
       "referencedFeedItemIds": [
         "local_2ffb3675994189b5a96b5057"
       ],
-      "generatedAt": "2026-12-07T11:33:44.817Z",
+      "generatedAt": "2026-12-08T00:52:56.311Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-07T11:33:44.818Z",
+  "generatedAt": "2026-12-08T00:52:56.311Z",
   "collectorName": "local-source-collector"
 }
