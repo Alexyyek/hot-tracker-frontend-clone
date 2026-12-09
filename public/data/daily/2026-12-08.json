@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-08",
       "title": "AI日报",
-      "mainLine": "今日筛出 16 条 AI 技术信号，优先看 「Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell」、「Anthropic tells companies to check whether simple code will do before building an AI agent」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell」、「Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Anthropic tells companies to check whether simple code will do before building an AI agent",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI systems raise more money and collect more signatures than seasoned pros"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation"
       ],
       "watchItems": [
         "跟进：Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
-        "跟进：Anthropic tells companies to check whether simple code will do before building an AI agent",
-        "跟进：AI systems raise more money and collect more signatures than seasoned pros",
-        "跟进：Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation",
-        "跟进：Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control"
+        "跟进：Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
+        "跟进：SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
+        "跟进：Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+        "跟进：Anthropic tells companies to check whether simple code will do before building an AI agent"
       ],
       "sections": [
         {
@@ -33,42 +33,42 @@
               "confidence": 90
             },
             {
+              "title": "Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
+              "summary": "Natural language visualization (NL2Vis) systems increasingly answer a request by generating chart code, yet generated code does not always run, and code that runs can still draw the wrong chart. We present a multiagent NL2Vis framework that treats execution as a delivery contrac…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_a35d1e6b62531c81eef517a5"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
+              "summary": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correc…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_f83a8167aa08fdbb7ac9a906"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+              "summary": "Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library across source tasks. C…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_3bdfa03550a236d97746b94d"
+              ],
+              "confidence": 92
+            },
+            {
               "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, a…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
                 "local_82aa7b66f19a3a660fed7d82"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
-              "summary": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for this is well explored, the interaction design of deploying such pipelines to users…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_ebedcd4ae1acef5437aeb6c5"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
-              "summary": "Humanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. Simulation is a scalable alternative, but existing humanoid benchmarks assembl…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_344d7b286474ac4a4bbb8698"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization fa…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_3fafa912f75396a1a80f74b8"
               ],
               "confidence": 92
             }
@@ -88,36 +88,6 @@
               "confidence": 78
             },
             {
-              "title": "Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control",
-              "summary": "Input prompts to text-to-image models leave many visual choices unspecified, with few ways to explore them. We introduce wizmos (word gizmos): reusable, parameterized controls attached to prompt words, mapping meaningful attribute parameters to corresponding visual changes. Each…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_3102ff4f8203db35652f0098"
-              ],
-              "confidence": 86
-            },
-            {
-              "title": "Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4",
-              "summary": "Since Minsky and Papert (1969), the exclusive-OR (XOR) parity task has stood as the canonical mathematical obstruction demonstrating that a single affine linear threshold unit achieves at most 3/4 (75%) accuracy without parameterized hidden layers. Preserving that affine impossi…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_a3fc1621ce3fef6a5d8c4b26"
-              ],
-              "confidence": 86
-            },
-            {
-              "title": "A web app for running live transcription through Cohere Transcribe 2",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for …",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_ccb8ab94ff7aba5129c12d05"
-              ],
-              "confidence": 86
-            },
-            {
               "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
               "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray &#038; Christmas. That sounds like a lot. But in a late 2025 survey, 59 percent of H…",
               "insightLabel": "关注",
@@ -130,30 +100,15 @@
           ]
         },
         {
-          "title": "物流、地址与召排",
-          "items": [
-            {
-              "title": "Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation",
-              "summary": "I distilled Wav2Nano, a 157 KB speech model with roughly 10,000 times fewer parameters than its WavLM teacher, to estimate vocal affect on iPhone and Android. The model scores how energized, assertive, and positive or negative a voice sounds. For ten seconds of speech, Wav2Nano …",
-              "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
-              "sourceFeedItemIds": [
-                "local_2f7c69a419dea8313a5d3bab"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
-        {
           "title": "模型与基础设施",
           "items": [
             {
-              "title": "Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation",
-              "summary": "Conventional neural architectures store O(W) floating-point weight tensors, creating memory bottlenecks and preventing native execution inside deterministic virtual machines such as the Ethereum Virtual Machine (EVM). While feedforward ReLU verification is NP-complete via SMT an…",
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_0fc6391cb3032de3acd59a2a"
+                "local_bf3f47695dd2092075929f79"
               ],
               "confidence": 92
             },
@@ -166,16 +121,6 @@
                 "local_cf5a780afdfa73f64352296b"
               ],
               "confidence": 82
-            },
-            {
-              "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem,…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_a4ab27cfe016f0fd912dd9a2"
-              ],
-              "confidence": 92
             },
             {
               "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -192,23 +137,18 @@
       ],
       "referencedFeedItemIds": [
         "local_57d9413cf24e515faeb96609",
+        "local_a35d1e6b62531c81eef517a5",
+        "local_f83a8167aa08fdbb7ac9a906",
+        "local_3bdfa03550a236d97746b94d",
         "local_82aa7b66f19a3a660fed7d82",
         "local_1ab56d7979abe7013369c175",
-        "local_2f7c69a419dea8313a5d3bab",
-        "local_3102ff4f8203db35652f0098",
-        "local_0fc6391cb3032de3acd59a2a",
-        "local_a3fc1621ce3fef6a5d8c4b26",
+        "local_bf3f47695dd2092075929f79",
         "local_cf5a780afdfa73f64352296b",
-        "local_a4ab27cfe016f0fd912dd9a2",
-        "local_ccb8ab94ff7aba5129c12d05",
-        "local_ebedcd4ae1acef5437aeb6c5",
         "local_e702acbd068182d1436e4fb6",
         "local_97800b53a5e6e2a3595e9b1a",
-        "local_344d7b286474ac4a4bbb8698",
-        "local_3fafa912f75396a1a80f74b8",
-        "local_a92def4a231e9164a1dccbd5"
+        "local_3fafa912f75396a1a80f74b8"
       ],
-      "generatedAt": "2026-12-08T23:36:09.072Z",
+      "generatedAt": "2026-12-09T08:01:00.738Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -277,13 +217,13 @@
         "local_97800b53a5e6e2a3595e9b1a",
         "local_3fafa912f75396a1a80f74b8"
       ],
-      "generatedAt": "2026-12-08T23:36:09.072Z",
+      "generatedAt": "2026-12-09T08:01:00.738Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-08T23:36:09.072Z",
+  "generatedAt": "2026-12-09T08:01:00.738Z",
   "collectorName": "local-source-collector"
 }

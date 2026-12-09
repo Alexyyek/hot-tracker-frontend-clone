@@ -5,55 +5,16 @@
       "topicId": "ai",
       "reportDate": "2026-12-07",
       "title": "AI日报",
-      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers」、「Carnegie Mellon at NeurIPS 2026」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 2 条 AI 技术信号，优先看 「Carnegie Mellon at NeurIPS 2026」、「Cloud Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Carnegie Mellon at NeurIPS 2026",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LLM Rankings"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Cloud Agents"
       ],
       "watchItems": [
-        "跟进：SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
         "跟进：Carnegie Mellon at NeurIPS 2026",
-        "跟进：LLM Rankings",
-        "跟进：DeepSeek vs Claude: Price, Quality and Real Usage",
         "跟进：Cloud Agents"
       ],
       "sections": [
-        {
-          "title": "Agent 与研发提效",
-          "items": [
-            {
-              "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
-              "summary": "Software has become a cornerstone of modern society, making it critical to identify software bugs before they reach production systems. Fuzzing is one of the most widely adopted and powerful approaches for bug detection. While Large Language Models (LLMs) and agents have shown p…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_9cba5812935d72907d808364"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "DeepSeek vs Claude: Price, Quality and Real Usage",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：DeepSeek vs Claude compared on price, benchmarks, real Claude Code session costs, and a measured coding task. DeepSeek costs far less; Claude scores higher.",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_4e80d233a2b18a77367e6cf3"
-              ],
-              "confidence": 82
-            },
-            {
-              "title": "Cloud Agents",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Run Agent in the cloud for continuous coding assistance.",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_5342719fe50a674bd9597790"
-              ],
-              "confidence": 82
-            }
-          ]
-        },
         {
           "title": "模型与基础设施",
           "items": [
@@ -66,28 +27,30 @@
                 "local_b900a6dae640cc77d18ddb3b"
               ],
               "confidence": 74
-            },
+            }
+          ]
+        },
+        {
+          "title": "Agent 与研发提效",
+          "items": [
             {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
+              "title": "Cloud Agents",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Run Agent in the cloud for continuous coding assistance.",
               "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_5955d25526f3e6d82ebc0a44"
+                "local_5342719fe50a674bd9597790"
               ],
-              "confidence": 92
+              "confidence": 82
             }
           ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_9cba5812935d72907d808364",
         "local_b900a6dae640cc77d18ddb3b",
-        "local_5955d25526f3e6d82ebc0a44",
-        "local_4e80d233a2b18a77367e6cf3",
         "local_5342719fe50a674bd9597790"
       ],
-      "generatedAt": "2026-12-08T23:36:09.078Z",
+      "generatedAt": "2026-12-09T08:01:00.742Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -98,55 +61,16 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-07",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers」、「Carnegie Mellon at NeurIPS 2026」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 2 条 AI 技术信号，优先看 「Carnegie Mellon at NeurIPS 2026」、「Cloud Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Carnegie Mellon at NeurIPS 2026",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LLM Rankings"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Cloud Agents"
       ],
       "watchItems": [
-        "跟进：SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
         "跟进：Carnegie Mellon at NeurIPS 2026",
-        "跟进：LLM Rankings",
-        "跟进：DeepSeek vs Claude: Price, Quality and Real Usage",
         "跟进：Cloud Agents"
       ],
       "sections": [
-        {
-          "title": "Agent 与研发提效",
-          "items": [
-            {
-              "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
-              "summary": "Software has become a cornerstone of modern society, making it critical to identify software bugs before they reach production systems. Fuzzing is one of the most widely adopted and powerful approaches for bug detection. While Large Language Models (LLMs) and agents have shown p…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_9cba5812935d72907d808364"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "DeepSeek vs Claude: Price, Quality and Real Usage",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：DeepSeek vs Claude compared on price, benchmarks, real Claude Code session costs, and a measured coding task. DeepSeek costs far less; Claude scores higher.",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_4e80d233a2b18a77367e6cf3"
-              ],
-              "confidence": 82
-            },
-            {
-              "title": "Cloud Agents",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Run Agent in the cloud for continuous coding assistance.",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_5342719fe50a674bd9597790"
-              ],
-              "confidence": 82
-            }
-          ]
-        },
         {
           "title": "模型与基础设施",
           "items": [
@@ -159,34 +83,36 @@
                 "local_b900a6dae640cc77d18ddb3b"
               ],
               "confidence": 74
-            },
+            }
+          ]
+        },
+        {
+          "title": "Agent 与研发提效",
+          "items": [
             {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
+              "title": "Cloud Agents",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Run Agent in the cloud for continuous coding assistance.",
               "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_5955d25526f3e6d82ebc0a44"
+                "local_5342719fe50a674bd9597790"
               ],
-              "confidence": 92
+              "confidence": 82
             }
           ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_9cba5812935d72907d808364",
         "local_b900a6dae640cc77d18ddb3b",
-        "local_5955d25526f3e6d82ebc0a44",
-        "local_4e80d233a2b18a77367e6cf3",
         "local_5342719fe50a674bd9597790"
       ],
-      "generatedAt": "2026-12-08T23:36:09.078Z",
+      "generatedAt": "2026-12-09T08:01:00.742Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-08T23:36:09.078Z",
+  "generatedAt": "2026-12-09T08:01:00.743Z",
   "collectorName": "local-source-collector"
 }
