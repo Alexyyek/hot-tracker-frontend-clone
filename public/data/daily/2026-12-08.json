@@ -5,7 +5,7 @@
       "topicId": "ai",
       "reportDate": "2026-12-08",
       "title": "AI日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell」、「Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 8 条 AI 技术信号，优先看 「Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell」、「Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
@@ -16,7 +16,7 @@
         "跟进：Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
         "跟进：SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
         "跟进：Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
-        "跟进：Anthropic tells companies to check whether simple code will do before building an AI agent"
+        "跟进：LLM Rankings"
       ],
       "sections": [
         {
@@ -63,39 +63,14 @@
               "confidence": 92
             },
             {
-              "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, a…",
+              "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization fa…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_82aa7b66f19a3a660fed7d82"
+                "local_3fafa912f75396a1a80f74b8"
               ],
               "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "AI systems raise more money and collect more signatures than seasoned pros",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute A…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_1ab56d7979abe7013369c175"
-              ],
-              "confidence": 78
-            },
-            {
-              "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray &#038; Christmas. That sounds like a lot. But in a late 2025 survey, 59 percent of H…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_e702acbd068182d1436e4fb6"
-              ],
-              "confidence": 74
             }
           ]
         },
@@ -140,15 +115,12 @@
         "local_a35d1e6b62531c81eef517a5",
         "local_f83a8167aa08fdbb7ac9a906",
         "local_3bdfa03550a236d97746b94d",
-        "local_82aa7b66f19a3a660fed7d82",
-        "local_1ab56d7979abe7013369c175",
         "local_bf3f47695dd2092075929f79",
         "local_cf5a780afdfa73f64352296b",
-        "local_e702acbd068182d1436e4fb6",
         "local_97800b53a5e6e2a3595e9b1a",
         "local_3fafa912f75396a1a80f74b8"
       ],
-      "generatedAt": "2026-12-09T08:01:00.738Z",
+      "generatedAt": "2026-12-09T23:29:59.434Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -217,13 +189,13 @@
         "local_97800b53a5e6e2a3595e9b1a",
         "local_3fafa912f75396a1a80f74b8"
       ],
-      "generatedAt": "2026-12-09T08:01:00.738Z",
+      "generatedAt": "2026-12-09T23:29:59.434Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-09T08:01:00.738Z",
+  "generatedAt": "2026-12-09T23:29:59.434Z",
   "collectorName": "local-source-collector"
 }
