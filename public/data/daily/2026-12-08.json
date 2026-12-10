@@ -5,18 +5,17 @@
       "topicId": "ai",
       "reportDate": "2026-12-08",
       "title": "AI日报",
-      "mainLine": "今日筛出 8 条 AI 技术信号，优先看 「Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell」、「Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 4 条 AI 技术信号，优先看 「Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell」、「LLM Refusal: How to Detect It and Fall Back」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LLM Refusal: How to Detect It and Fall Back",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Join Google and Kaggle’s new AI Evaluation Intensive"
       ],
       "watchItems": [
         "跟进：Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
-        "跟进：Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
-        "跟进：SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
-        "跟进：Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
-        "跟进：LLM Rankings"
+        "跟进：LLM Refusal: How to Detect It and Fall Back",
+        "跟进：Join Google and Kaggle’s new AI Evaluation Intensive",
+        "跟进：From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta"
       ],
       "sections": [
         {
@@ -33,36 +32,6 @@
               "confidence": 90
             },
             {
-              "title": "Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
-              "summary": "Natural language visualization (NL2Vis) systems increasingly answer a request by generating chart code, yet generated code does not always run, and code that runs can still draw the wrong chart. We present a multiagent NL2Vis framework that treats execution as a delivery contrac…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_a35d1e6b62531c81eef517a5"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
-              "summary": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correc…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_f83a8167aa08fdbb7ac9a906"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
-              "summary": "Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library across source tasks. C…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_3bdfa03550a236d97746b94d"
-              ],
-              "confidence": 92
-            },
-            {
               "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization fa…",
               "insightLabel": "关注",
@@ -77,16 +46,6 @@
         {
           "title": "模型与基础设施",
           "items": [
-            {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_bf3f47695dd2092075929f79"
-              ],
-              "confidence": 92
-            },
             {
               "title": "LLM Refusal: How to Detect It and Fall Back",
               "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Most LLM refusals come back as a normal 200 reply, so routing fallbacks never see them. We tested five models and built a detect-and-retry loop.",
@@ -112,15 +71,11 @@
       ],
       "referencedFeedItemIds": [
         "local_57d9413cf24e515faeb96609",
-        "local_a35d1e6b62531c81eef517a5",
-        "local_f83a8167aa08fdbb7ac9a906",
-        "local_3bdfa03550a236d97746b94d",
-        "local_bf3f47695dd2092075929f79",
         "local_cf5a780afdfa73f64352296b",
         "local_97800b53a5e6e2a3595e9b1a",
         "local_3fafa912f75396a1a80f74b8"
       ],
-      "generatedAt": "2026-12-09T23:29:59.434Z",
+      "generatedAt": "2026-12-10T11:38:58.638Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -189,13 +144,13 @@
         "local_97800b53a5e6e2a3595e9b1a",
         "local_3fafa912f75396a1a80f74b8"
       ],
-      "generatedAt": "2026-12-09T23:29:59.434Z",
+      "generatedAt": "2026-12-10T11:38:58.638Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-09T23:29:59.434Z",
+  "generatedAt": "2026-12-10T11:38:58.638Z",
   "collectorName": "local-source-collector"
 }
