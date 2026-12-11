@@ -5,33 +5,48 @@
       "topicId": "ai",
       "reportDate": "2026-12-10",
       "title": "AI日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「How a Swiss startup turned 50,000 neural networks into training data for a single AI model」、「Quoting Claude Model 4」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「Quoting Claude Model 4」、「Safety Nudges: Supporting User Judgment in the Age of AI Chatbots」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Claude Model 4",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Safety Nudges: Supporting User Judgment in the Age of AI Chatbots"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations"
       ],
       "watchItems": [
-        "跟进：How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
         "跟进：Quoting Claude Model 4",
         "跟进：Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
         "跟进：Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-        "跟进：LLM Rankings"
+        "跟进：LLM Rankings",
+        "跟进：Pairing Gemini 4 Neon, Nano Banana 3, and Claude Fable 5.2 for Better Landing Pages"
       ],
       "sections": [
         {
-          "title": "行业与公司",
+          "title": "模型与基础设施",
           "items": [
             {
-              "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with th…",
+              "title": "Quoting Claude Model 4",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore…",
               "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_c85f126c332c60c4a87a0bc0"
+                "local_0d262c0a021750220dec9fee"
               ],
-              "confidence": 74
+              "confidence": 92
             },
+            {
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_7f97e74da477df79500c0f4a"
+              ],
+              "confidence": 92
+            }
+          ]
+        },
+        {
+          "title": "行业与公司",
+          "items": [
             {
               "title": "Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
               "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Figure 1: Safety Nudges user interface. Image 1 shows an example conversation with a nudge, highlighting an inline “evidence span” that grounds the identified issue (A); the Issues detected chip appended to the most rec…",
@@ -65,33 +80,18 @@
           ]
         },
         {
-          "title": "模型与基础设施",
+          "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "Quoting Claude Model 4",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore…",
+              "title": "Pairing Gemini 4 Neon, Nano Banana 3, and Claude Fable 5.2 for Better Landing Pages",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：How we paired Gemini 4 Neon, Nano Banana 3, and Claude Fable 5.2 inside one agent via OpenRouter MCP to build an interactive physical-product landing page, plus the prompt you can adapt.",
               "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_0d262c0a021750220dec9fee"
+                "local_47670e8112772ed21b181f52"
               ],
               "confidence": 92
             },
-            {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_7f97e74da477df79500c0f4a"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "Agent 与研发提效",
-          "items": [
             {
               "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp) to serve…",
@@ -111,16 +111,6 @@
                 "local_db4e19fc8822237b55a63e9d"
               ],
               "confidence": 74
-            },
-            {
-              "title": "datasette-llama-server 0.1a0",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variati…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_d68431ce8d438099a1f55a05"
-              ],
-              "confidence": 92
             },
             {
               "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -146,19 +136,18 @@
         }
       ],
       "referencedFeedItemIds": [
-        "local_c85f126c332c60c4a87a0bc0",
         "local_0d262c0a021750220dec9fee",
         "local_8c55d89785818fa2a0fdffee",
         "local_d756aa2239d5a360a02d16b9",
         "local_7f97e74da477df79500c0f4a",
+        "local_47670e8112772ed21b181f52",
         "local_8d9e96fc81a2536d78e7978b",
         "local_db4e19fc8822237b55a63e9d",
-        "local_d68431ce8d438099a1f55a05",
         "local_727803ec1d02de5b16850ad2",
         "local_8598588a4ed0046423dad57f",
         "local_07c0026ccf51717f9ea891bc"
       ],
-      "generatedAt": "2026-12-11T04:50:05.493Z",
+      "generatedAt": "2026-12-11T22:00:53.395Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -227,13 +216,13 @@
         "local_8598588a4ed0046423dad57f",
         "local_07c0026ccf51717f9ea891bc"
       ],
-      "generatedAt": "2026-12-11T04:50:05.493Z",
+      "generatedAt": "2026-12-11T22:00:53.395Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-11T04:50:05.493Z",
+  "generatedAt": "2026-12-11T22:00:53.395Z",
   "collectorName": "local-source-collector"
 }
