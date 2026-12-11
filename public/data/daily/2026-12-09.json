@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-09",
       "title": "AI日报",
-      "mainLine": "今日筛出 7 条 AI 技术信号，优先看 「Can Your Agent's Memory Find the Answer? Introducing recall-eval」、「LLM Rankings」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 6 条 AI 技术信号，优先看 「Can Your Agent's Memory Find the Answer? Introducing recall-eval」、「Subagents: How They Work and When They Save Money」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LLM Rankings",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Subagents: How They Work and When They Save Money"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Subagents: How They Work and When They Save Money",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Cloud Agents"
       ],
       "watchItems": [
         "跟进：Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-        "跟进：LLM Rankings",
         "跟进：Subagents: How They Work and When They Save Money",
         "跟进：Cloud Agents",
-        "跟进：SPECTER3: Embeddings for scientific search and patent retrieval"
+        "跟进：SPECTER3: Embeddings for scientific search and patent retrieval",
+        "跟进：Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation"
       ],
       "sections": [
         {
@@ -55,31 +55,6 @@
           ]
         },
         {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_e40b4dce24c1773f6c11ee1e"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can...",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_03c7db5f76163130cb7a2517"
-              ],
-              "confidence": 82
-            }
-          ]
-        },
-        {
           "title": "物流、地址与召排",
           "items": [
             {
@@ -91,6 +66,21 @@
                 "local_a65e5f3be29f93eeab91ba43"
               ],
               "confidence": 70
+            }
+          ]
+        },
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can...",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_03c7db5f76163130cb7a2517"
+              ],
+              "confidence": 82
             }
           ]
         },
@@ -112,14 +102,13 @@
       ],
       "referencedFeedItemIds": [
         "local_e825a11d4cfc4baa5ca02a9a",
-        "local_e40b4dce24c1773f6c11ee1e",
         "local_71fa001fe9fb359aaf92a789",
         "local_6e7fe20c9f64fd3def7d9fbb",
         "local_a65e5f3be29f93eeab91ba43",
         "local_03c7db5f76163130cb7a2517",
         "local_de612674a346ff3b7f7fda14"
       ],
-      "generatedAt": "2026-12-10T11:38:58.633Z",
+      "generatedAt": "2026-12-11T04:50:05.500Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -175,13 +164,13 @@
         "local_03c7db5f76163130cb7a2517",
         "local_de612674a346ff3b7f7fda14"
       ],
-      "generatedAt": "2026-12-10T11:38:58.633Z",
+      "generatedAt": "2026-12-11T04:50:05.500Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-10T11:38:58.633Z",
+  "generatedAt": "2026-12-11T04:50:05.500Z",
   "collectorName": "local-source-collector"
 }
