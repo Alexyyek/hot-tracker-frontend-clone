@@ -5,32 +5,77 @@
       "topicId": "ai",
       "reportDate": "2026-12-11",
       "title": "AI日报",
-      "mainLine": "今日筛出 12 条 AI 技术信号，优先看 「Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold」、「Unpatched critical vulnerabilities in orjson」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 13 条 AI 技术信号，优先看 「Unpatched critical vulnerabilities in orjson」、「OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Unpatched critical vulnerabilities in orjson",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization"
       ],
       "watchItems": [
-        "跟进：Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
         "跟进：Unpatched critical vulnerabilities in orjson",
+        "跟进：OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
         "跟进：EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
         "跟进：Preserving Task Principles in Recursive Self-Play",
         "跟进：Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead"
       ],
       "sections": [
         {
-          "title": "行业与公司",
+          "title": "模型与基础设施",
           "items": [
             {
-              "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building production-ready improvements on their own and defenses stil…",
+              "title": "Unpatched critical vulnerabilities in orjson",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_fc1bab037c32736a83d24930"
+              ],
+              "confidence": 78
+            },
+            {
+              "title": "Circuits Updates — December 2026",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：A short update on new evals and improvements for natural language autoencoders.",
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_5434ea9a5898ac5163d83749"
+                "local_5f97efca6dfd8f7a436dc0f0"
+              ],
+              "confidence": 70
+            },
+            {
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_dd323f0f5d30dab06f1853b5"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_440fee9e648a2b85f8ef4f80"
               ],
               "confidence": 82
+            }
+          ]
+        },
+        {
+          "title": "行业与公司",
+          "items": [
+            {
+              "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+              "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate acros…",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_a8cad1c5c0244258fd7f2244"
+              ],
+              "confidence": 92
             },
             {
               "title": "Preserving Task Principles in Recursive Self-Play",
@@ -51,41 +96,6 @@
                 "local_e8bfd1efcba8cd16e9230009"
               ],
               "confidence": 92
-            },
-            {
-              "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
-              "summary": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yi…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_880e140cd3380a1fb872b338"
-              ],
-              "confidence": 82
-            }
-          ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "Unpatched critical vulnerabilities in orjson",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_fc1bab037c32736a83d24930"
-              ],
-              "confidence": 78
-            },
-            {
-              "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_440fee9e648a2b85f8ef4f80"
-              ],
-              "confidence": 82
             }
           ]
         },
@@ -146,12 +156,13 @@
         }
       ],
       "referencedFeedItemIds": [
-        "local_5434ea9a5898ac5163d83749",
         "local_fc1bab037c32736a83d24930",
+        "local_a8cad1c5c0244258fd7f2244",
         "local_179038fd707754e483195b98",
         "local_933623ecb61c716b6cf46e97",
         "local_e8bfd1efcba8cd16e9230009",
-        "local_880e140cd3380a1fb872b338",
+        "local_5f97efca6dfd8f7a436dc0f0",
+        "local_dd323f0f5d30dab06f1853b5",
         "local_f1295b39eda5c17dd244d357",
         "local_d71a8b6639aa2343b3051e5a",
         "local_c5ae8cf4ee836f58166bc95d",
@@ -159,7 +170,7 @@
         "local_50a0107b3746c94e9502158c",
         "local_440fee9e648a2b85f8ef4f80"
       ],
-      "generatedAt": "2026-12-11T22:00:53.388Z",
+      "generatedAt": "2026-12-12T11:56:20.785Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -170,16 +181,43 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-11",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 2 条 AI 技术信号，优先看 「Develop NVIDIA OptiX Applications Faster with MockOptix」、「How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 3 条 AI 技术信号，优先看 「Circuits Updates — December 2026」、「Develop NVIDIA OptiX Applications Faster with MockOptix」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Circuits Updates — December 2026",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Develop NVIDIA OptiX Applications Faster with MockOptix",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE"
       ],
       "watchItems": [
+        "跟进：Circuits Updates — December 2026",
         "跟进：Develop NVIDIA OptiX Applications Faster with MockOptix",
         "跟进：How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE"
       ],
       "sections": [
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "Circuits Updates — December 2026",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：A short update on new evals and improvements for natural language autoencoders.",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_5f97efca6dfd8f7a436dc0f0"
+              ],
+              "confidence": 70
+            },
+            {
+              "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_440fee9e648a2b85f8ef4f80"
+              ],
+              "confidence": 82
+            }
+          ]
+        },
         {
           "title": "Agent 与研发提效",
           "items": [
@@ -194,34 +232,20 @@
               "confidence": 92
             }
           ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_440fee9e648a2b85f8ef4f80"
-              ],
-              "confidence": 82
-            }
-          ]
         }
       ],
       "referencedFeedItemIds": [
+        "local_5f97efca6dfd8f7a436dc0f0",
         "local_50a0107b3746c94e9502158c",
         "local_440fee9e648a2b85f8ef4f80"
       ],
-      "generatedAt": "2026-12-11T22:00:53.388Z",
+      "generatedAt": "2026-12-12T11:56:20.785Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-11T22:00:53.388Z",
+  "generatedAt": "2026-12-12T11:56:20.785Z",
   "collectorName": "local-source-collector"
 }
