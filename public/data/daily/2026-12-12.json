@@ -5,45 +5,19 @@
       "topicId": "ai",
       "reportDate": "2026-12-12",
       "title": "AI日报",
-      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「LLM Rankings」、「Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 4 条 AI 技术信号，优先看 「Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)」、「Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LLM Rankings",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics"
       ],
       "watchItems": [
-        "跟进：LLM Rankings",
         "跟进：Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "跟进：Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
-        "跟进：GPT-6.3 Astra",
-        "跟进：datasette-graphql 3.2a0"
+        "跟进：PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+        "跟进：RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement"
       ],
       "sections": [
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_e9730ba48d9c67f6dbc55c7c"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "GPT-6.3 Astra",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Ne…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_c9b0465dcd2c34271ca341ea"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
         {
           "title": "Agent 与研发提效",
           "items": [
@@ -68,26 +42,35 @@
               "confidence": 78
             },
             {
-              "title": "datasette-graphql 3.2a0",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated i…",
+              "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+              "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost signif…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_32b9bc96315aa18e1dfe05fa"
+                "local_13df37cca6cefffdcdda1f6a"
               ],
-              "confidence": 78
+              "confidence": 92
+            },
+            {
+              "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+              "summary": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine le…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_208971ceda9560aff3820db5"
+              ],
+              "confidence": 92
             }
           ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_e9730ba48d9c67f6dbc55c7c",
         "local_8d4be554a24188d3ac7b2bf3",
         "local_77c17fdb6e3eefb6a9dd16a5",
-        "local_c9b0465dcd2c34271ca341ea",
-        "local_32b9bc96315aa18e1dfe05fa"
+        "local_13df37cca6cefffdcdda1f6a",
+        "local_208971ceda9560aff3820db5"
       ],
-      "generatedAt": "2026-12-13T19:36:31.415Z",
+      "generatedAt": "2026-12-14T08:51:25.509Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -125,13 +108,13 @@
       "referencedFeedItemIds": [
         "local_77c17fdb6e3eefb6a9dd16a5"
       ],
-      "generatedAt": "2026-12-13T19:36:31.415Z",
+      "generatedAt": "2026-12-14T08:51:25.509Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-13T19:36:31.415Z",
+  "generatedAt": "2026-12-14T08:51:25.509Z",
   "collectorName": "local-source-collector"
 }

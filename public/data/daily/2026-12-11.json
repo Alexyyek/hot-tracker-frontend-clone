@@ -5,105 +5,50 @@
       "topicId": "ai",
       "reportDate": "2026-12-11",
       "title": "AI日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling」、「EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot」、「OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Preserving Task Principles in Recursive Self-Play"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Circuits Updates — December 2026"
       ],
       "watchItems": [
-        "跟进：OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-        "跟进：EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-        "跟进：Preserving Task Principles in Recursive Self-Play",
-        "跟进：Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-        "跟进：Circuits Updates — December 2026"
+        "跟进：Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+        "跟进：OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+        "跟进：Circuits Updates — December 2026",
+        "跟进：Develop NVIDIA OptiX Applications Faster with MockOptix",
+        "跟进：How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE"
       ],
       "sections": [
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-              "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate acros…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_a8cad1c5c0244258fd7f2244"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Preserving Task Principles in Recursive Self-Play",
-              "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principle…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_933623ecb61c716b6cf46e97"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-              "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing sho…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_e8bfd1efcba8cd16e9230009"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
         {
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-              "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidel…",
+              "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+              "summary": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and rea…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_179038fd707754e483195b98"
+                "local_f8019d2f82da8e94a97a0e82"
               ],
               "confidence": 92
             },
             {
-              "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-              "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot spe…",
+              "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+              "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_f1295b39eda5c17dd244d357"
+                "local_4eb89d6bcb99de1b82b30680"
               ],
               "confidence": 92
             },
             {
-              "title": "Agentic Video Motion Editing with Point Tracks",
-              "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instructio…",
+              "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_d71a8b6639aa2343b3051e5a"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-              "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_c5ae8cf4ee836f58166bc95d"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "How AI Agents Refactor, and How We Perceive It",
-              "summary": "Artificial intelligence (AI) coding agents are rapidly gaining traction and are increasingly employed across a wide range of software engineering tasks. As AI-assisted refactoring tools become more integrated into development workflows, there remains a limited understanding of h…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_225f9388f151fc2fc77e9186"
+                "local_50a0107b3746c94e9502158c"
               ],
               "confidence": 92
             }
@@ -136,19 +81,13 @@
         }
       ],
       "referencedFeedItemIds": [
-        "local_a8cad1c5c0244258fd7f2244",
-        "local_179038fd707754e483195b98",
-        "local_933623ecb61c716b6cf46e97",
-        "local_e8bfd1efcba8cd16e9230009",
+        "local_f8019d2f82da8e94a97a0e82",
+        "local_4eb89d6bcb99de1b82b30680",
         "local_5f97efca6dfd8f7a436dc0f0",
-        "local_f1295b39eda5c17dd244d357",
-        "local_d71a8b6639aa2343b3051e5a",
-        "local_c5ae8cf4ee836f58166bc95d",
-        "local_225f9388f151fc2fc77e9186",
         "local_50a0107b3746c94e9502158c",
         "local_440fee9e648a2b85f8ef4f80"
       ],
-      "generatedAt": "2026-12-13T19:36:31.419Z",
+      "generatedAt": "2026-12-14T08:51:25.519Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -217,13 +156,13 @@
         "local_50a0107b3746c94e9502158c",
         "local_440fee9e648a2b85f8ef4f80"
       ],
-      "generatedAt": "2026-12-13T19:36:31.419Z",
+      "generatedAt": "2026-12-14T08:51:25.519Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-13T19:36:31.420Z",
+  "generatedAt": "2026-12-14T08:51:25.519Z",
   "collectorName": "local-source-collector"
 }
