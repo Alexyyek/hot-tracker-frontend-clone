@@ -5,55 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-11",
       "title": "AI日报",
-      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot」、「OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 3 条 AI 技术信号，优先看 「Circuits Updates — December 2026」、「Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Circuits Updates — December 2026"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Circuits Updates — December 2026",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Develop NVIDIA OptiX Applications Faster with MockOptix"
       ],
       "watchItems": [
-        "跟进：Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
-        "跟进：OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
         "跟进：Circuits Updates — December 2026",
-        "跟进：Develop NVIDIA OptiX Applications Faster with MockOptix",
-        "跟进：How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE"
+        "跟进：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+        "跟进：Develop NVIDIA OptiX Applications Faster with MockOptix"
       ],
       "sections": [
-        {
-          "title": "Agent 与研发提效",
-          "items": [
-            {
-              "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
-              "summary": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and rea…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_f8019d2f82da8e94a97a0e82"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-              "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_4eb89d6bcb99de1b82b30680"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_50a0107b3746c94e9502158c"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
         {
           "title": "模型与基础设施",
           "items": [
@@ -66,28 +29,41 @@
                 "local_5f97efca6dfd8f7a436dc0f0"
               ],
               "confidence": 70
+            }
+          ]
+        },
+        {
+          "title": "Agent 与研发提效",
+          "items": [
+            {
+              "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：See how developers are combining AI agents with NVIDIA Omniverse libraries to build simulation applications, test physical behavior and guide improvements.",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_c706151b426b1aa87f270773"
+              ],
+              "confidence": 86
             },
             {
-              "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
+              "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
               "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_440fee9e648a2b85f8ef4f80"
+                "local_50a0107b3746c94e9502158c"
               ],
-              "confidence": 82
+              "confidence": 92
             }
           ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_f8019d2f82da8e94a97a0e82",
-        "local_4eb89d6bcb99de1b82b30680",
         "local_5f97efca6dfd8f7a436dc0f0",
-        "local_50a0107b3746c94e9502158c",
-        "local_440fee9e648a2b85f8ef4f80"
+        "local_c706151b426b1aa87f270773",
+        "local_50a0107b3746c94e9502158c"
       ],
-      "generatedAt": "2026-12-14T08:51:25.519Z",
+      "generatedAt": "2026-12-15T06:40:58.483Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -98,16 +74,16 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-11",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 3 条 AI 技术信号，优先看 「Circuits Updates — December 2026」、「Develop NVIDIA OptiX Applications Faster with MockOptix」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 3 条 AI 技术信号，优先看 「Circuits Updates — December 2026」、「Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Circuits Updates — December 2026",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Develop NVIDIA OptiX Applications Faster with MockOptix",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Develop NVIDIA OptiX Applications Faster with MockOptix"
       ],
       "watchItems": [
         "跟进：Circuits Updates — December 2026",
-        "跟进：Develop NVIDIA OptiX Applications Faster with MockOptix",
-        "跟进：How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE"
+        "跟进：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+        "跟进：Develop NVIDIA OptiX Applications Faster with MockOptix"
       ],
       "sections": [
         {
@@ -122,22 +98,22 @@
                 "local_5f97efca6dfd8f7a436dc0f0"
               ],
               "confidence": 70
-            },
-            {
-              "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_440fee9e648a2b85f8ef4f80"
-              ],
-              "confidence": 82
             }
           ]
         },
         {
           "title": "Agent 与研发提效",
           "items": [
+            {
+              "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：See how developers are combining AI agents with NVIDIA Omniverse libraries to build simulation applications, test physical behavior and guide improvements.",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_c706151b426b1aa87f270773"
+              ],
+              "confidence": 86
+            },
             {
               "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
@@ -153,16 +129,16 @@
       ],
       "referencedFeedItemIds": [
         "local_5f97efca6dfd8f7a436dc0f0",
-        "local_50a0107b3746c94e9502158c",
-        "local_440fee9e648a2b85f8ef4f80"
+        "local_c706151b426b1aa87f270773",
+        "local_50a0107b3746c94e9502158c"
       ],
-      "generatedAt": "2026-12-14T08:51:25.519Z",
+      "generatedAt": "2026-12-15T06:40:58.484Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-14T08:51:25.519Z",
+  "generatedAt": "2026-12-15T06:40:58.484Z",
   "collectorName": "local-source-collector"
 }
