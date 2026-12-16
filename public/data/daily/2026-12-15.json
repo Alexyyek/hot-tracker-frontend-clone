@@ -5,7 +5,7 @@
       "topicId": "ai",
       "reportDate": "2026-12-15",
       "title": "AI日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans」、「3 things we learned from 60 million AI interactions」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans」、「3 things we learned from 60 million AI interactions」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：3 things we learned from 60 million AI interactions",
@@ -53,16 +53,6 @@
               "confidence": 92
             },
             {
-              "title": "Quoting Sarah Drasner",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-s…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_71f72007c285d03155e927a5"
-              ],
-              "confidence": 78
-            },
-            {
               "title": "Is insurance the answer?",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
               "insightLabel": "关注",
@@ -71,6 +61,16 @@
                 "local_0c8a3f5fb3b85d0d9eba7eac"
               ],
               "confidence": 82
+            },
+            {
+              "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing...",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_e164f8961e3f8155972df3ea"
+              ],
+              "confidence": 74
             }
           ]
         },
@@ -141,14 +141,13 @@
         "local_552c2dbfa27ae68afdf78966",
         "local_f7d2f06a96aa0927268f8f65",
         "local_d28ee054e94b336a1e69cf9c",
-        "local_71f72007c285d03155e927a5",
         "local_0c8a3f5fb3b85d0d9eba7eac",
         "local_560aea728acfa82f21f21793",
         "local_00fb56167cdd115f7b791cb1",
         "local_85e0e780f9d17aa8acd29d45",
         "local_e164f8961e3f8155972df3ea"
       ],
-      "generatedAt": "2026-12-16T14:20:16.757Z",
+      "generatedAt": "2026-12-16T22:26:42.749Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -268,13 +267,13 @@
         "local_85e0e780f9d17aa8acd29d45",
         "local_e164f8961e3f8155972df3ea"
       ],
-      "generatedAt": "2026-12-16T14:20:16.757Z",
+      "generatedAt": "2026-12-16T22:26:42.749Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-16T14:20:16.757Z",
+  "generatedAt": "2026-12-16T22:26:42.749Z",
   "collectorName": "local-source-collector"
 }
