@@ -5,67 +5,42 @@
       "topicId": "ai",
       "reportDate": "2026-12-15",
       "title": "AI日报",
-      "mainLine": "今日筛出 18 条 AI 技术信号，优先看 「3 things we learned from 60 million AI interactions」、「Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans」、「3 things we learned from 60 million AI interactions」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：3 things we learned from 60 million AI interactions",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI use is accelerating. So is the gap between companies."
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution"
       ],
       "watchItems": [
+        "跟进：Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans",
         "跟进：3 things we learned from 60 million AI interactions",
-        "跟进：Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+        "跟进：Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
         "跟进：AI use is accelerating. So is the gap between companies.",
-        "跟进：RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
-        "跟进：CoKV: Accelerating Multi-Agent Serving with KV Page Ownership"
+        "跟进：LLM Rankings"
       ],
       "sections": [
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "3 things we learned from 60 million AI interactions",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_bb88c8fc64697cd90f8eebfe"
-              ],
-              "confidence": 74
-            },
-            {
-              "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
-              "summary": "Diffusion models have been widely used for visual content generation, but self-attention in diffusion transformers scales quadratically with the number of generated tokens, making it substantially more costly to scale to higher resolutions and longer videos. The power-law spectr…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_33708b22b2bbd6280aecbe35"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
-              "summary": "The strongest reasoning models are served as black boxes that expose neither token probabilities nor their chains of thought, so distilling them usually means fine-tuning a student on text it did not generate. For a student that already thinks step by step, off-policy imitation …",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_f2d4ec6ba0b5be59c6f0c99f"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
         {
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic mode…",
+              "title": "Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans",
+              "summary": "Video generation models show strong potential for architectural visualization and interior design, motivating floor-plan-conditioned indoor walkthrough generation from 2D layouts, style prompts, and optional furniture references. However, existing layout- and reference-condition…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_1be89a095f1c98f23b73a79b"
+                "local_a5e4db6d26984b485559adfc"
               ],
-              "confidence": 86
+              "confidence": 92
+            },
+            {
+              "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+              "summary": "Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the …",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_552c2dbfa27ae68afdf78966"
+              ],
+              "confidence": 92
             },
             {
               "title": "AI use is accelerating. So is the gap between companies.",
@@ -78,50 +53,45 @@
               "confidence": 92
             },
             {
-              "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
-              "summary": "Foundation-model agents are increasingly evaluated on long-horizon research and engineering tasks in which they must build, measure, and revise candidate solutions over hours of execution, a core ingredient of recursive self-improvement (RSI). Existing benchmarks each cover only…",
+              "title": "Quoting Sarah Drasner",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-s…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_5744b42ebb16bad6c2cc2bbd"
+                "local_71f72007c285d03155e927a5"
               ],
-              "confidence": 92
+              "confidence": 78
             },
             {
-              "title": "CoKV: Accelerating Multi-Agent Serving with KV Page Ownership",
-              "summary": "Coding agents are a fast-growing LLM serving workload. Each agent repeatedly invokes model calls over an accumulating context reusing much of the KVCache state. Serving instances typically scale throughput through data-parallel attention. However, each data-parallel rank manages…",
+              "title": "Is insurance the answer?",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_412ad04eec1e20381a93e086"
+                "local_0c8a3f5fb3b85d0d9eba7eac"
               ],
-              "confidence": 92
-            },
+              "confidence": 82
+            }
+          ]
+        },
+        {
+          "title": "行业与公司",
+          "items": [
             {
-              "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
-              "summary": "Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability. Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pas…",
+              "title": "3 things we learned from 60 million AI interactions",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
               "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_029f9d52e5685495daad6b6c"
+                "local_bb88c8fc64697cd90f8eebfe"
               ],
-              "confidence": 92
+              "confidence": 74
             }
           ]
         },
         {
           "title": "模型与基础设施",
           "items": [
-            {
-              "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
-              "summary": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_3cbbc23cedede1af6e0668fd"
-              ],
-              "confidence": 92
-            },
             {
               "title": "LLM Rankings",
               "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
@@ -166,26 +136,19 @@
         }
       ],
       "referencedFeedItemIds": [
+        "local_a5e4db6d26984b485559adfc",
         "local_bb88c8fc64697cd90f8eebfe",
-        "local_1be89a095f1c98f23b73a79b",
+        "local_552c2dbfa27ae68afdf78966",
         "local_f7d2f06a96aa0927268f8f65",
-        "local_5744b42ebb16bad6c2cc2bbd",
-        "local_412ad04eec1e20381a93e086",
-        "local_029f9d52e5685495daad6b6c",
-        "local_33708b22b2bbd6280aecbe35",
-        "local_f2d4ec6ba0b5be59c6f0c99f",
-        "local_3cbbc23cedede1af6e0668fd",
         "local_d28ee054e94b336a1e69cf9c",
         "local_71f72007c285d03155e927a5",
-        "local_e05b5837e2ff2dd8a4a07e5d",
-        "local_ddf0d417e78546e02ec0237e",
         "local_0c8a3f5fb3b85d0d9eba7eac",
         "local_560aea728acfa82f21f21793",
         "local_00fb56167cdd115f7b791cb1",
         "local_85e0e780f9d17aa8acd29d45",
         "local_e164f8961e3f8155972df3ea"
       ],
-      "generatedAt": "2026-12-16T02:44:46.580Z",
+      "generatedAt": "2026-12-16T14:20:16.757Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -305,13 +268,13 @@
         "local_85e0e780f9d17aa8acd29d45",
         "local_e164f8961e3f8155972df3ea"
       ],
-      "generatedAt": "2026-12-16T02:44:46.580Z",
+      "generatedAt": "2026-12-16T14:20:16.757Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-16T02:44:46.580Z",
+  "generatedAt": "2026-12-16T14:20:16.757Z",
   "collectorName": "local-source-collector"
 }
