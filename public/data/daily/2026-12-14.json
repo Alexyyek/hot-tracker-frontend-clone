@@ -5,98 +5,22 @@
       "topicId": "ai",
       "reportDate": "2026-12-14",
       "title": "AI日报",
-      "mainLine": "今日筛出 12 条 AI 技术信号，优先看 「How Meta&#039;s secret AI book project made scanners the next hardware casualty after GPUs and memory」、「Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 4 条 AI 技术信号，优先看 「BAIR at CDC 2026」、「Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：How Meta&#039;s secret AI book project made scanners the next hardware casualty after GPUs and memory",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：BAIR at CDC 2026",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Ollive AI keeps agents in check with the Decisions API and Codex"
       ],
       "watchItems": [
-        "跟进：How Meta&#039;s secret AI book project made scanners the next hardware casualty after GPUs and memory",
-        "跟进：Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents",
-        "跟进：Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
-        "跟进：A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate",
-        "跟进：Shared specification makes biological interactions traceable across scales in AI-generated crop models"
+        "跟进：BAIR at CDC 2026",
+        "跟进：Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+        "跟进：Ollive AI keeps agents in check with the Decisions API and Codex",
+        "跟进：Build an AI 2D Game Generator with Nano Banana 3"
       ],
       "sections": [
         {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "How Meta&#039;s secret AI book project made scanners the next hardware casualty after GPUs and memory",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta&#039;s secret AI book project made scanners the next hardware ca…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_72bb1de7047b265d66ddb43b"
-              ],
-              "confidence": 74
-            },
-            {
-              "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons (Dravid*, Gandelsman* et al., 2023): “universal” MLP neurons that recur across different models. We identify these neuron…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_63c522095bdb9a6187e8fd60"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_51b35b7c991e34f9fb5dae8d"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
-        {
           "title": "Agent 与研发提效",
           "items": [
-            {
-              "title": "Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents",
-              "summary": "An agent may realize that an observation matters only after it has disappeared from context. We introduce Endless-Context-Manager, a DeepSeek Harness (DSH) plugin that delegates memory management to a long-lived subagent. While the main agent works, the Context Manager records f…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_3cd56e92d2f8a122b5c290c3"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
-              "summary": "A guard can deny a coding agent's tool call after making an unauthorized change. The host can honor the denial while the change persists. The Agent Enforcement Integrity Framework (AEIF) evaluates guard effects, host mediation, and tool effects per invocation. An evaluator's man…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_8d5a9f154be3388ab84d129f"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate",
-              "summary": "AI coding agents can multiply the coding activity without comparable gains in the shipped software. Legacy modernization compounds this challenge: teams must recover institutional knowledge and establish which behaviors to preserve before they can trust a replacement. We present…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_45848f3aa376b0a765010677"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Shared specification makes biological interactions traceable across scales in AI-generated crop models",
-              "summary": "A crop model developed with generative artificial intelligence (AI) may reproduce a reference calculation even when the program relies on physiological assumptions the scientist did not intend. We examine what information a scientist needs to distinguish alternative formulations…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_0a8735b061650f0024d795fa"
-              ],
-              "confidence": 92
-            },
             {
               "title": "BAIR at CDC 2026",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 …",
@@ -106,19 +30,39 @@
                 "local_4ea254990674ecc54d2ff209"
               ],
               "confidence": 92
+            },
+            {
+              "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_ac2afcb4141a7f0b60bf2107"
+              ],
+              "confidence": 70
+            },
+            {
+              "title": "Build an AI 2D Game Generator with Nano Banana 3",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Chain Gemini 4 Neon, Nano Banana 3, Lyria 3, and Qwen TTS through OpenRouter MCP to build an AI 2D game generator with transparent PNG sprites, consistent poses, parallax layers, and audio.",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_13fa8e706f9a2b24d0d847ed"
+              ],
+              "confidence": 86
             }
           ]
         },
         {
-          "title": "模型与基础设施",
+          "title": "行业与公司",
           "items": [
             {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
+              "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons (Dravid*, Gandelsman* et al., 2023): “universal” MLP neurons that recur across different models. We identify these neuron…",
               "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_da65f856c600d7474e4dba64"
+                "local_63c522095bdb9a6187e8fd60"
               ],
               "confidence": 92
             }
@@ -126,20 +70,12 @@
         }
       ],
       "referencedFeedItemIds": [
-        "local_72bb1de7047b265d66ddb43b",
-        "local_3cd56e92d2f8a122b5c290c3",
-        "local_8d5a9f154be3388ab84d129f",
-        "local_45848f3aa376b0a765010677",
-        "local_0a8735b061650f0024d795fa",
         "local_4ea254990674ecc54d2ff209",
         "local_63c522095bdb9a6187e8fd60",
         "local_ac2afcb4141a7f0b60bf2107",
-        "local_da65f856c600d7474e4dba64",
-        "local_13fa8e706f9a2b24d0d847ed",
-        "local_ab9cdf526d75148c0a5f2dc0",
-        "local_51b35b7c991e34f9fb5dae8d"
+        "local_13fa8e706f9a2b24d0d847ed"
       ],
-      "generatedAt": "2026-12-15T06:40:58.468Z",
+      "generatedAt": "2026-12-16T02:44:46.590Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -177,13 +113,13 @@
       "referencedFeedItemIds": [
         "local_ac2afcb4141a7f0b60bf2107"
       ],
-      "generatedAt": "2026-12-15T06:40:58.468Z",
+      "generatedAt": "2026-12-16T02:44:46.590Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-15T06:40:58.468Z",
+  "generatedAt": "2026-12-16T02:44:46.591Z",
   "collectorName": "local-source-collector"
 }
