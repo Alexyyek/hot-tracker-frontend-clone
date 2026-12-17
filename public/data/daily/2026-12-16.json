@@ -5,20 +5,75 @@
       "topicId": "ai",
       "reportDate": "2026-12-16",
       "title": "AI日报",
-      "mainLine": "今日筛出 18 条 AI 技术信号，优先看 「Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements」、「ChatGPT and Claude often keep using personal details after agreeing to forget them」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 13 条 AI 技术信号，优先看 「When Skill Libraries Help Coding Agents: Lessons for Practice」、「Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：When Skill Libraries Help Coding Agents: Lessons for Practice",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：ChatGPT and Claude often keep using personal details after agreeing to forget them",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：ChatGPT and Claude often keep using personal details after agreeing to forget them"
       ],
       "watchItems": [
+        "跟进：When Skill Libraries Help Coding Agents: Lessons for Practice",
         "跟进：Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
         "跟进：ChatGPT and Claude often keep using personal details after agreeing to forget them",
         "跟进：Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-        "跟进：Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-        "跟进：NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses"
+        "跟进：Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research"
       ],
       "sections": [
+        {
+          "title": "Agent 与研发提效",
+          "items": [
+            {
+              "title": "When Skill Libraries Help Coding Agents: Lessons for Practice",
+              "summary": "Coding agents increasingly use skill libraries for debugging, testing, and verification, but choosing or developing an effective library remains difficult. Popularity and published benchmark results do not establish whether a library will benefit a team's coding agents, while co…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_55c098b81d8c6a626865ad13"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about bac…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_7e966841e70c31cf41ac50d8"
+              ],
+              "confidence": 86
+            },
+            {
+              "title": "datasette-agent-sandbox-sprites 0.1a0",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0. See today's video demo for details. Tags: dataset…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_63a869c641ef565296d40f71"
+              ],
+              "confidence": 86
+            },
+            {
+              "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_48988b28dbce6cdf1866cd87"
+              ],
+              "confidence": 86
+            },
+            {
+              "title": "A more helpful creative agent in Google Flow",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_654662c0f7199e91015003de"
+              ],
+              "confidence": 86
+            }
+          ]
+        },
         {
           "title": "行业与公司",
           "items": [
@@ -98,84 +153,24 @@
               "confidence": 92
             }
           ]
-        },
-        {
-          "title": "Agent 与研发提效",
-          "items": [
-            {
-              "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
-              "summary": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent R…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_8a99dab20a928429732655c6"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
-              "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_4d2cbbe926ca21ebff827cd5"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
-              "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_4866f9a7404efac61f03b647"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about bac…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_7e966841e70c31cf41ac50d8"
-              ],
-              "confidence": 86
-            },
-            {
-              "title": "Automated Space Mission Design via Agentic Loops",
-              "summary": "Space mission design proceeds through repeated cycles in which a nominal trajectory is generated in a tractable planning model and then verified by an independent simulation, such as statistical navigation analysis or evaluation of scientific returns. When verification reveals a…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_b23e089a0506dd6240bdda01"
-              ],
-              "confidence": 92
-            }
-          ]
         }
       ],
       "referencedFeedItemIds": [
+        "local_55c098b81d8c6a626865ad13",
         "local_c6e237c80c4b9a2086aad258",
         "local_0c648d783be5be755649dd06",
         "local_7afa2553bcced61796a82748",
         "local_ac116ee6c40f162b07eb35b6",
-        "local_8a99dab20a928429732655c6",
         "local_706e4482ea6c1603b580d070",
-        "local_4d2cbbe926ca21ebff827cd5",
-        "local_4866f9a7404efac61f03b647",
         "local_4194113ef0c00b2083cdb319",
         "local_7e966841e70c31cf41ac50d8",
-        "local_b23e089a0506dd6240bdda01",
         "local_63a869c641ef565296d40f71",
         "local_610699891f75bffd747ac46c",
         "local_48988b28dbce6cdf1866cd87",
-        "local_fa7cc0229c09199d795ca865",
-        "local_5ad3c754dd6a5600268095d5",
         "local_654662c0f7199e91015003de",
         "local_c0fe4b5931efe19dac6e7008"
       ],
-      "generatedAt": "2026-12-17T02:53:23.009Z",
+      "generatedAt": "2026-12-17T09:46:49.075Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -268,13 +263,13 @@
         "local_654662c0f7199e91015003de",
         "local_c0fe4b5931efe19dac6e7008"
       ],
-      "generatedAt": "2026-12-17T02:53:23.009Z",
+      "generatedAt": "2026-12-17T09:46:49.075Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-17T02:53:23.009Z",
+  "generatedAt": "2026-12-17T09:46:49.075Z",
   "collectorName": "local-source-collector"
 }
