@@ -5,13 +5,15 @@
       "topicId": "ai",
       "reportDate": "2026-12-11",
       "title": "AI日报",
-      "mainLine": "今日筛出 2 条 AI 技术信号，优先看 「Circuits Updates — December 2026」、「Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 3 条 AI 技术信号，优先看 「Circuits Updates — December 2026」、「Cloud Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Circuits Updates — December 2026",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Cloud Agents",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
       ],
       "watchItems": [
         "跟进：Circuits Updates — December 2026",
+        "跟进：Cloud Agents",
         "跟进：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
       ],
       "sections": [
@@ -34,6 +36,16 @@
           "title": "Agent 与研发提效",
           "items": [
             {
+              "title": "Cloud Agents",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Run Agent in the cloud for continuous coding assistance.",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_2b515f11f0d5d63b19d8558b"
+              ],
+              "confidence": 82
+            },
+            {
               "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：See how developers are combining AI agents with NVIDIA Omniverse libraries to build simulation applications, test physical behavior and guide improvements.",
               "insightLabel": "关注",
@@ -48,9 +60,10 @@
       ],
       "referencedFeedItemIds": [
         "local_5f97efca6dfd8f7a436dc0f0",
+        "local_2b515f11f0d5d63b19d8558b",
         "local_c706151b426b1aa87f270773"
       ],
-      "generatedAt": "2026-12-17T09:46:49.103Z",
+      "generatedAt": "2026-12-17T16:36:33.344Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -106,13 +119,13 @@
         "local_5f97efca6dfd8f7a436dc0f0",
         "local_c706151b426b1aa87f270773"
       ],
-      "generatedAt": "2026-12-17T09:46:49.103Z",
+      "generatedAt": "2026-12-17T16:36:33.344Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-17T09:46:49.104Z",
+  "generatedAt": "2026-12-17T16:36:33.344Z",
   "collectorName": "local-source-collector"
 }
