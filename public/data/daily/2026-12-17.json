@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-17",
       "title": "AI日报",
-      "mainLine": "今日筛出 15 条 AI 技术信号，优先看 「AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records」、「Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 12 条 AI 技术信号，优先看 「AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records」、「Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Evaluating AI Agents on Open-Ended Computer Architecture Design"
       ],
       "watchItems": [
         "跟进：AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-        "跟进：Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-        "跟进：GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
-        "跟进：Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
-        "跟进：Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+        "跟进：Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "跟进：Evaluating AI Agents on Open-Ended Computer Architecture Design",
+        "跟进：Magnitude-preserving Discriminators Enable Efficient GANs",
+        "跟进：Memory Enables Continual Improvement of Biomedical AI Agents"
       ],
       "sections": [
         {
@@ -33,16 +33,6 @@
               "confidence": 92
             },
             {
-              "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_d29e943c4f35c543a065f8c5"
-              ],
-              "confidence": 86
-            },
-            {
               "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
               "summary": "来自Hugging Face的本地采集条目。",
               "insightLabel": "关注",
@@ -53,22 +43,12 @@
               "confidence": 74
             },
             {
-              "title": "Online Context Distillation: Learning from a Single Forward Pass",
-              "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as se…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_71ab681a86d4f06dd2d03244"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "NanoRelive: Interactive Video Replay in Real Time",
-              "summary": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable…",
+              "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
+              "summary": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN training, but FID may still plateau on diverse datasets like ImageNet-256 even as training remains stable. We identify severe growth of discriminator activatio…",
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_57e39c7d14b6b0929954e79f"
+                "local_e093a757033863452ab56ac5"
               ],
               "confidence": 86
             }
@@ -78,42 +58,32 @@
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its…",
+              "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
+              "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes domain expertise. Can AI agents produce designs as strong as the best known desig…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_82d9ecbc6d237be399a52dc6"
+                "local_dc9081d54de9717dabd28d18"
               ],
               "confidence": 92
             },
             {
-              "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. Accordi…",
+              "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+              "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from …",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_25f3282c6f26dc7a9d82474e"
-              ],
-              "confidence": 82
-            },
-            {
-              "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
-              "summary": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages that the general engine misses. We propose to use these site …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_c4204b83fb6c35a1688d20d8"
+                "local_8104ac570fa4e05e673448dd"
               ],
               "confidence": 92
             },
             {
-              "title": "Implicit Neural Tokenizers",
-              "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible wi…",
+              "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+              "summary": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reasoning generalizes poorly. Latent reasoning is far cheaper, yet it is unclear …",
               "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_237f816dbdd884a3b2053813"
+                "local_ed6553a8a23108d7b5848fee"
               ],
               "confidence": 92
             },
@@ -124,6 +94,16 @@
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
                 "local_3f8a5932f954a95c259b565f"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
+              "summary": "Modern image generation relies on implicit visual representations by GANs, diffusion or autoregressive models, which synthesize pixels without explicit objects, lights or camera, so their output cannot be verified or corrected except by generating again. We explore an alternativ…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_8da4bd1ba8c35b4f22568a77"
               ],
               "confidence": 92
             }
@@ -147,14 +127,11 @@
       ],
       "referencedFeedItemIds": [
         "local_6c583fc28ba55e50ddf94de0",
-        "local_82d9ecbc6d237be399a52dc6",
-        "local_d29e943c4f35c543a065f8c5",
-        "local_25f3282c6f26dc7a9d82474e",
         "local_e6ebde6285376dcada20c0f3",
-        "local_71ab681a86d4f06dd2d03244",
-        "local_c4204b83fb6c35a1688d20d8",
-        "local_237f816dbdd884a3b2053813",
-        "local_57e39c7d14b6b0929954e79f",
+        "local_dc9081d54de9717dabd28d18",
+        "local_e093a757033863452ab56ac5",
+        "local_8104ac570fa4e05e673448dd",
+        "local_ed6553a8a23108d7b5848fee",
         "local_3f8a5932f954a95c259b565f",
         "local_7f715087326c5422426b38de",
         "local_8da4bd1ba8c35b4f22568a77",
@@ -162,7 +139,7 @@
         "local_60a7f9c0b70ad6af9aafa66d",
         "local_a8e89a4b29bdd03c1a9ef197"
       ],
-      "generatedAt": "2026-12-17T16:36:33.309Z",
+      "generatedAt": "2026-12-17T20:52:30.665Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -200,13 +177,13 @@
       "referencedFeedItemIds": [
         "local_60a7f9c0b70ad6af9aafa66d"
       ],
-      "generatedAt": "2026-12-17T16:36:33.309Z",
+      "generatedAt": "2026-12-17T20:52:30.665Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-17T16:36:33.309Z",
+  "generatedAt": "2026-12-17T20:52:30.665Z",
   "collectorName": "local-source-collector"
 }
