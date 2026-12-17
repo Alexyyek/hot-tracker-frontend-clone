@@ -16,7 +16,7 @@
         "跟进：ChatGPT and Claude often keep using personal details after agreeing to forget them",
         "跟进：Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
         "跟进：Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-        "跟进：How Brex is testing Daybreak to speed up security reviews"
+        "跟进：NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses"
       ],
       "sections": [
         {
@@ -63,14 +63,14 @@
               "confidence": 70
             },
             {
-              "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
-              "summary": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal state, where states and actions are represented as video, images or text. However, continuously improving such planners remains challenging: existing approache…",
+              "title": "Anthropic rejects UK Parliament&#039;s second request for unredacted AI safety report",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted pa…",
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_43b60c458d0cc217d9d1a777"
+                "local_610699891f75bffd747ac46c"
               ],
-              "confidence": 92
+              "confidence": 90
             }
           ]
         },
@@ -88,12 +88,12 @@
               "confidence": 92
             },
             {
-              "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
-              "summary": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Visio…",
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_37f8e2c65b0cb696ef8a980c"
+                "local_4194113ef0c00b2083cdb319"
               ],
               "confidence": 92
             }
@@ -103,22 +103,32 @@
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-              "summary": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrive…",
+              "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+              "summary": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent R…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_bd651c8f4f4927eaa61fcf9a"
+                "local_8a99dab20a928429732655c6"
               ],
               "confidence": 92
             },
             {
-              "title": "Theta: A Foundation Model of Neural Networks",
-              "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrai…",
+              "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+              "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute …",
               "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_06c1fcfaabe8181cf4e6d489"
+                "local_4d2cbbe926ca21ebff827cd5"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+              "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_4866f9a7404efac61f03b647"
               ],
               "confidence": 92
             },
@@ -133,22 +143,12 @@
               "confidence": 86
             },
             {
-              "title": "datasette-agent-sandbox-sprites 0.1a0",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0. See today's video demo for details. Tags: dataset…",
+              "title": "Automated Space Mission Design via Agentic Loops",
+              "summary": "Space mission design proceeds through repeated cycles in which a nominal trajectory is generated in a tractable planning model and then verified by an independent simulation, such as statistical navigation analysis or evaluation of scientific returns. When verification reveals a…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_63a869c641ef565296d40f71"
-              ],
-              "confidence": 86
-            },
-            {
-              "title": "datasette-agent-sandbox 0.1a0",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites. Tags: datasette-agent, sandboxing, datasette",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_69935967a3762ee3833cb84e"
+                "local_b23e089a0506dd6240bdda01"
               ],
               "confidence": 92
             }
@@ -160,22 +160,22 @@
         "local_0c648d783be5be755649dd06",
         "local_7afa2553bcced61796a82748",
         "local_ac116ee6c40f162b07eb35b6",
+        "local_8a99dab20a928429732655c6",
         "local_706e4482ea6c1603b580d070",
-        "local_37f8e2c65b0cb696ef8a980c",
-        "local_bd651c8f4f4927eaa61fcf9a",
-        "local_06c1fcfaabe8181cf4e6d489",
-        "local_43b60c458d0cc217d9d1a777",
+        "local_4d2cbbe926ca21ebff827cd5",
+        "local_4866f9a7404efac61f03b647",
+        "local_4194113ef0c00b2083cdb319",
         "local_7e966841e70c31cf41ac50d8",
+        "local_b23e089a0506dd6240bdda01",
         "local_63a869c641ef565296d40f71",
-        "local_69935967a3762ee3833cb84e",
         "local_610699891f75bffd747ac46c",
         "local_48988b28dbce6cdf1866cd87",
+        "local_fa7cc0229c09199d795ca865",
         "local_5ad3c754dd6a5600268095d5",
         "local_654662c0f7199e91015003de",
-        "local_84ca27d517bbd1bdf8000614",
         "local_c0fe4b5931efe19dac6e7008"
       ],
-      "generatedAt": "2026-12-16T22:26:42.744Z",
+      "generatedAt": "2026-12-17T02:53:23.009Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -268,13 +268,13 @@
         "local_654662c0f7199e91015003de",
         "local_c0fe4b5931efe19dac6e7008"
       ],
-      "generatedAt": "2026-12-16T22:26:42.744Z",
+      "generatedAt": "2026-12-17T02:53:23.009Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-16T22:26:42.744Z",
+  "generatedAt": "2026-12-17T02:53:23.009Z",
   "collectorName": "local-source-collector"
 }

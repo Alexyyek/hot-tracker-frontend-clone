@@ -5,43 +5,38 @@
       "topicId": "ai",
       "reportDate": "2026-12-15",
       "title": "AI日报",
-      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans」、「3 things we learned from 60 million AI interactions」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 7 条 AI 技术信号，优先看 「3 things we learned from 60 million AI interactions」、「AI use is accelerating. So is the gap between companies.」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：3 things we learned from 60 million AI interactions",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI use is accelerating. So is the gap between companies.",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Is insurance the answer?"
       ],
       "watchItems": [
-        "跟进：Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans",
         "跟进：3 things we learned from 60 million AI interactions",
-        "跟进：Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
         "跟进：AI use is accelerating. So is the gap between companies.",
-        "跟进：LLM Rankings"
+        "跟进：Is insurance the answer?",
+        "跟进：What Should Companies Invest in When AI Models Keep Getting Better?",
+        "跟进：What Should Companies Invest in When AI Models Keep Getting Better?"
       ],
       "sections": [
         {
-          "title": "Agent 与研发提效",
+          "title": "行业与公司",
           "items": [
             {
-              "title": "Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans",
-              "summary": "Video generation models show strong potential for architectural visualization and interior design, motivating floor-plan-conditioned indoor walkthrough generation from 2D layouts, style prompts, and optional furniture references. However, existing layout- and reference-condition…",
+              "title": "3 things we learned from 60 million AI interactions",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
               "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_a5e4db6d26984b485559adfc"
+                "local_bb88c8fc64697cd90f8eebfe"
               ],
-              "confidence": 92
-            },
-            {
-              "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
-              "summary": "Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_552c2dbfa27ae68afdf78966"
-              ],
-              "confidence": 92
-            },
+              "confidence": 74
+            }
+          ]
+        },
+        {
+          "title": "Agent 与研发提效",
+          "items": [
             {
               "title": "AI use is accelerating. So is the gap between companies.",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
@@ -75,33 +70,8 @@
           ]
         },
         {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "3 things we learned from 60 million AI interactions",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_bb88c8fc64697cd90f8eebfe"
-              ],
-              "confidence": 74
-            }
-          ]
-        },
-        {
           "title": "模型与基础设施",
           "items": [
-            {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_d28ee054e94b336a1e69cf9c"
-              ],
-              "confidence": 92
-            },
             {
               "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
               "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：NVIDIA experts explain why companies should invest in specializing open models with their own data and evaluations as AI models advance.",
@@ -136,18 +106,15 @@
         }
       ],
       "referencedFeedItemIds": [
-        "local_a5e4db6d26984b485559adfc",
         "local_bb88c8fc64697cd90f8eebfe",
-        "local_552c2dbfa27ae68afdf78966",
         "local_f7d2f06a96aa0927268f8f65",
-        "local_d28ee054e94b336a1e69cf9c",
         "local_0c8a3f5fb3b85d0d9eba7eac",
         "local_560aea728acfa82f21f21793",
         "local_00fb56167cdd115f7b791cb1",
         "local_85e0e780f9d17aa8acd29d45",
         "local_e164f8961e3f8155972df3ea"
       ],
-      "generatedAt": "2026-12-16T22:26:42.749Z",
+      "generatedAt": "2026-12-17T02:53:23.014Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -267,13 +234,13 @@
         "local_85e0e780f9d17aa8acd29d45",
         "local_e164f8961e3f8155972df3ea"
       ],
-      "generatedAt": "2026-12-16T22:26:42.749Z",
+      "generatedAt": "2026-12-17T02:53:23.014Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-16T22:26:42.749Z",
+  "generatedAt": "2026-12-17T02:53:23.015Z",
   "collectorName": "local-source-collector"
 }
