@@ -5,33 +5,58 @@
       "topicId": "ai",
       "reportDate": "2026-12-16",
       "title": "AI日报",
-      "mainLine": "今日筛出 9 条 AI 技术信号，优先看 「When Skill Libraries Help Coding Agents: Lessons for Practice」、「Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 7 条 AI 技术信号，优先看 「Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research」、「Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：When Skill Libraries Help Coding Agents: Lessons for Practice",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：How Brex is testing Daybreak to speed up security reviews"
       ],
       "watchItems": [
-        "跟进：When Skill Libraries Help Coding Agents: Lessons for Practice",
         "跟进：Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
         "跟进：Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
         "跟进：How Brex is testing Daybreak to speed up security reviews",
+        "跟进：Advancing the Model Hardware Standard with Arm",
         "跟进：Advancing the Model Hardware Standard with Arm"
       ],
       "sections": [
         {
-          "title": "Agent 与研发提效",
+          "title": "行业与公司",
           "items": [
             {
-              "title": "When Skill Libraries Help Coding Agents: Lessons for Practice",
-              "summary": "Coding agents increasingly use skill libraries for debugging, testing, and verification, but choosing or developing an effective library remains difficult. Popularity and published benchmark results do not establish whether a library will benefit a team's coding agents, while co…",
+              "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：In our previous post on Forge, we covered the systems side of M4’s post-training: rollout scheduling, co-located training and inference, and fault tolerance across tens of thousands of chips.",
               "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_55c098b81d8c6a626865ad13"
+                "local_7afa2553bcced61796a82748"
               ],
               "confidence": 92
             },
+            {
+              "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：In our previous post on Forge, we covered the systems side of M4’s post-training: rollout scheduling, co-located training and inference, and fault tolerance across tens of thousands of chips.",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_ac116ee6c40f162b07eb35b6"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "How Brex is testing Daybreak to speed up security reviews",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_706e4482ea6c1603b580d070"
+              ],
+              "confidence": 70
+            }
+          ]
+        },
+        {
+          "title": "Agent 与研发提效",
+          "items": [
             {
               "title": "Advancing the Model Hardware Standard with Arm",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
@@ -73,70 +98,18 @@
               "confidence": 86
             }
           ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：In our previous post on Forge, we covered the systems side of M4’s post-training: rollout scheduling, co-located training and inference, and fault tolerance across tens of thousands of chips.",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_7afa2553bcced61796a82748"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale - MiniMax Research",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：In our previous post on Forge, we covered the systems side of M4’s post-training: rollout scheduling, co-located training and inference, and fault tolerance across tens of thousands of chips.",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_ac116ee6c40f162b07eb35b6"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "How Brex is testing Daybreak to speed up security reviews",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_706e4482ea6c1603b580d070"
-              ],
-              "confidence": 70
-            }
-          ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_4194113ef0c00b2083cdb319"
-              ],
-              "confidence": 92
-            }
-          ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_55c098b81d8c6a626865ad13",
         "local_7afa2553bcced61796a82748",
         "local_ac116ee6c40f162b07eb35b6",
         "local_706e4482ea6c1603b580d070",
         "local_bdb2ae2ff54d909739202485",
         "local_452317b817a39db051a8dbdf",
-        "local_4194113ef0c00b2083cdb319",
         "local_654662c0f7199e91015003de",
         "local_c0fe4b5931efe19dac6e7008"
       ],
-      "generatedAt": "2026-12-18T00:34:57.249Z",
+      "generatedAt": "2026-12-18T05:59:44.399Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -240,13 +213,13 @@
         "local_654662c0f7199e91015003de",
         "local_c0fe4b5931efe19dac6e7008"
       ],
-      "generatedAt": "2026-12-18T00:34:57.249Z",
+      "generatedAt": "2026-12-18T05:59:44.399Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-18T00:34:57.249Z",
+  "generatedAt": "2026-12-18T05:59:44.399Z",
   "collectorName": "local-source-collector"
 }
