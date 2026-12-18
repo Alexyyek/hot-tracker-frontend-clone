@@ -5,17 +5,17 @@
       "topicId": "ai",
       "reportDate": "2026-12-18",
       "title": "AI日报",
-      "mainLine": "今日筛出 24 条 AI 技术信号，优先看 「UK Parliament isn&#039;t letting Anthropic off the hook over that redacted METR report」、「Personal AI agents stumble on social cues and honesty in Scale Labs&#039; new PSI Bench tests」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 23 条 AI 技术信号，优先看 「UK Parliament isn&#039;t letting Anthropic off the hook over that redacted METR report」、「Personal AI agents stumble on social cues and honesty in Scale Labs&#039; new PSI Bench tests」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：UK Parliament isn&#039;t letting Anthropic off the hook over that redacted METR report",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Personal AI agents stumble on social cues and honesty in Scale Labs&#039; new PSI Bench tests",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Meta&#039;s new voice model keeps talking while a text model does the heavy lifting"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Staying in the loop: Measuring human oversight of agent-mediated AI research"
       ],
       "watchItems": [
         "跟进：UK Parliament isn&#039;t letting Anthropic off the hook over that redacted METR report",
         "跟进：Personal AI agents stumble on social cues and honesty in Scale Labs&#039; new PSI Bench tests",
+        "跟进：Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "跟进：Meta&#039;s new voice model keeps talking while a text model does the heavy lifting",
-        "跟进：Perplexity wades into the AI coding wars with model-agnostic agents",
         "跟进：Quoting Hang Xu"
       ],
       "sections": [
@@ -33,22 +33,12 @@
               "confidence": 90
             },
             {
-              "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
-              "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the …",
+              "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+              "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow fiel…",
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_3332c4d4ce76724956262320"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
-              "summary": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing meth…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_70dd244f84e1d968c3f3b6fd"
+                "local_77363219575785964c6921a5"
               ],
               "confidence": 92
             }
@@ -68,6 +58,16 @@
               "confidence": 92
             },
             {
+              "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_f31e4d4d554ec788717f9f26"
+              ],
+              "confidence": 82
+            },
+            {
               "title": "Meta&#039;s new voice model keeps talking while a text model does the heavy lifting",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta&#039;s new voice model keeps talking while a text model does the heavy lifting appeared fi…",
               "insightLabel": "关注",
@@ -76,16 +76,6 @@
                 "local_74aeb3d35ee1f9d08786f300"
               ],
               "confidence": 78
-            },
-            {
-              "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agen…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_552608c5ec3d4ccada82a9c1"
-              ],
-              "confidence": 92
             },
             {
               "title": "Quoting Hang Xu",
@@ -131,16 +121,6 @@
                 "local_8a36cc0a1ea954704e460d6e"
               ],
               "confidence": 92
-            },
-            {
-              "title": "UK mountains in the Grand Canyon",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mo…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_f2a1ba4fc8c3fa735a77ccbf"
-              ],
-              "confidence": 78
             }
           ]
         }
@@ -148,17 +128,16 @@
       "referencedFeedItemIds": [
         "local_722736aa762cda869e925862",
         "local_500cc0bf36ffa01476545907",
+        "local_f31e4d4d554ec788717f9f26",
         "local_74aeb3d35ee1f9d08786f300",
-        "local_552608c5ec3d4ccada82a9c1",
         "local_08693c64c1c3f26aa70b9581",
         "local_372d786a91a462b2988a5676",
         "local_8a36cc0a1ea954704e460d6e",
         "local_a27d356b0f563209befd4b46",
-        "local_e8636ff97fca1df6a6019848",
-        "local_3332c4d4ce76724956262320",
-        "local_70dd244f84e1d968c3f3b6fd",
-        "local_c5f24fe7432ef62dbb6cb0ec",
-        "local_f2a1ba4fc8c3fa735a77ccbf",
+        "local_77363219575785964c6921a5",
+        "local_1cf7018bf45ebd3d30e4970e",
+        "local_89695035ecb912b6b48f60f3",
+        "local_ffa40df962239781451d4851",
         "local_318ff89b4aa037eb18d4eded",
         "local_50164c215559acc1b30e0154",
         "local_bbec08642c3e801411d71761",
@@ -171,7 +150,7 @@
         "local_f280e7ddf908f65bd3ac004b",
         "local_135e43ee041f4c137bd2b55c"
       ],
-      "generatedAt": "2026-12-18T17:59:40.812Z",
+      "generatedAt": "2026-12-18T22:00:06.901Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -182,23 +161,33 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-18",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents」、「Ground Agents in Business Context with NVIDIA Auto-Ontology」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 6 条 AI 技术信号，优先看 「Staying in the loop: Measuring human oversight of agent-mediated AI research」、「Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Ground Agents in Business Context with NVIDIA Auto-Ontology",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Introducing Claude Opus 5.5"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Ground Agents in Business Context with NVIDIA Auto-Ontology"
       ],
       "watchItems": [
+        "跟进：Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "跟进：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
         "跟进：Ground Agents in Business Context with NVIDIA Auto-Ontology",
         "跟进：Introducing Claude Opus 5.5",
-        "跟进：Introducing Claude Haiku 5.5",
-        "跟进：Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay"
+        "跟进：Introducing Claude Haiku 5.5"
       ],
       "sections": [
         {
           "title": "Agent 与研发提效",
           "items": [
+            {
+              "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_f31e4d4d554ec788717f9f26"
+              ],
+              "confidence": 82
+            },
             {
               "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：See how developers are combining AI agents with NVIDIA Omniverse libraries to build simulation applications, test physical behavior and guide improvements.",
@@ -238,34 +227,25 @@
                 "local_f280e7ddf908f65bd3ac004b"
               ],
               "confidence": 86
-            },
-            {
-              "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment,...",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_135e43ee041f4c137bd2b55c"
-              ],
-              "confidence": 86
             }
           ]
         }
       ],
       "referencedFeedItemIds": [
+        "local_f31e4d4d554ec788717f9f26",
         "local_6dd7f0b01a9217f493df1b9c",
         "local_38fa931a68c4b5bc50a45d7f",
         "local_7d3f546e56ac3062dfdb4ac8",
         "local_f280e7ddf908f65bd3ac004b",
         "local_135e43ee041f4c137bd2b55c"
       ],
-      "generatedAt": "2026-12-18T17:59:40.812Z",
+      "generatedAt": "2026-12-18T22:00:06.901Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-18T17:59:40.813Z",
+  "generatedAt": "2026-12-18T22:00:06.901Z",
   "collectorName": "local-source-collector"
 }
