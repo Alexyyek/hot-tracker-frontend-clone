@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-17",
       "title": "AI日报",
-      "mainLine": "今日筛出 12 条 AI 技术信号，优先看 「AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records」、「Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 12 条 AI 技术信号，优先看 「AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records」、「datasette-enrichments-re2 0.2a0」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Evaluating AI Agents on Open-Ended Computer Architecture Design"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：datasette-enrichments-re2 0.2a0",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
       ],
       "watchItems": [
         "跟进：AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+        "跟进：datasette-enrichments-re2 0.2a0",
         "跟进：Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-        "跟进：Evaluating AI Agents on Open-Ended Computer Architecture Design",
-        "跟进：Magnitude-preserving Discriminators Enable Efficient GANs",
-        "跟进：Memory Enables Continual Improvement of Biomedical AI Agents"
+        "跟进：Tensor Restriction and Next-Token Response in Power Law Graph Attention",
+        "跟进：RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams"
       ],
       "sections": [
         {
@@ -43,6 +43,16 @@
               "confidence": 74
             },
             {
+              "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
+              "summary": "Power Law Graph Attention forms a query Gram matrix by contracting the token index. We use OpenAI's Euclidean and arithmetic tensor geometries to study how to recover X^T Y from the polarized Gram map for matrices with sge 2 rows and dge 3 columns. For regrouped N-fold tensor po…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_1eeb5ef9a469ea426bb9d0fb"
+              ],
+              "confidence": 92
+            },
+            {
               "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
               "summary": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN training, but FID may still plateau on diverse datasets like ImageNet-256 even as training remains stable. We identify severe growth of discriminator activatio…",
               "insightLabel": "关注",
@@ -58,6 +68,26 @@
           "title": "Agent 与研发提效",
           "items": [
             {
+              "title": "datasette-enrichments-re2 0.2a0",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recen…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_543b81d5f0121393668f039b"
+              ],
+              "confidence": 78
+            },
+            {
+              "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+              "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating condit…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_72ce6681afb57b6fa8f4ff21"
+              ],
+              "confidence": 92
+            },
+            {
               "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
               "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes domain expertise. Can AI agents produce designs as strong as the best known desig…",
               "insightLabel": "关注",
@@ -68,34 +98,14 @@
               "confidence": 92
             },
             {
-              "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
-              "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from …",
+              "title": "Cloud Agents",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Run Agent in the cloud for continuous coding assistance.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_8104ac570fa4e05e673448dd"
+                "local_9c051731f5574df412edd9b4"
               ],
-              "confidence": 92
-            },
-            {
-              "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
-              "summary": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reasoning generalizes poorly. Latent reasoning is far cheaper, yet it is unclear …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_ed6553a8a23108d7b5848fee"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "datasette-enrichments 0.7a0",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_3f8a5932f954a95c259b565f"
-              ],
-              "confidence": 92
+              "confidence": 82
             },
             {
               "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
@@ -108,38 +118,23 @@
               "confidence": 92
             }
           ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "xkcd 3338: Internet Friends",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history, xkcd, ai, generative-ai, llms",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_7f715087326c5422426b38de"
-              ],
-              "confidence": 78
-            }
-          ]
         }
       ],
       "referencedFeedItemIds": [
         "local_6c583fc28ba55e50ddf94de0",
+        "local_543b81d5f0121393668f039b",
         "local_e6ebde6285376dcada20c0f3",
+        "local_1eeb5ef9a469ea426bb9d0fb",
+        "local_72ce6681afb57b6fa8f4ff21",
         "local_dc9081d54de9717dabd28d18",
         "local_e093a757033863452ab56ac5",
-        "local_8104ac570fa4e05e673448dd",
-        "local_ed6553a8a23108d7b5848fee",
-        "local_3f8a5932f954a95c259b565f",
-        "local_7f715087326c5422426b38de",
+        "local_9c051731f5574df412edd9b4",
         "local_8da4bd1ba8c35b4f22568a77",
         "local_ff841dfa2a60c7f1354b85b8",
         "local_60a7f9c0b70ad6af9aafa66d",
         "local_a8e89a4b29bdd03c1a9ef197"
       ],
-      "generatedAt": "2026-12-17T20:52:30.665Z",
+      "generatedAt": "2026-12-18T00:34:57.242Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -177,13 +172,13 @@
       "referencedFeedItemIds": [
         "local_60a7f9c0b70ad6af9aafa66d"
       ],
-      "generatedAt": "2026-12-17T20:52:30.665Z",
+      "generatedAt": "2026-12-18T00:34:57.242Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-17T20:52:30.665Z",
+  "generatedAt": "2026-12-18T00:34:57.242Z",
   "collectorName": "local-source-collector"
 }
