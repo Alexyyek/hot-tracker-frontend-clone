@@ -5,68 +5,23 @@
       "topicId": "ai",
       "reportDate": "2026-12-18",
       "title": "AI日报",
-      "mainLine": "今日筛出 24 条 AI 技术信号，优先看 「UK Parliament isn&#039;t letting Anthropic off the hook over that redacted METR report」、「Personal AI agents stumble on social cues and honesty in Scale Labs&#039; new PSI Bench tests」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 24 条 AI 技术信号，优先看 「Staying in the loop: Measuring human oversight of agent-mediated AI research」、「Quoting Hang Xu」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：UK Parliament isn&#039;t letting Anthropic off the hook over that redacted METR report",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Personal AI agents stumble on social cues and honesty in Scale Labs&#039; new PSI Bench tests",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Staying in the loop: Measuring human oversight of agent-mediated AI research"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Hang Xu",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：llm-openai-via-codex 0.1a1"
       ],
       "watchItems": [
-        "跟进：UK Parliament isn&#039;t letting Anthropic off the hook over that redacted METR report",
-        "跟进：Personal AI agents stumble on social cues and honesty in Scale Labs&#039; new PSI Bench tests",
         "跟进：Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "跟进：Meta&#039;s new voice model keeps talking while a text model does the heavy lifting",
-        "跟进：Quoting Hang Xu"
+        "跟进：Quoting Hang Xu",
+        "跟进：llm-openai-via-codex 0.1a1",
+        "跟进：The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "跟进：How a small wealth firm puts ChatGPT, Codex, and dots to work"
       ],
       "sections": [
         {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "UK Parliament isn&#039;t letting Anthropic off the hook over that redacted METR report",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White bac…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_722736aa762cda869e925862"
-              ],
-              "confidence": 90
-            },
-            {
-              "title": "From better models to faster inference with Etched",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_6555ea9e4f2fd8c02fa488d9"
-              ],
-              "confidence": 90
-            },
-            {
-              "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
-              "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow fiel…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_77363219575785964c6921a5"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
-        {
           "title": "Agent 与研发提效",
           "items": [
-            {
-              "title": "Personal AI agents stumble on social cues and honesty in Scale Labs&#039; new PSI Bench tests",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_500cc0bf36ffa01476545907"
-              ],
-              "confidence": 92
-            },
             {
               "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
@@ -76,16 +31,6 @@
                 "local_f31e4d4d554ec788717f9f26"
               ],
               "confidence": 82
-            },
-            {
-              "title": "Meta&#039;s new voice model keeps talking while a text model does the heavy lifting",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta&#039;s new voice model keeps talking while a text model does the heavy lifting appeared fi…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_74aeb3d35ee1f9d08786f300"
-              ],
-              "confidence": 78
             },
             {
               "title": "Quoting Hang Xu",
@@ -104,6 +49,26 @@
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
                 "local_a27d356b0f563209befd4b46"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+              "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender update…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_e37a2449795ac5e5f7a86fb2"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+              "summary": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their m…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_1cf7018bf45ebd3d30e4970e"
               ],
               "confidence": 92
             }
@@ -163,13 +128,35 @@
               "confidence": 92
             }
           ]
+        },
+        {
+          "title": "行业与公司",
+          "items": [
+            {
+              "title": "From better models to faster inference with Etched",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_6555ea9e4f2fd8c02fa488d9"
+              ],
+              "confidence": 90
+            },
+            {
+              "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+              "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow fiel…",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_77363219575785964c6921a5"
+              ],
+              "confidence": 92
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_722736aa762cda869e925862",
-        "local_500cc0bf36ffa01476545907",
         "local_f31e4d4d554ec788717f9f26",
-        "local_74aeb3d35ee1f9d08786f300",
         "local_08693c64c1c3f26aa70b9581",
         "local_372d786a91a462b2988a5676",
         "local_a27d356b0f563209befd4b46",
@@ -189,9 +176,12 @@
         "local_6dd7f0b01a9217f493df1b9c",
         "local_38fa931a68c4b5bc50a45d7f",
         "local_a9fe1b8900d5d54b0aeea3fa",
-        "local_a6bd7400cfa88eb91cc64ff2"
+        "local_a6bd7400cfa88eb91cc64ff2",
+        "local_7d3f546e56ac3062dfdb4ac8",
+        "local_f280e7ddf908f65bd3ac004b",
+        "local_135e43ee041f4c137bd2b55c"
       ],
-      "generatedAt": "2026-12-19T18:00:49.585Z",
+      "generatedAt": "2026-12-19T21:18:55.697Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -323,13 +313,13 @@
         "local_f280e7ddf908f65bd3ac004b",
         "local_135e43ee041f4c137bd2b55c"
       ],
-      "generatedAt": "2026-12-19T18:00:49.585Z",
+      "generatedAt": "2026-12-19T21:18:55.697Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-19T18:00:49.585Z",
+  "generatedAt": "2026-12-19T21:18:55.697Z",
   "collectorName": "local-source-collector"
 }
