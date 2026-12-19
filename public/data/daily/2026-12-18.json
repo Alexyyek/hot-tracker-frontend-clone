@@ -5,7 +5,7 @@
       "topicId": "ai",
       "reportDate": "2026-12-18",
       "title": "AI日报",
-      "mainLine": "今日筛出 23 条 AI 技术信号，优先看 「UK Parliament isn&#039;t letting Anthropic off the hook over that redacted METR report」、「Personal AI agents stumble on social cues and honesty in Scale Labs&#039; new PSI Bench tests」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 24 条 AI 技术信号，优先看 「UK Parliament isn&#039;t letting Anthropic off the hook over that redacted METR report」、「Personal AI agents stumble on social cues and honesty in Scale Labs&#039; new PSI Bench tests」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：UK Parliament isn&#039;t letting Anthropic off the hook over that redacted METR report",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Personal AI agents stumble on social cues and honesty in Scale Labs&#039; new PSI Bench tests",
@@ -29,6 +29,16 @@
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
                 "local_722736aa762cda869e925862"
+              ],
+              "confidence": 90
+            },
+            {
+              "title": "From better models to faster inference with Etched",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_6555ea9e4f2fd8c02fa488d9"
               ],
               "confidence": 90
             },
@@ -113,12 +123,22 @@
               "confidence": 92
             },
             {
-              "title": "Quoting Gilad Edelman",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, t…",
+              "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_8a36cc0a1ea954704e460d6e"
+                "local_911e08019af543c025db8ec0"
+              ],
+              "confidence": 74
+            },
+            {
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_0a74452fa357c9c038181f05"
               ],
               "confidence": 92
             }
@@ -132,12 +152,14 @@
         "local_74aeb3d35ee1f9d08786f300",
         "local_08693c64c1c3f26aa70b9581",
         "local_372d786a91a462b2988a5676",
-        "local_8a36cc0a1ea954704e460d6e",
         "local_a27d356b0f563209befd4b46",
+        "local_911e08019af543c025db8ec0",
+        "local_6555ea9e4f2fd8c02fa488d9",
+        "local_e37a2449795ac5e5f7a86fb2",
         "local_77363219575785964c6921a5",
         "local_1cf7018bf45ebd3d30e4970e",
         "local_89695035ecb912b6b48f60f3",
-        "local_ffa40df962239781451d4851",
+        "local_0a74452fa357c9c038181f05",
         "local_318ff89b4aa037eb18d4eded",
         "local_50164c215559acc1b30e0154",
         "local_bbec08642c3e801411d71761",
@@ -147,10 +169,9 @@
         "local_a9fe1b8900d5d54b0aeea3fa",
         "local_a6bd7400cfa88eb91cc64ff2",
         "local_7d3f546e56ac3062dfdb4ac8",
-        "local_f280e7ddf908f65bd3ac004b",
-        "local_135e43ee041f4c137bd2b55c"
+        "local_f280e7ddf908f65bd3ac004b"
       ],
-      "generatedAt": "2026-12-18T22:00:06.901Z",
+      "generatedAt": "2026-12-19T01:21:15.135Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -161,18 +182,18 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-18",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 6 条 AI 技术信号，优先看 「Staying in the loop: Measuring human oversight of agent-mediated AI research」、「Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 8 条 AI 技术信号，优先看 「Staying in the loop: Measuring human oversight of agent-mediated AI research」、「How a small wealth firm puts ChatGPT, Codex, and dots to work」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Ground Agents in Business Context with NVIDIA Auto-Ontology"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：From better models to faster inference with Etched"
       ],
       "watchItems": [
         "跟进：Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "跟进：How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "跟进：From better models to faster inference with Etched",
         "跟进：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-        "跟进：Ground Agents in Business Context with NVIDIA Auto-Ontology",
-        "跟进：Introducing Claude Opus 5.5",
-        "跟进：Introducing Claude Haiku 5.5"
+        "跟进：Ground Agents in Business Context with NVIDIA Auto-Ontology"
       ],
       "sections": [
         {
@@ -229,23 +250,55 @@
               "confidence": 86
             }
           ]
+        },
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_911e08019af543c025db8ec0"
+              ],
+              "confidence": 74
+            }
+          ]
+        },
+        {
+          "title": "行业与公司",
+          "items": [
+            {
+              "title": "From better models to faster inference with Etched",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_6555ea9e4f2fd8c02fa488d9"
+              ],
+              "confidence": 90
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
         "local_f31e4d4d554ec788717f9f26",
+        "local_911e08019af543c025db8ec0",
+        "local_6555ea9e4f2fd8c02fa488d9",
         "local_6dd7f0b01a9217f493df1b9c",
         "local_38fa931a68c4b5bc50a45d7f",
         "local_7d3f546e56ac3062dfdb4ac8",
         "local_f280e7ddf908f65bd3ac004b",
         "local_135e43ee041f4c137bd2b55c"
       ],
-      "generatedAt": "2026-12-18T22:00:06.901Z",
+      "generatedAt": "2026-12-19T01:21:15.135Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-18T22:00:06.901Z",
+  "generatedAt": "2026-12-19T01:21:15.135Z",
   "collectorName": "local-source-collector"
 }
