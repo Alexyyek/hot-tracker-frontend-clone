@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-18",
       "title": "AI日报",
-      "mainLine": "今日筛出 22 条 AI 技术信号，优先看 「Staying in the loop: Measuring human oversight of agent-mediated AI research」、「Quoting Hang Xu」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 19 条 AI 技术信号，优先看 「Staying in the loop: Measuring human oversight of agent-mediated AI research」、「Quoting Hang Xu」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Hang Xu",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation"
       ],
       "watchItems": [
         "跟进：Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "跟进：Quoting Hang Xu",
+        "跟进：InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
         "跟进：The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-        "跟进：How a small wealth firm puts ChatGPT, Codex, and dots to work",
-        "跟进：From better models to faster inference with Etched"
+        "跟进：How a small wealth firm puts ChatGPT, Codex, and dots to work"
       ],
       "sections": [
         {
@@ -43,6 +43,16 @@
               "confidence": 92
             },
             {
+              "title": "InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
+              "summary": "General-purpose humanoid loco-manipulation in human environments demands large-scale, diverse whole-body interaction data with dexterous hand-object contact. Teleoperation demands skilled operators, while motion capture or video retargeted to a robot imposes human contacts on a …",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_b2133d15dff13ef24ba7e517"
+              ],
+              "confidence": 92
+            },
+            {
               "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
               "summary": "来自Hugging Face的本地采集条目。",
               "insightLabel": "关注",
@@ -59,16 +69,6 @@
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
                 "local_e37a2449795ac5e5f7a86fb2"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
-              "summary": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their m…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_1cf7018bf45ebd3d30e4970e"
               ],
               "confidence": 92
             }
@@ -121,16 +121,6 @@
                 "local_6555ea9e4f2fd8c02fa488d9"
               ],
               "confidence": 90
-            },
-            {
-              "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
-              "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow fiel…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_77363219575785964c6921a5"
-              ],
-              "confidence": 92
             }
           ]
         }
@@ -138,19 +128,16 @@
       "referencedFeedItemIds": [
         "local_f31e4d4d554ec788717f9f26",
         "local_08693c64c1c3f26aa70b9581",
+        "local_b2133d15dff13ef24ba7e517",
         "local_a27d356b0f563209befd4b46",
         "local_911e08019af543c025db8ec0",
         "local_6555ea9e4f2fd8c02fa488d9",
         "local_7b29b36b6815b9b9f6fe3424",
         "local_b24396df6bd1df63d69211ed",
         "local_e37a2449795ac5e5f7a86fb2",
-        "local_77363219575785964c6921a5",
-        "local_1cf7018bf45ebd3d30e4970e",
-        "local_89695035ecb912b6b48f60f3",
+        "local_cb985956bb36f67fcf624c2c",
+        "local_b1fcf4517daeea1e6d882a23",
         "local_318ff89b4aa037eb18d4eded",
-        "local_50164c215559acc1b30e0154",
-        "local_bbec08642c3e801411d71761",
-        "local_3fd21104512c077103b14eab",
         "local_6dd7f0b01a9217f493df1b9c",
         "local_38fa931a68c4b5bc50a45d7f",
         "local_a9fe1b8900d5d54b0aeea3fa",
@@ -159,7 +146,7 @@
         "local_f280e7ddf908f65bd3ac004b",
         "local_135e43ee041f4c137bd2b55c"
       ],
-      "generatedAt": "2026-12-20T23:34:05.721Z",
+      "generatedAt": "2026-12-21T02:44:47.768Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -291,13 +278,13 @@
         "local_f280e7ddf908f65bd3ac004b",
         "local_135e43ee041f4c137bd2b55c"
       ],
-      "generatedAt": "2026-12-20T23:34:05.721Z",
+      "generatedAt": "2026-12-21T02:44:47.768Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-20T23:34:05.722Z",
+  "generatedAt": "2026-12-21T02:44:47.768Z",
   "collectorName": "local-source-collector"
 }

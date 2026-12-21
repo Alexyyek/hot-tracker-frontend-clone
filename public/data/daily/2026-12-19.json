@@ -5,45 +5,19 @@
       "topicId": "ai",
       "reportDate": "2026-12-19",
       "title": "AI日报",
-      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「LLM Rankings」、「Search open data portals and import data into Datasette (Datasette Advent Day 18)」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 4 条 AI 技术信号，优先看 「Search open data portals and import data into Datasette (Datasette Advent Day 18)」、「datasette-import-from-url 0.1a1」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LLM Rankings",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：datasette-import-from-url 0.1a1"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：datasette-import-from-url 0.1a1",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Run Any Inference Engine in Its Own Container with a More Modular Dynamo"
       ],
       "watchItems": [
-        "跟进：LLM Rankings",
         "跟进：Search open data portals and import data into Datasette (Datasette Advent Day 18)",
         "跟进：datasette-import-from-url 0.1a1",
         "跟进：Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
         "跟进：Google’s 2026 year in review: Research breakthroughs for the agentic era"
       ],
       "sections": [
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_281eb0e38cdf5e0fe1867382"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_9246cde2d56b51778fa0c618"
-              ],
-              "confidence": 86
-            }
-          ]
-        },
         {
           "title": "行业与公司",
           "items": [
@@ -70,6 +44,21 @@
           ]
         },
         {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_9246cde2d56b51778fa0c618"
+              ],
+              "confidence": 86
+            }
+          ]
+        },
+        {
           "title": "Agent 与研发提效",
           "items": [
             {
@@ -86,13 +75,12 @@
         }
       ],
       "referencedFeedItemIds": [
-        "local_281eb0e38cdf5e0fe1867382",
         "local_80114a610a62b4e19bffe2d8",
         "local_b87a2d82d0c6fb474b6bef36",
         "local_9246cde2d56b51778fa0c618",
         "local_7a3347b3356eb641ada99a7f"
       ],
-      "generatedAt": "2026-12-20T23:34:05.716Z",
+      "generatedAt": "2026-12-21T02:44:47.764Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -148,13 +136,13 @@
         "local_9246cde2d56b51778fa0c618",
         "local_7a3347b3356eb641ada99a7f"
       ],
-      "generatedAt": "2026-12-20T23:34:05.716Z",
+      "generatedAt": "2026-12-21T02:44:47.764Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-20T23:34:05.716Z",
+  "generatedAt": "2026-12-21T02:44:47.764Z",
   "collectorName": "local-source-collector"
 }
