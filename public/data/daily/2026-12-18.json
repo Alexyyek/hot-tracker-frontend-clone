@@ -5,16 +5,16 @@
       "topicId": "ai",
       "reportDate": "2026-12-18",
       "title": "AI日报",
-      "mainLine": "今日筛出 19 条 AI 技术信号，优先看 「Staying in the loop: Measuring human oversight of agent-mediated AI research」、「Quoting Hang Xu」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 15 条 AI 技术信号，优先看 「ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing」、「Staying in the loop: Measuring human oversight of agent-mediated AI research」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Hang Xu",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Hang Xu"
       ],
       "watchItems": [
+        "跟进：ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing",
         "跟进：Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "跟进：Quoting Hang Xu",
-        "跟进：InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
         "跟进：The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
         "跟进：How a small wealth firm puts ChatGPT, Codex, and dots to work"
       ],
@@ -22,6 +22,16 @@
         {
           "title": "Agent 与研发提效",
           "items": [
+            {
+              "title": "ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing",
+              "summary": "Developing reliable manipulation policies requires human effort to collect demonstrations, reset scenes, and diagnose deployment failures. ManiCycle autonomously runs this cycle after task and workstation configuration. A coding agent develops task and reset programs, collects v…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_0b81bf93d7c8619234889e9c"
+              ],
+              "confidence": 92
+            },
             {
               "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
@@ -43,16 +53,6 @@
               "confidence": 92
             },
             {
-              "title": "InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
-              "summary": "General-purpose humanoid loco-manipulation in human environments demands large-scale, diverse whole-body interaction data with dexterous hand-object contact. Teleoperation demands skilled operators, while motion capture or video retargeted to a robot imposes human contacts on a …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_b2133d15dff13ef24ba7e517"
-              ],
-              "confidence": 92
-            },
-            {
               "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
               "summary": "来自Hugging Face的本地采集条目。",
               "insightLabel": "关注",
@@ -63,14 +63,14 @@
               "confidence": 92
             },
             {
-              "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
-              "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender update…",
+              "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：See how developers are combining AI agents with NVIDIA Omniverse libraries to build simulation applications, test physical behavior and guide improvements.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_e37a2449795ac5e5f7a86fb2"
+                "local_6dd7f0b01a9217f493df1b9c"
               ],
-              "confidence": 92
+              "confidence": 86
             }
           ]
         },
@@ -126,18 +126,14 @@
         }
       ],
       "referencedFeedItemIds": [
+        "local_0b81bf93d7c8619234889e9c",
         "local_f31e4d4d554ec788717f9f26",
         "local_08693c64c1c3f26aa70b9581",
-        "local_b2133d15dff13ef24ba7e517",
         "local_a27d356b0f563209befd4b46",
         "local_911e08019af543c025db8ec0",
         "local_6555ea9e4f2fd8c02fa488d9",
         "local_7b29b36b6815b9b9f6fe3424",
         "local_b24396df6bd1df63d69211ed",
-        "local_e37a2449795ac5e5f7a86fb2",
-        "local_cb985956bb36f67fcf624c2c",
-        "local_b1fcf4517daeea1e6d882a23",
-        "local_318ff89b4aa037eb18d4eded",
         "local_6dd7f0b01a9217f493df1b9c",
         "local_38fa931a68c4b5bc50a45d7f",
         "local_a9fe1b8900d5d54b0aeea3fa",
@@ -146,7 +142,7 @@
         "local_f280e7ddf908f65bd3ac004b",
         "local_135e43ee041f4c137bd2b55c"
       ],
-      "generatedAt": "2026-12-21T02:44:47.768Z",
+      "generatedAt": "2026-12-21T09:49:52.022Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -278,13 +274,13 @@
         "local_f280e7ddf908f65bd3ac004b",
         "local_135e43ee041f4c137bd2b55c"
       ],
-      "generatedAt": "2026-12-21T02:44:47.768Z",
+      "generatedAt": "2026-12-21T09:49:52.022Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-21T02:44:47.768Z",
+  "generatedAt": "2026-12-21T09:49:52.022Z",
   "collectorName": "local-source-collector"
 }

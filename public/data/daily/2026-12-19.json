@@ -5,17 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-19",
       "title": "AI日报",
-      "mainLine": "今日筛出 4 条 AI 技术信号，优先看 「Search open data portals and import data into Datasette (Datasette Advent Day 18)」、「datasette-import-from-url 0.1a1」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 7 条 AI 技术信号，优先看 「Search open data portals and import data into Datasette (Datasette Advent Day 18)」、「datasette-import-from-url 0.1a1」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Search open data portals and import data into Datasette (Datasette Advent Day 18)",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：datasette-import-from-url 0.1a1",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Run Any Inference Engine in Its Own Container with a More Modular Dynamo"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis"
       ],
       "watchItems": [
         "跟进：Search open data portals and import data into Datasette (Datasette Advent Day 18)",
         "跟进：datasette-import-from-url 0.1a1",
-        "跟进：Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-        "跟进：Google’s 2026 year in review: Research breakthroughs for the agentic era"
+        "跟进：Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+        "跟进：Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+        "跟进：Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers"
       ],
       "sections": [
         {
@@ -44,6 +45,51 @@
           ]
         },
         {
+          "title": "Agent 与研发提效",
+          "items": [
+            {
+              "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+              "summary": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Init…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_59e9423accb9b9fdc1399910"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+              "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disen…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_fea19b3d827132e01ea4729e"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+              "summary": "Agents' Last Exam (ALE) evaluates AI agents on realistic, expert-level workflows with verifiable outcomes, but its reliance on experts for task construction limits scalability. We propose Paper2ALE, an AI agent system that automatically generates verifiable, long-horizon scienti…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_314df6684fe920557b8e5123"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_7a3347b3356eb641ada99a7f"
+              ],
+              "confidence": 82
+            }
+          ]
+        },
+        {
           "title": "模型与基础设施",
           "items": [
             {
@@ -57,30 +103,18 @@
               "confidence": 86
             }
           ]
-        },
-        {
-          "title": "Agent 与研发提效",
-          "items": [
-            {
-              "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_7a3347b3356eb641ada99a7f"
-              ],
-              "confidence": 82
-            }
-          ]
         }
       ],
       "referencedFeedItemIds": [
         "local_80114a610a62b4e19bffe2d8",
         "local_b87a2d82d0c6fb474b6bef36",
+        "local_59e9423accb9b9fdc1399910",
+        "local_fea19b3d827132e01ea4729e",
+        "local_314df6684fe920557b8e5123",
         "local_9246cde2d56b51778fa0c618",
         "local_7a3347b3356eb641ada99a7f"
       ],
-      "generatedAt": "2026-12-21T02:44:47.764Z",
+      "generatedAt": "2026-12-21T09:49:52.016Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -136,13 +170,13 @@
         "local_9246cde2d56b51778fa0c618",
         "local_7a3347b3356eb641ada99a7f"
       ],
-      "generatedAt": "2026-12-21T02:44:47.764Z",
+      "generatedAt": "2026-12-21T09:49:52.016Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-21T02:44:47.764Z",
+  "generatedAt": "2026-12-21T09:49:52.016Z",
   "collectorName": "local-source-collector"
 }
