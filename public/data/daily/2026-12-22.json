@@ -5,7 +5,7 @@
       "topicId": "ai",
       "reportDate": "2026-12-22",
       "title": "AI日报",
-      "mainLine": "今日筛出 21 条 AI 技术信号，优先看 「Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens」、「Bringing real-time security oversight to AI agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 19 条 AI 技术信号，优先看 「Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens」、「Bringing real-time security oversight to AI agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Bringing real-time security oversight to AI agents",
@@ -15,8 +15,8 @@
         "跟进：Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
         "跟进：Bringing real-time security oversight to AI agents",
         "跟进：How to prompt Claude Opus 5.6 according to Anthropic&#039;s new guide",
-        "跟进：Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-        "跟进：Around 9,100 malicious skills trick AI agents into installing malware"
+        "跟进：MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research",
+        "跟进：MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research"
       ],
       "sections": [
         {
@@ -33,32 +33,22 @@
               "confidence": 92
             },
             {
-              "title": "Large language models tailor political information to users' stated and inferred beliefs",
-              "summary": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions. Treating each response as one ra…",
+              "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
+              "summary": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large …",
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_00e72994db3de76b85e7c62f"
+                "local_e194d0aee1df62e081facd37"
               ],
               "confidence": 92
             },
             {
-              "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
-              "summary": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform alloca…",
+              "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
+              "summary": "Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national identifiers violatin…",
               "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_06842c3388f066099363efd9"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-              "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured …",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_a4f47aa77ce7f5c90c95db5c"
+                "local_d539c76d29bc33411bfaea15"
               ],
               "confidence": 92
             },
@@ -69,6 +59,16 @@
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
                 "local_5ff47f585ce98e8949b50c1a"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capab…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_933ac9194e32c102ae449ebf"
               ],
               "confidence": 92
             }
@@ -98,16 +98,6 @@
               "confidence": 92
             },
             {
-              "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_c5c9d28282b1d87e8bff4156"
-              ],
-              "confidence": 92
-            },
-            {
               "title": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Since the beginning of the year, agents have been making steady inroads into specialized industrial applications. Chip design is among the most technically complex and knowledge-intensive engineering disciplines.",
               "insightLabel": "关注",
@@ -126,6 +116,16 @@
                 "local_d227cb6e850db20a0eaeba5a"
               ],
               "confidence": 82
+            },
+            {
+              "title": "Omni-Agent: Harnessing Agents for Any Modality",
+              "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and c…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_467ef3fd2ddcf20675acee77"
+              ],
+              "confidence": 92
             }
           ]
         },
@@ -133,14 +133,24 @@
           "title": "行业与公司",
           "items": [
             {
-              "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can …",
+              "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
+              "summary": "Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driven textual variatio…",
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_87337af8e7db4c23acc665e7"
+                "local_749a8f84874f31b3f7b4f317"
               ],
-              "confidence": 90
+              "confidence": 86
+            },
+            {
+              "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
+              "summary": "If two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure of the statements. The analysis uses 8,00…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_567977b109b78a1bccbe8fb8"
+              ],
+              "confidence": 86
             },
             {
               "title": "Hardening Neural Networks for Space",
@@ -169,14 +179,12 @@
         "local_84607839e1aa9801ea52c80f",
         "local_fc40db14f4d0c1bdbf99d472",
         "local_db89efc654c6ed4c4dd6a465",
-        "local_87337af8e7db4c23acc665e7",
-        "local_c5c9d28282b1d87e8bff4156",
         "local_e5cb022bb2bd8981eb97c895",
         "local_d227cb6e850db20a0eaeba5a",
-        "local_8afa108343d5cb1217cc1855",
-        "local_00e72994db3de76b85e7c62f",
-        "local_06842c3388f066099363efd9",
-        "local_a4f47aa77ce7f5c90c95db5c",
+        "local_749a8f84874f31b3f7b4f317",
+        "local_e194d0aee1df62e081facd37",
+        "local_d539c76d29bc33411bfaea15",
+        "local_567977b109b78a1bccbe8fb8",
         "local_5ff47f585ce98e8949b50c1a",
         "local_933ac9194e32c102ae449ebf",
         "local_7f2986f7dd84436ad8330367",
@@ -188,7 +196,7 @@
         "local_94eab277c5e20afe95918613",
         "local_38fb558b2ec0aed85554d910"
       ],
-      "generatedAt": "2026-12-22T16:47:34.128Z",
+      "generatedAt": "2026-12-22T22:01:17.006Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -252,13 +260,13 @@
         "local_e5cb022bb2bd8981eb97c895",
         "local_d227cb6e850db20a0eaeba5a"
       ],
-      "generatedAt": "2026-12-22T16:47:34.128Z",
+      "generatedAt": "2026-12-22T22:01:17.006Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-22T16:47:34.128Z",
+  "generatedAt": "2026-12-22T22:01:17.006Z",
   "collectorName": "local-source-collector"
 }
