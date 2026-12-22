@@ -5,70 +5,125 @@
       "topicId": "ai",
       "reportDate": "2026-12-22",
       "title": "AI日报",
-      "mainLine": "今日筛出 24 条 AI 技术信号，优先看 「Agentic AI examples: Real-world use cases across industries」、「What is Agentic AI? Definition, Examples, and How It Works」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 21 条 AI 技术信号，优先看 「Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens」、「Bringing real-time security oversight to AI agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Agentic AI examples: Real-world use cases across industries",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：What is Agentic AI? Definition, Examples, and How It Works",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI agents explained: What they are and how they work"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Bringing real-time security oversight to AI agents",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：How to prompt Claude Opus 5.6 according to Anthropic&#039;s new guide"
       ],
       "watchItems": [
-        "跟进：Agentic AI examples: Real-world use cases across industries",
-        "跟进：What is Agentic AI? Definition, Examples, and How It Works",
-        "跟进：AI agents explained: What they are and how they work",
-        "跟进：Reimagining Independence: How Meta&#x2019;s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
-        "跟进：每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？_阿里巴巴_凌敏_InfoQ精选视频"
+        "跟进：Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+        "跟进：Bringing real-time security oversight to AI agents",
+        "跟进：How to prompt Claude Opus 5.6 according to Anthropic&#039;s new guide",
+        "跟进：Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+        "跟进：Around 9,100 malicious skills trick AI agents into installing malware"
       ],
       "sections": [
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tok…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_84607839e1aa9801ea52c80f"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Large language models tailor political information to users' stated and inferred beliefs",
+              "summary": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions. Treating each response as one ra…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_00e72994db3de76b85e7c62f"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+              "summary": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform alloca…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_06842c3388f066099363efd9"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+              "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured …",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_a4f47aa77ce7f5c90c95db5c"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Quoting Artificial Analysis",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) sco…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_5ff47f585ce98e8949b50c1a"
+              ],
+              "confidence": 92
+            }
+          ]
+        },
         {
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "Agentic AI examples: Real-world use cases across industries",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Agentic AI examples across health, finance, productivity, and more.",
+              "title": "Bringing real-time security oversight to AI agents",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：An early assessment of Google DeepMind’s built-in security oversight agent.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_187ede55b0ebde46f6b135de"
+                "local_fc40db14f4d0c1bdbf99d472"
               ],
               "confidence": 92
             },
             {
-              "title": "What is Agentic AI? Definition, Examples, and How It Works",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：What is agentic AI? Learn how autonomous AI agents work, how they differ from generative AI, and discover real examples of agentic AI in everyday life.",
+              "title": "How to prompt Claude Opus 5.6 according to Anthropic&#039;s new guide",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_78d13bbe220643e768c1433d"
+                "local_db89efc654c6ed4c4dd6a465"
               ],
               "confidence": 92
             },
             {
-              "title": "AI agents explained: What they are and how they work",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：AI agents explained: A beginner-friendly guide to what AI agents are, how they work, their key types, benefits, and real-world use cases.",
+              "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the …",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_ff675b7ccd1ac4640aedf960"
+                "local_c5c9d28282b1d87e8bff4156"
               ],
               "confidence": 92
             },
             {
-              "title": "每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？_阿里巴巴_凌敏_InfoQ精选视频",
-              "summary": "每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？",
+              "title": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Since the beginning of the year, agents have been making steady inroads into specialized industrial applications. Chip design is among the most technically complex and knowledge-intensive engineering disciplines.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_8b76d1772a8ea7bef0f81cc3"
+                "local_e5cb022bb2bd8981eb97c895"
               ],
               "confidence": 82
             },
             {
-              "title": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
-              "summary": "美团构建企业级 Agent 平台 Catpaw Studio，提出“配置-状态-执行”分离的运行架构：Agent Loop 集中于无状态服务，执行落于按需沙箱，长期资产存于独立工作区，并通过任务平台衔接人机协作。",
+              "title": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Since the beginning of the year, agents have been making steady inroads into specialized industrial applications. Chip design is among the most technically complex and knowledge-intensive engineering disciplines.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_55f69fcebbf0f5e7c7b656bd"
+                "local_d227cb6e850db20a0eaeba5a"
               ],
               "confidence": 82
             }
@@ -78,87 +133,32 @@
           "title": "行业与公司",
           "items": [
             {
-              "title": "Reimagining Independence: How Meta&#x2019;s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：In the heart of Pittsburgh, a quiet revolution is underway — one that promises to redefine what independence means for people with disabilities. At the center of this movement is the Human Engineering Research Laborator…",
+              "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can …",
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_f4a283fd0eaf6ac9a5dc7428"
+                "local_87337af8e7db4c23acc665e7"
               ],
-              "confidence": 78
+              "confidence": 90
             },
             {
-              "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers k…",
+              "title": "Hardening Neural Networks for Space",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to p…",
               "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
               "sourceFeedItemIds": [
-                "local_b88e39659c5747c12c1b309a"
+                "local_7f2986f7dd84436ad8330367"
               ],
-              "confidence": 70
+              "confidence": 92
             },
             {
-              "title": "Putting Task Expertise into RL Achieves State-of-the-Art Performance on Text-to-SQL (Guest Post with Bridgewater and UIUC)",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：An expert-verified training set and a reshaped reward let RLVR on Tinker train a single model past human-level text-to-SQL accuracy, at a fraction of frontier cost.",
+              "title": "Learning Continually from Inference Compute",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noi…",
               "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_d19bcc8cefc4a2e75eb13e51"
-              ],
-              "confidence": 82
-            }
-          ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "非凡评测的个人空间-非凡评测个人主页-哔哩哔哩视频",
-              "summary": "哔哩哔哩非凡评测的个人空间，提供非凡评测分享的视频、音频、文章、动态、收藏等内容，关注非凡评测账号，第一时间了解UP主动态。一个爱分享各种有趣·好玩的数码科技博主 开箱测评｜产品横评｜好物分享 商务V：linfuhua1",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_6dabb75eed2461861eeea8ba"
-              ],
-              "confidence": 78
-            },
-            {
-              "title": "Moonshot AI - 博客",
-              "summary": "Moonshot AI 大模型开放平台，提供基于 Moonshot AI 大模型的长文本数据处理 API，开放平台支持灵活的 API 调用，带来领先的技术体验。",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_087c785900ba068e821f7e55"
-              ],
-              "confidence": 78
-            },
-            {
-              "title": "AI Model Benchmarks",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Independent, continuously-run benchmarks of OpenRouter models, providers, and search engines. Browse every leaderboard with live model and run counts.",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_2b5363bcdb3d43b7803bde3d"
-              ],
-              "confidence": 82
-            },
-            {
-              "title": "Learning to Replicate Expert Judgment in Financial Tasks (Guest Post with Bridgewater)",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：With expert-labeled data and fine-tuning on Tinker, a custom model outperforms frontier LLMs on financial information-filtering tasks at a fraction of the cost.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_bf4fdfae4d75c6f49304d007"
-              ],
-              "confidence": 74
-            },
-            {
-              "title": "Training LLMs to Predict World Events (Guest Post with Mantic)",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Mantic have been using Tinker since it launched. This guest post is a technical deep dive on what they have built so far. The top AI forecasting systems are approaching superforecaster-level accuracy on geopolitics and …",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_b67b3fa0cad6aa0a0c4a4711"
+                "local_5275c1773918bebd9199bfc1"
               ],
               "confidence": 92
             }
@@ -166,32 +166,29 @@
         }
       ],
       "referencedFeedItemIds": [
-        "local_187ede55b0ebde46f6b135de",
-        "local_78d13bbe220643e768c1433d",
-        "local_ff675b7ccd1ac4640aedf960",
-        "local_f4a283fd0eaf6ac9a5dc7428",
-        "local_8b76d1772a8ea7bef0f81cc3",
-        "local_55f69fcebbf0f5e7c7b656bd",
-        "local_5b8a7fbf384c42cf62bd1661",
-        "local_6dabb75eed2461861eeea8ba",
-        "local_087c785900ba068e821f7e55",
-        "local_9fe4722454c8157036012389",
-        "local_8cad52a0560815c230e3e3e9",
-        "local_348155b36a2eac85f7575576",
-        "local_8868fb9ae20e0e17daf917c3",
-        "local_b88e39659c5747c12c1b309a",
-        "local_9ac0229e2548c115bbaf777d",
-        "local_7ca99ffbe8cd0ecca7cdadf5",
-        "local_1c94d0cf6a3a3b2799a5d202",
-        "local_c6a1c6b493ad7d5696edcf74",
-        "local_2b5363bcdb3d43b7803bde3d",
-        "local_d19bcc8cefc4a2e75eb13e51",
-        "local_bf4fdfae4d75c6f49304d007",
-        "local_b67b3fa0cad6aa0a0c4a4711",
-        "local_31b1f7e45c033ab441fbe0e9",
-        "local_261ba3c933dfc0664e430160"
+        "local_84607839e1aa9801ea52c80f",
+        "local_fc40db14f4d0c1bdbf99d472",
+        "local_db89efc654c6ed4c4dd6a465",
+        "local_87337af8e7db4c23acc665e7",
+        "local_c5c9d28282b1d87e8bff4156",
+        "local_e5cb022bb2bd8981eb97c895",
+        "local_d227cb6e850db20a0eaeba5a",
+        "local_8afa108343d5cb1217cc1855",
+        "local_00e72994db3de76b85e7c62f",
+        "local_06842c3388f066099363efd9",
+        "local_a4f47aa77ce7f5c90c95db5c",
+        "local_5ff47f585ce98e8949b50c1a",
+        "local_933ac9194e32c102ae449ebf",
+        "local_7f2986f7dd84436ad8330367",
+        "local_5275c1773918bebd9199bfc1",
+        "local_4dc607b1fb043ff803d0a240",
+        "local_467ef3fd2ddcf20675acee77",
+        "local_db51945452cbc46c3473e63e",
+        "local_6ef27066e97d647caf85e81b",
+        "local_94eab277c5e20afe95918613",
+        "local_38fb558b2ec0aed85554d910"
       ],
-      "generatedAt": "2026-12-22T08:54:21.990Z",
+      "generatedAt": "2026-12-22T16:47:34.128Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -202,177 +199,66 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-22",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 22 条 AI 技术信号，优先看 「Agentic AI examples: Real-world use cases across industries」、「What is Agentic AI? Definition, Examples, and How It Works」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 3 条 AI 技术信号，优先看 「Bringing real-time security oversight to AI agents」、「MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Agentic AI examples: Real-world use cases across industries",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：What is Agentic AI? Definition, Examples, and How It Works",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI agents explained: What they are and how they work"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Bringing real-time security oversight to AI agents",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research"
       ],
       "watchItems": [
-        "跟进：Agentic AI examples: Real-world use cases across industries",
-        "跟进：What is Agentic AI? Definition, Examples, and How It Works",
-        "跟进：AI agents explained: What they are and how they work",
-        "跟进：Reimagining Independence: How Meta&#x2019;s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
-        "跟进：每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？_阿里巴巴_凌敏_InfoQ精选视频"
+        "跟进：Bringing real-time security oversight to AI agents",
+        "跟进：MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research",
+        "跟进：MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research"
       ],
       "sections": [
         {
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "Agentic AI examples: Real-world use cases across industries",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Agentic AI examples across health, finance, productivity, and more.",
+              "title": "Bringing real-time security oversight to AI agents",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：An early assessment of Google DeepMind’s built-in security oversight agent.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_187ede55b0ebde46f6b135de"
+                "local_fc40db14f4d0c1bdbf99d472"
               ],
               "confidence": 92
             },
             {
-              "title": "What is Agentic AI? Definition, Examples, and How It Works",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：What is agentic AI? Learn how autonomous AI agents work, how they differ from generative AI, and discover real examples of agentic AI in everyday life.",
+              "title": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Since the beginning of the year, agents have been making steady inroads into specialized industrial applications. Chip design is among the most technically complex and knowledge-intensive engineering disciplines.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_78d13bbe220643e768c1433d"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "AI agents explained: What they are and how they work",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：AI agents explained: A beginner-friendly guide to what AI agents are, how they work, their key types, benefits, and real-world use cases.",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_ff675b7ccd1ac4640aedf960"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？_阿里巴巴_凌敏_InfoQ精选视频",
-              "summary": "每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_8b76d1772a8ea7bef0f81cc3"
+                "local_e5cb022bb2bd8981eb97c895"
               ],
               "confidence": 82
             },
             {
-              "title": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
-              "summary": "美团构建企业级 Agent 平台 Catpaw Studio，提出“配置-状态-执行”分离的运行架构：Agent Loop 集中于无状态服务，执行落于按需沙箱，长期资产存于独立工作区，并通过任务平台衔接人机协作。",
+              "title": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Since the beginning of the year, agents have been making steady inroads into specialized industrial applications. Chip design is among the most technically complex and knowledge-intensive engineering disciplines.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_55f69fcebbf0f5e7c7b656bd"
+                "local_d227cb6e850db20a0eaeba5a"
               ],
               "confidence": 82
-            }
-          ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "Reimagining Independence: How Meta&#x2019;s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：In the heart of Pittsburgh, a quiet revolution is underway — one that promises to redefine what independence means for people with disabilities. At the center of this movement is the Human Engineering Research Laborator…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_f4a283fd0eaf6ac9a5dc7428"
-              ],
-              "confidence": 78
-            },
-            {
-              "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers k…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_b88e39659c5747c12c1b309a"
-              ],
-              "confidence": 70
-            }
-          ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "非凡评测的个人空间-非凡评测个人主页-哔哩哔哩视频",
-              "summary": "哔哩哔哩非凡评测的个人空间，提供非凡评测分享的视频、音频、文章、动态、收藏等内容，关注非凡评测账号，第一时间了解UP主动态。一个爱分享各种有趣·好玩的数码科技博主 开箱测评｜产品横评｜好物分享 商务V：linfuhua1",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_6dabb75eed2461861eeea8ba"
-              ],
-              "confidence": 78
-            },
-            {
-              "title": "Moonshot AI - 博客",
-              "summary": "Moonshot AI 大模型开放平台，提供基于 Moonshot AI 大模型的长文本数据处理 API，开放平台支持灵活的 API 调用，带来领先的技术体验。",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_087c785900ba068e821f7e55"
-              ],
-              "confidence": 78
-            },
-            {
-              "title": "Seed2.0 Model Card: Towards Intelligence Frontier for Real-World Complexity - Publications - ByteDance Seed Team",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：We present Seed2.0, a model series that takes a meaningful step toward solving complex, real-world tasks. Our approach begins with identifying users&#x27; genuine needs and constructing a reliable, forward-looking evalu…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_7a3331eba63c96bd92385f3e"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Seed News - ByteDance Seed Team",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：SeedRealtime Audio-Visual Full-Duplex LLM ReleasedToward Omni-Modal Natural Interaction",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_538f620bb2519374128c031a"
-              ],
-              "confidence": 74
             }
           ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_187ede55b0ebde46f6b135de",
-        "local_78d13bbe220643e768c1433d",
-        "local_ff675b7ccd1ac4640aedf960",
-        "local_f4a283fd0eaf6ac9a5dc7428",
-        "local_8b76d1772a8ea7bef0f81cc3",
-        "local_55f69fcebbf0f5e7c7b656bd",
-        "local_5b8a7fbf384c42cf62bd1661",
-        "local_6dabb75eed2461861eeea8ba",
-        "local_087c785900ba068e821f7e55",
-        "local_9fe4722454c8157036012389",
-        "local_8cad52a0560815c230e3e3e9",
-        "local_348155b36a2eac85f7575576",
-        "local_8868fb9ae20e0e17daf917c3",
-        "local_b88e39659c5747c12c1b309a",
-        "local_9ac0229e2548c115bbaf777d",
-        "local_643bec26965ef303ff932144",
-        "local_7a3331eba63c96bd92385f3e",
-        "local_4189be11ab29a75539b67a2c",
-        "local_538f620bb2519374128c031a",
-        "local_93db40070f908a837739ca49",
+        "local_fc40db14f4d0c1bdbf99d472",
         "local_e5cb022bb2bd8981eb97c895",
         "local_d227cb6e850db20a0eaeba5a"
       ],
-      "generatedAt": "2026-12-22T08:54:21.990Z",
+      "generatedAt": "2026-12-22T16:47:34.128Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-22T08:54:21.990Z",
+  "generatedAt": "2026-12-22T16:47:34.128Z",
   "collectorName": "local-source-collector"
 }
