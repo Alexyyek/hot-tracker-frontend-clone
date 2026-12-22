@@ -5,75 +5,16 @@
       "topicId": "ai",
       "reportDate": "2026-12-19",
       "title": "AI日报",
-      "mainLine": "今日筛出 6 条 AI 技术信号，优先看 「The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation」、「Tone and Toxicity: Unveiling Affective Dynamics Around AI Pull Requests」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 2 条 AI 技术信号，优先看 「Run Any Inference Engine in Its Own Container with a More Modular Dynamo」、「Google’s 2026 year in review: Research breakthroughs for the agentic era」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Tone and Toxicity: Unveiling Affective Dynamics Around AI Pull Requests",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Google’s 2026 year in review: Research breakthroughs for the agentic era"
       ],
       "watchItems": [
-        "跟进：The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
-        "跟进：Tone and Toxicity: Unveiling Affective Dynamics Around AI Pull Requests",
-        "跟进：Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-        "跟进：Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
-        "跟进：Run Any Inference Engine in Its Own Container with a More Modular Dynamo"
+        "跟进：Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+        "跟进：Google’s 2026 year in review: Research breakthroughs for the agentic era"
       ],
       "sections": [
-        {
-          "title": "Agent 与研发提效",
-          "items": [
-            {
-              "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
-              "summary": "Why do coding agents that saturate single-issue benchmarks drift over months of maintenance? We pair a single-practitioner study over 15 active months (18.44 GiB of Cursor, Claude Code, Codex, and Antigravity traces, N = 28 projects) with 210 controlled multi-repository runs and…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_3bb728b4f680328d77b56f94"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Tone and Toxicity: Unveiling Affective Dynamics Around AI Pull Requests",
-              "summary": "AI coding agents now open pull requests on GitHub by themselves, and human developers review them. How people react to this work, from praise to toxic outbursts, affects agent success, human-AI team dynamics, and project health, but is not well understood. We study how people re…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_f4f6ad81275d0d25c854a0e5"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-              "summary": "Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the environmen…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_b26a9b1bb0c78502accf525e"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
-              "summary": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Init…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_59e9423accb9b9fdc1399910"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_7a3347b3356eb641ada99a7f"
-              ],
-              "confidence": 82
-            }
-          ]
-        },
         {
           "title": "模型与基础设施",
           "items": [
@@ -88,17 +29,28 @@
               "confidence": 86
             }
           ]
+        },
+        {
+          "title": "Agent 与研发提效",
+          "items": [
+            {
+              "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_7a3347b3356eb641ada99a7f"
+              ],
+              "confidence": 82
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_3bb728b4f680328d77b56f94",
-        "local_f4f6ad81275d0d25c854a0e5",
-        "local_b26a9b1bb0c78502accf525e",
-        "local_59e9423accb9b9fdc1399910",
         "local_9246cde2d56b51778fa0c618",
         "local_7a3347b3356eb641ada99a7f"
       ],
-      "generatedAt": "2026-12-22T02:13:23.915Z",
+      "generatedAt": "2026-12-22T08:54:22.011Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -154,13 +106,13 @@
         "local_9246cde2d56b51778fa0c618",
         "local_7a3347b3356eb641ada99a7f"
       ],
-      "generatedAt": "2026-12-22T02:13:23.915Z",
+      "generatedAt": "2026-12-22T08:54:22.012Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-22T02:13:23.916Z",
+  "generatedAt": "2026-12-22T08:54:22.012Z",
   "collectorName": "local-source-collector"
 }
