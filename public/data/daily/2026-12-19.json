@@ -5,48 +5,53 @@
       "topicId": "ai",
       "reportDate": "2026-12-19",
       "title": "AI日报",
-      "mainLine": "今日筛出 7 条 AI 技术信号，优先看 「Search open data portals and import data into Datasette (Datasette Advent Day 18)」、「datasette-import-from-url 0.1a1」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 6 条 AI 技术信号，优先看 「The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation」、「Tone and Toxicity: Unveiling Affective Dynamics Around AI Pull Requests」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：datasette-import-from-url 0.1a1",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Tone and Toxicity: Unveiling Affective Dynamics Around AI Pull Requests",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios"
       ],
       "watchItems": [
-        "跟进：Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-        "跟进：datasette-import-from-url 0.1a1",
+        "跟进：The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
+        "跟进：Tone and Toxicity: Unveiling Affective Dynamics Around AI Pull Requests",
+        "跟进：Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
         "跟进：Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
-        "跟进：Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
-        "跟进：Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers"
+        "跟进：Run Any Inference Engine in Its Own Container with a More Modular Dynamo"
       ],
       "sections": [
         {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to im…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_80114a610a62b4e19bffe2d8"
-              ],
-              "confidence": 70
-            },
-            {
-              "title": "datasette-import-from-url 0.1a1",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video. Tags: datasette",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_b87a2d82d0c6fb474b6bef36"
-              ],
-              "confidence": 78
-            }
-          ]
-        },
-        {
           "title": "Agent 与研发提效",
           "items": [
+            {
+              "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
+              "summary": "Why do coding agents that saturate single-issue benchmarks drift over months of maintenance? We pair a single-practitioner study over 15 active months (18.44 GiB of Cursor, Claude Code, Codex, and Antigravity traces, N = 28 projects) with 210 controlled multi-repository runs and…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_3bb728b4f680328d77b56f94"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Tone and Toxicity: Unveiling Affective Dynamics Around AI Pull Requests",
+              "summary": "AI coding agents now open pull requests on GitHub by themselves, and human developers review them. How people react to this work, from praise to toxic outbursts, affects agent success, human-AI team dynamics, and project health, but is not well understood. We study how people re…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_f4f6ad81275d0d25c854a0e5"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+              "summary": "Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the environmen…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_b26a9b1bb0c78502accf525e"
+              ],
+              "confidence": 92
+            },
             {
               "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
               "summary": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Init…",
@@ -54,26 +59,6 @@
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
                 "local_59e9423accb9b9fdc1399910"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
-              "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disen…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_fea19b3d827132e01ea4729e"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
-              "summary": "Agents' Last Exam (ALE) evaluates AI agents on realistic, expert-level workflows with verifiable outcomes, but its reliance on experts for task construction limits scalability. We propose Paper2ALE, an AI agent system that automatically generates verifiable, long-horizon scienti…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_314df6684fe920557b8e5123"
               ],
               "confidence": 92
             },
@@ -106,15 +91,14 @@
         }
       ],
       "referencedFeedItemIds": [
-        "local_80114a610a62b4e19bffe2d8",
-        "local_b87a2d82d0c6fb474b6bef36",
+        "local_3bb728b4f680328d77b56f94",
+        "local_f4f6ad81275d0d25c854a0e5",
+        "local_b26a9b1bb0c78502accf525e",
         "local_59e9423accb9b9fdc1399910",
-        "local_fea19b3d827132e01ea4729e",
-        "local_314df6684fe920557b8e5123",
         "local_9246cde2d56b51778fa0c618",
         "local_7a3347b3356eb641ada99a7f"
       ],
-      "generatedAt": "2026-12-21T19:54:25.348Z",
+      "generatedAt": "2026-12-22T02:13:23.915Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -170,13 +154,13 @@
         "local_9246cde2d56b51778fa0c618",
         "local_7a3347b3356eb641ada99a7f"
       ],
-      "generatedAt": "2026-12-21T19:54:25.348Z",
+      "generatedAt": "2026-12-22T02:13:23.915Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-21T19:54:25.348Z",
+  "generatedAt": "2026-12-22T02:13:23.916Z",
   "collectorName": "local-source-collector"
 }
