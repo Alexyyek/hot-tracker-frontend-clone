@@ -5,7 +5,7 @@
       "topicId": "ai",
       "reportDate": "2026-12-22",
       "title": "AI日报",
-      "mainLine": "今日筛出 19 条 AI 技术信号，优先看 「Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens」、「Bringing real-time security oversight to AI agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens」、「Bringing real-time security oversight to AI agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Bringing real-time security oversight to AI agents",
@@ -49,16 +49,6 @@
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
                 "local_5ff47f585ce98e8949b50c1a"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capab…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_933ac9194e32c102ae449ebf"
               ],
               "confidence": 92
             }
@@ -108,30 +98,20 @@
               "confidence": 82
             },
             {
-              "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
-              "summary": "Instruction-driven video editing requires models to make requested changes while preserving relevant source content and temporal consistency. We introduce VE-Coder, a video-editing harness that places a general-purpose coding agent at the center of an adaptive workflow combining…",
+              "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+              "summary": "来自Hugging Face的本地采集条目。",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_229dc43ca9bda8978610b418"
+                "local_38fb558b2ec0aed85554d910"
               ],
-              "confidence": 92
+              "confidence": 78
             }
           ]
         },
         {
           "title": "行业与公司",
           "items": [
-            {
-              "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
-              "summary": "Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8. Serving such catalogs on shared GPUs requires adapting GPU allocation to bursty demand across models and uneven c…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_9f814afeaa56dfa90728d9e2"
-              ],
-              "confidence": 86
-            },
             {
               "title": "Hardening Neural Networks for Space",
               "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to p…",
@@ -161,22 +141,13 @@
         "local_db89efc654c6ed4c4dd6a465",
         "local_e5cb022bb2bd8981eb97c895",
         "local_d227cb6e850db20a0eaeba5a",
-        "local_229dc43ca9bda8978610b418",
-        "local_0bc71c8bbf9b995bf7183dbb",
-        "local_49954adb4c00509579f57384",
-        "local_55a8fc62d9df603f0ebe0e80",
-        "local_b983a4a56afa15162cec3567",
-        "local_1eaf8e56773e533781e74e62",
-        "local_9f814afeaa56dfa90728d9e2",
         "local_d4fcdb247a296caa6de96e38",
         "local_5ff47f585ce98e8949b50c1a",
-        "local_933ac9194e32c102ae449ebf",
         "local_7f2986f7dd84436ad8330367",
         "local_5275c1773918bebd9199bfc1",
-        "local_6c81a81f7cdb380babb2ff99",
         "local_38fb558b2ec0aed85554d910"
       ],
-      "generatedAt": "2026-12-23T02:19:30.131Z",
+      "generatedAt": "2026-12-23T09:11:38.951Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -240,13 +211,13 @@
         "local_e5cb022bb2bd8981eb97c895",
         "local_d227cb6e850db20a0eaeba5a"
       ],
-      "generatedAt": "2026-12-23T02:19:30.131Z",
+      "generatedAt": "2026-12-23T09:11:38.951Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-23T02:19:30.131Z",
+  "generatedAt": "2026-12-23T09:11:38.951Z",
   "collectorName": "local-source-collector"
 }
