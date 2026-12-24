@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-24",
       "title": "AI日报",
-      "mainLine": "今日筛出 13 条 AI 技术信号，优先看 「Gemini Helium for cyber is Google&#039;s latest AI model for cyber defense」、「OpenAI is pushing for a federal agency to oversee the world&#039;s most powerful AI」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 12 条 AI 技术信号，优先看 「Gemini Helium for cyber is Google&#039;s latest AI model for cyber defense」、「OpenAI is pushing for a federal agency to oversee the world&#039;s most powerful AI」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Gemini Helium for cyber is Google&#039;s latest AI model for cyber defense",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：OpenAI is pushing for a federal agency to oversee the world&#039;s most powerful AI",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：京东物流专题报道｜从“超脑”到“狼族”：AI 重构供应链_技术洞察_技术趋势_大厂实践_InfoQ精选专题"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Polyphase Looped Language Models"
       ],
       "watchItems": [
         "跟进：Gemini Helium for cyber is Google&#039;s latest AI model for cyber defense",
         "跟进：OpenAI is pushing for a federal agency to oversee the world&#039;s most powerful AI",
-        "跟进：京东物流专题报道｜从“超脑”到“狼族”：AI 重构供应链_技术洞察_技术趋势_大厂实践_InfoQ精选专题",
-        "跟进：OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
-        "跟进：What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026"
+        "跟进：Polyphase Looped Language Models",
+        "跟进：Neural Cellular Automata for Combinatorial Optimization",
+        "跟进：OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild"
       ],
       "sections": [
         {
@@ -88,6 +88,26 @@
               "confidence": 90
             },
             {
+              "title": "Polyphase Looped Language Models",
+              "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_f6ca5c12c7a84d71d3d3408e"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Neural Cellular Automata for Combinatorial Optimization",
+              "summary": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutio…",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_656e34b6499bf0556e6e374d"
+              ],
+              "confidence": 86
+            },
+            {
               "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
               "summary": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using c…",
               "insightLabel": "关注",
@@ -96,21 +116,6 @@
                 "local_93b63694c72316982dcecec8"
               ],
               "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "物流、地址与召排",
-          "items": [
-            {
-              "title": "京东物流专题报道｜从“超脑”到“狼族”：AI 重构供应链_技术洞察_技术趋势_大厂实践_InfoQ精选专题",
-              "summary": "京东物流专题报道｜从“超脑”到“狼族”：AI 重构供应链",
-              "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
-              "sourceFeedItemIds": [
-                "local_4f68a4dc6899741e27273a50"
-              ],
-              "confidence": 82
             }
           ]
         },
@@ -126,26 +131,6 @@
                 "local_d2391c25c62e5fdfc6edcd40"
               ],
               "confidence": 86
-            },
-            {
-              "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-              "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired duri…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_5cf1c1bf82b23b4ce0f57f70"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
-              "summary": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparative…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_c1add2d575e3c25bbc8f833a"
-              ],
-              "confidence": 92
             }
           ]
         }
@@ -153,11 +138,10 @@
       "referencedFeedItemIds": [
         "local_7189a932796e8cce039e4fff",
         "local_ff673f485275f1defea74187",
-        "local_4f68a4dc6899741e27273a50",
+        "local_f6ca5c12c7a84d71d3d3408e",
+        "local_656e34b6499bf0556e6e374d",
         "local_d2391c25c62e5fdfc6edcd40",
         "local_93b63694c72316982dcecec8",
-        "local_5cf1c1bf82b23b4ce0f57f70",
-        "local_c1add2d575e3c25bbc8f833a",
         "local_1bdc089bd7ffe066cde318f3",
         "local_baa9d2ea757a61810f7c0e71",
         "local_825e8e06c1f95f51cfaa2b10",
@@ -165,7 +149,7 @@
         "local_f8a1fe1f08f5859469052092",
         "local_7908a55e717ab2b430337c76"
       ],
-      "generatedAt": "2026-12-24T16:31:36.629Z",
+      "generatedAt": "2026-12-24T21:36:08.285Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -176,40 +160,157 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-24",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 1 条 AI 技术信号，优先看 「京东物流专题报道｜从“超脑”到“狼族”：AI 重构供应链_技术洞察_技术趋势_大厂实践_InfoQ精选专题」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 12 条 AI 技术信号，优先看 「Gemini Helium for cyber is Google&#039;s latest AI model for cyber defense」、「OpenAI is pushing for a federal agency to oversee the world&#039;s most powerful AI」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：京东物流专题报道｜从“超脑”到“狼族”：AI 重构供应链_技术洞察_技术趋势_大厂实践_InfoQ精选专题"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Gemini Helium for cyber is Google&#039;s latest AI model for cyber defense",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：OpenAI is pushing for a federal agency to oversee the world&#039;s most powerful AI",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Polyphase Looped Language Models"
       ],
       "watchItems": [
-        "跟进：京东物流专题报道｜从“超脑”到“狼族”：AI 重构供应链_技术洞察_技术趋势_大厂实践_InfoQ精选专题"
+        "跟进：Gemini Helium for cyber is Google&#039;s latest AI model for cyber defense",
+        "跟进：OpenAI is pushing for a federal agency to oversee the world&#039;s most powerful AI",
+        "跟进：Polyphase Looped Language Models",
+        "跟进：Neural Cellular Automata for Combinatorial Optimization",
+        "跟进：OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild"
       ],
       "sections": [
         {
-          "title": "物流、地址与召排",
+          "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "京东物流专题报道｜从“超脑”到“狼族”：AI 重构供应链_技术洞察_技术趋势_大厂实践_InfoQ精选专题",
-              "summary": "京东物流专题报道｜从“超脑”到“狼族”：AI 重构供应链",
+              "title": "Gemini Helium for cyber is Google&#039;s latest AI model for cyber defense",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-…",
               "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_4f68a4dc6899741e27273a50"
+                "local_7189a932796e8cce039e4fff"
               ],
-              "confidence": 82
+              "confidence": 92
+            },
+            {
+              "title": "Datasette Edit (Datasette Advent Day 23)",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Dat…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_1bdc089bd7ffe066cde318f3"
+              ],
+              "confidence": 78
+            },
+            {
+              "title": "Anthropic&#039;s \"shadow company\" of AI agents shows just how weird the future of work could get",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among …",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_baa9d2ea757a61810f7c0e71"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "The Harness: One Agent Harness for Anything that Acts",
+              "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast b…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_825e8e06c1f95f51cfaa2b10"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "A harness for evaluating coding agents that build surrogate models",
+              "summary": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to c…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_3a5c7ddccd86c3a5013820ad"
+              ],
+              "confidence": 92
+            }
+          ]
+        },
+        {
+          "title": "行业与公司",
+          "items": [
+            {
+              "title": "OpenAI is pushing for a federal agency to oversee the world&#039;s most powerful AI",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models …",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_ff673f485275f1defea74187"
+              ],
+              "confidence": 90
+            },
+            {
+              "title": "Polyphase Looped Language Models",
+              "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_f6ca5c12c7a84d71d3d3408e"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Neural Cellular Automata for Combinatorial Optimization",
+              "summary": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutio…",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_656e34b6499bf0556e6e374d"
+              ],
+              "confidence": 86
+            },
+            {
+              "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+              "summary": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using c…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_93b63694c72316982dcecec8"
+              ],
+              "confidence": 92
+            }
+          ]
+        },
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
+              "summary": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that j…",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_d2391c25c62e5fdfc6edcd40"
+              ],
+              "confidence": 86
             }
           ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_4f68a4dc6899741e27273a50"
+        "local_7189a932796e8cce039e4fff",
+        "local_ff673f485275f1defea74187",
+        "local_f6ca5c12c7a84d71d3d3408e",
+        "local_656e34b6499bf0556e6e374d",
+        "local_d2391c25c62e5fdfc6edcd40",
+        "local_93b63694c72316982dcecec8",
+        "local_1bdc089bd7ffe066cde318f3",
+        "local_baa9d2ea757a61810f7c0e71",
+        "local_825e8e06c1f95f51cfaa2b10",
+        "local_3a5c7ddccd86c3a5013820ad",
+        "local_f8a1fe1f08f5859469052092",
+        "local_7908a55e717ab2b430337c76"
       ],
-      "generatedAt": "2026-12-24T16:31:36.629Z",
+      "generatedAt": "2026-12-24T21:36:08.286Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-24T16:31:36.629Z",
+  "generatedAt": "2026-12-24T21:36:08.286Z",
   "collectorName": "local-source-collector"
 }
