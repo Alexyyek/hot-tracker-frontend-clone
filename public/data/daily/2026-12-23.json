@@ -5,7 +5,7 @@
       "topicId": "ai",
       "reportDate": "2026-12-23",
       "title": "AI日报",
-      "mainLine": "今日筛出 15 条 AI 技术信号，优先看 「Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio」、「Coding agents can pause their own work to rewrite the software that runs them」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 16 条 AI 技术信号，优先看 「Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio」、「Coding agents can pause their own work to rewrite the software that runs them」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Coding agents can pause their own work to rewrite the software that runs them",
@@ -16,7 +16,7 @@
         "跟进：Coding agents can pause their own work to rewrite the software that runs them",
         "跟进：Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
         "跟进：Quoting Boris Cherny",
-        "跟进：Atlas: Persistent Spatial Memory for Map-Grounded World Generation"
+        "跟进：Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization"
       ],
       "sections": [
         {
@@ -63,12 +63,12 @@
               "confidence": 92
             },
             {
-              "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
-              "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable af…",
+              "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
+              "summary": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting doubt on the feasibility of transferable multimodal jailbreaks. We revisit this conclusion under an untargeted response-f…",
               "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
               "sourceFeedItemIds": [
-                "local_315214c4284e25e85c5edf03"
+                "local_d4e0bb60a91b82b7f0352b0f"
               ],
               "confidence": 92
             }
@@ -78,12 +78,12 @@
           "title": "行业与公司",
           "items": [
             {
-              "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-              "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observ…",
+              "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+              "summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often req…",
               "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_8426b1644561cff1991df63f"
+                "local_4c1795715922f48727221350"
               ],
               "confidence": 92
             },
@@ -96,16 +96,6 @@
                 "local_63a547372ca77686b2e01c96"
               ],
               "confidence": 70
-            },
-            {
-              "title": "asgi-gzip 0.4",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implemen…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_32eedab5d5a4dc658b1fdc43"
-              ],
-              "confidence": 70
             }
           ]
         },
@@ -113,32 +103,12 @@
           "title": "模型与基础设施",
           "items": [
             {
-              "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
-              "summary": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 m…",
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_41f9f0f8b471486371b91481"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "VoxWM: A Self-Evolving Voxel World Model",
-              "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxW…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_f9bb48ad6bc1a7795563b4fb"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "WAMology: What Matters in World Action Modeling",
-              "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new mo…",
-              "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
-              "sourceFeedItemIds": [
-                "local_15eff3a000984ecd72b91f4f"
+                "local_ab3edafc4f8106814328bda0"
               ],
               "confidence": 92
             },
@@ -160,19 +130,20 @@
         "local_17b547d1d4a23f6f3afa886d",
         "local_d006410da509591d3ef58931",
         "local_425b9dc651ef662bfc18e52a",
-        "local_8426b1644561cff1991df63f",
-        "local_41f9f0f8b471486371b91481",
-        "local_f9bb48ad6bc1a7795563b4fb",
-        "local_15eff3a000984ecd72b91f4f",
+        "local_d4e0bb60a91b82b7f0352b0f",
+        "local_4c1795715922f48727221350",
+        "local_1137e3c4297cf892d704ce30",
+        "local_0141be727805ce4ff123a1e4",
+        "local_ab3edafc4f8106814328bda0",
+        "local_14f58a988858517eea767889",
         "local_63a547372ca77686b2e01c96",
         "local_af88ed8236c5a8e1dc28b9aa",
-        "local_32eedab5d5a4dc658b1fdc43",
         "local_315214c4284e25e85c5edf03",
         "local_05832de3f0ddef890fcd4169",
         "local_330a5eef131abdfc9194cbe9",
         "local_4533c0d51a29df0d328aafce"
       ],
-      "generatedAt": "2026-12-23T21:38:45.947Z",
+      "generatedAt": "2026-12-24T01:58:24.951Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -183,7 +154,7 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-23",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 15 条 AI 技术信号，优先看 「Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio」、「Coding agents can pause their own work to rewrite the software that runs them」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 16 条 AI 技术信号，优先看 「Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio」、「Coding agents can pause their own work to rewrite the software that runs them」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Coding agents can pause their own work to rewrite the software that runs them",
@@ -194,7 +165,7 @@
         "跟进：Coding agents can pause their own work to rewrite the software that runs them",
         "跟进：Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
         "跟进：Quoting Boris Cherny",
-        "跟进：Atlas: Persistent Spatial Memory for Map-Grounded World Generation"
+        "跟进：Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization"
       ],
       "sections": [
         {
@@ -241,12 +212,12 @@
               "confidence": 92
             },
             {
-              "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
-              "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable af…",
+              "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
+              "summary": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting doubt on the feasibility of transferable multimodal jailbreaks. We revisit this conclusion under an untargeted response-f…",
               "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
               "sourceFeedItemIds": [
-                "local_315214c4284e25e85c5edf03"
+                "local_d4e0bb60a91b82b7f0352b0f"
               ],
               "confidence": 92
             }
@@ -256,12 +227,12 @@
           "title": "行业与公司",
           "items": [
             {
-              "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-              "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observ…",
+              "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+              "summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often req…",
               "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_8426b1644561cff1991df63f"
+                "local_4c1795715922f48727221350"
               ],
               "confidence": 92
             },
@@ -274,16 +245,6 @@
                 "local_63a547372ca77686b2e01c96"
               ],
               "confidence": 70
-            },
-            {
-              "title": "asgi-gzip 0.4",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implemen…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_32eedab5d5a4dc658b1fdc43"
-              ],
-              "confidence": 70
             }
           ]
         },
@@ -291,32 +252,12 @@
           "title": "模型与基础设施",
           "items": [
             {
-              "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
-              "summary": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 m…",
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_41f9f0f8b471486371b91481"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "VoxWM: A Self-Evolving Voxel World Model",
-              "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxW…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_f9bb48ad6bc1a7795563b4fb"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "WAMology: What Matters in World Action Modeling",
-              "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new mo…",
-              "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
-              "sourceFeedItemIds": [
-                "local_15eff3a000984ecd72b91f4f"
+                "local_ab3edafc4f8106814328bda0"
               ],
               "confidence": 92
             },
@@ -338,25 +279,26 @@
         "local_17b547d1d4a23f6f3afa886d",
         "local_d006410da509591d3ef58931",
         "local_425b9dc651ef662bfc18e52a",
-        "local_8426b1644561cff1991df63f",
-        "local_41f9f0f8b471486371b91481",
-        "local_f9bb48ad6bc1a7795563b4fb",
-        "local_15eff3a000984ecd72b91f4f",
+        "local_d4e0bb60a91b82b7f0352b0f",
+        "local_4c1795715922f48727221350",
+        "local_1137e3c4297cf892d704ce30",
+        "local_0141be727805ce4ff123a1e4",
+        "local_ab3edafc4f8106814328bda0",
+        "local_14f58a988858517eea767889",
         "local_63a547372ca77686b2e01c96",
         "local_af88ed8236c5a8e1dc28b9aa",
-        "local_32eedab5d5a4dc658b1fdc43",
         "local_315214c4284e25e85c5edf03",
         "local_05832de3f0ddef890fcd4169",
         "local_330a5eef131abdfc9194cbe9",
         "local_4533c0d51a29df0d328aafce"
       ],
-      "generatedAt": "2026-12-23T21:38:45.947Z",
+      "generatedAt": "2026-12-24T01:58:24.951Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-23T21:38:45.948Z",
+  "generatedAt": "2026-12-24T01:58:24.952Z",
   "collectorName": "local-source-collector"
 }
