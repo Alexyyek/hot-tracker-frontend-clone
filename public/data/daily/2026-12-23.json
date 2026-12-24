@@ -5,7 +5,7 @@
       "topicId": "ai",
       "reportDate": "2026-12-23",
       "title": "AI日报",
-      "mainLine": "今日筛出 16 条 AI 技术信号，优先看 「Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio」、「Coding agents can pause their own work to rewrite the software that runs them」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 9 条 AI 技术信号，优先看 「Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio」、「Coding agents can pause their own work to rewrite the software that runs them」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Coding agents can pause their own work to rewrite the software that runs them",
@@ -16,7 +16,7 @@
         "跟进：Coding agents can pause their own work to rewrite the software that runs them",
         "跟进：Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
         "跟进：Quoting Boris Cherny",
-        "跟进：Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization"
+        "跟进：A Sonnet for Another Machine"
       ],
       "sections": [
         {
@@ -63,39 +63,14 @@
               "confidence": 92
             },
             {
-              "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
-              "summary": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting doubt on the feasibility of transferable multimodal jailbreaks. We revisit this conclusion under an untargeted response-f…",
+              "title": "A Sonnet for Another Machine",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
               "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_d4e0bb60a91b82b7f0352b0f"
+                "local_889ba8d350e5b80b2ead448c"
               ],
-              "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
-              "summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often req…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_4c1795715922f48727221350"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_63a547372ca77686b2e01c96"
-              ],
-              "confidence": 70
+              "confidence": 86
             }
           ]
         },
@@ -123,6 +98,21 @@
               "confidence": 92
             }
           ]
+        },
+        {
+          "title": "行业与公司",
+          "items": [
+            {
+              "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow…",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_63a547372ca77686b2e01c96"
+              ],
+              "confidence": 70
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
@@ -130,20 +120,13 @@
         "local_17b547d1d4a23f6f3afa886d",
         "local_d006410da509591d3ef58931",
         "local_425b9dc651ef662bfc18e52a",
-        "local_d4e0bb60a91b82b7f0352b0f",
-        "local_4c1795715922f48727221350",
-        "local_1137e3c4297cf892d704ce30",
-        "local_0141be727805ce4ff123a1e4",
+        "local_889ba8d350e5b80b2ead448c",
         "local_ab3edafc4f8106814328bda0",
         "local_14f58a988858517eea767889",
         "local_63a547372ca77686b2e01c96",
-        "local_af88ed8236c5a8e1dc28b9aa",
-        "local_315214c4284e25e85c5edf03",
-        "local_05832de3f0ddef890fcd4169",
-        "local_330a5eef131abdfc9194cbe9",
-        "local_4533c0d51a29df0d328aafce"
+        "local_af88ed8236c5a8e1dc28b9aa"
       ],
-      "generatedAt": "2026-12-24T01:58:24.951Z",
+      "generatedAt": "2026-12-24T08:51:17.237Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -154,151 +137,40 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-23",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 16 条 AI 技术信号，优先看 「Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio」、「Coding agents can pause their own work to rewrite the software that runs them」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 1 条 AI 技术信号，优先看 「A Sonnet for Another Machine」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Coding agents can pause their own work to rewrite the software that runs them",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：A Sonnet for Another Machine"
       ],
       "watchItems": [
-        "跟进：Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-        "跟进：Coding agents can pause their own work to rewrite the software that runs them",
-        "跟进：Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-        "跟进：Quoting Boris Cherny",
-        "跟进：Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization"
+        "跟进：A Sonnet for Another Machine"
       ],
       "sections": [
         {
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to …",
+              "title": "A Sonnet for Another Machine",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_303d3745de9c4d987da27229"
+                "local_889ba8d350e5b80b2ead448c"
               ],
-              "confidence": 92
-            },
-            {
-              "title": "Coding agents can pause their own work to rewrite the software that runs them",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternative…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_17b547d1d4a23f6f3afa886d"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_d006410da509591d3ef58931"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Quoting Boris Cherny",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_425b9dc651ef662bfc18e52a"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
-              "summary": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting doubt on the feasibility of transferable multimodal jailbreaks. We revisit this conclusion under an untargeted response-f…",
-              "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
-              "sourceFeedItemIds": [
-                "local_d4e0bb60a91b82b7f0352b0f"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
-              "summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often req…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_4c1795715922f48727221350"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_63a547372ca77686b2e01c96"
-              ],
-              "confidence": 70
-            }
-          ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_ab3edafc4f8106814328bda0"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "llm-anthropic 0.32",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm, anthropic, claude",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_af88ed8236c5a8e1dc28b9aa"
-              ],
-              "confidence": 92
+              "confidence": 86
             }
           ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_303d3745de9c4d987da27229",
-        "local_17b547d1d4a23f6f3afa886d",
-        "local_d006410da509591d3ef58931",
-        "local_425b9dc651ef662bfc18e52a",
-        "local_d4e0bb60a91b82b7f0352b0f",
-        "local_4c1795715922f48727221350",
-        "local_1137e3c4297cf892d704ce30",
-        "local_0141be727805ce4ff123a1e4",
-        "local_ab3edafc4f8106814328bda0",
-        "local_14f58a988858517eea767889",
-        "local_63a547372ca77686b2e01c96",
-        "local_af88ed8236c5a8e1dc28b9aa",
-        "local_315214c4284e25e85c5edf03",
-        "local_05832de3f0ddef890fcd4169",
-        "local_330a5eef131abdfc9194cbe9",
-        "local_4533c0d51a29df0d328aafce"
+        "local_889ba8d350e5b80b2ead448c"
       ],
-      "generatedAt": "2026-12-24T01:58:24.951Z",
+      "generatedAt": "2026-12-24T08:51:17.237Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-24T01:58:24.952Z",
+  "generatedAt": "2026-12-24T08:51:17.238Z",
   "collectorName": "local-source-collector"
 }
