@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-23",
       "title": "AI日报",
-      "mainLine": "今日筛出 9 条 AI 技术信号，优先看 「Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio」、「Coding agents can pause their own work to rewrite the software that runs them」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 7 条 AI 技术信号，优先看 「Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio」、「Quoting Boris Cherny」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Coding agents can pause their own work to rewrite the software that runs them",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Boris Cherny",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：A Sonnet for Another Machine"
       ],
       "watchItems": [
         "跟进：Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-        "跟进：Coding agents can pause their own work to rewrite the software that runs them",
-        "跟进：Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
         "跟进：Quoting Boris Cherny",
-        "跟进：A Sonnet for Another Machine"
+        "跟进：A Sonnet for Another Machine",
+        "跟进：LLM Rankings",
+        "跟进：Cloud Agents"
       ],
       "sections": [
         {
@@ -29,26 +29,6 @@
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
                 "local_303d3745de9c4d987da27229"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Coding agents can pause their own work to rewrite the software that runs them",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternative…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_17b547d1d4a23f6f3afa886d"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_d006410da509591d3ef58931"
               ],
               "confidence": 92
             },
@@ -71,6 +51,16 @@
                 "local_889ba8d350e5b80b2ead448c"
               ],
               "confidence": 86
+            },
+            {
+              "title": "Cloud Agents",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Run Agent in the cloud for continuous coding assistance.",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_14f58a988858517eea767889"
+              ],
+              "confidence": 82
             }
           ]
         },
@@ -117,8 +107,6 @@
       ],
       "referencedFeedItemIds": [
         "local_303d3745de9c4d987da27229",
-        "local_17b547d1d4a23f6f3afa886d",
-        "local_d006410da509591d3ef58931",
         "local_425b9dc651ef662bfc18e52a",
         "local_889ba8d350e5b80b2ead448c",
         "local_ab3edafc4f8106814328bda0",
@@ -126,7 +114,7 @@
         "local_63a547372ca77686b2e01c96",
         "local_af88ed8236c5a8e1dc28b9aa"
       ],
-      "generatedAt": "2026-12-24T08:51:17.237Z",
+      "generatedAt": "2026-12-24T16:31:36.637Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -164,13 +152,13 @@
       "referencedFeedItemIds": [
         "local_889ba8d350e5b80b2ead448c"
       ],
-      "generatedAt": "2026-12-24T08:51:17.237Z",
+      "generatedAt": "2026-12-24T16:31:36.637Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-24T08:51:17.238Z",
+  "generatedAt": "2026-12-24T16:31:36.637Z",
   "collectorName": "local-source-collector"
 }
