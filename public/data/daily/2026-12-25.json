@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-25",
       "title": "AI日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「OpenAI explains how your personal data shapes what ChatGPT finds on the web」、「AI agents still struggle to turn meeting videos into finished file edits, study shows」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「OpenAI explains how your personal data shapes what ChatGPT finds on the web」、「AI agents still struggle to turn meeting videos into finished file edits, study shows」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：OpenAI explains how your personal data shapes what ChatGPT finds on the web",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI agents still struggle to turn meeting videos into finished file edits, study shows",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Knowledge Distillation as Conditional Generation"
       ],
       "watchItems": [
         "跟进：OpenAI explains how your personal data shapes what ChatGPT finds on the web",
         "跟进：AI agents still struggle to turn meeting videos into finished file edits, study shows",
-        "跟进：Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
         "跟进：Knowledge Distillation as Conditional Generation",
-        "跟进：Adaptive Gradient Descent Breaks the Silver Rate"
+        "跟进：Adaptive Gradient Descent Breaks the Silver Rate",
+        "跟进：RSIBench: Can AI Agents Improve Their Own Harnesses?"
       ],
       "sections": [
         {
@@ -78,16 +78,6 @@
               "confidence": 90
             },
             {
-              "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of att…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_fc9ef8f137225ec76647cd1f"
-              ],
-              "confidence": 92
-            },
-            {
               "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
               "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term …",
               "insightLabel": "关注",
@@ -116,6 +106,16 @@
                 "local_6404c07152d76877a6d2c43a"
               ],
               "confidence": 92
+            },
+            {
+              "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+              "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier comp…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_737b214fc882cdcda6a0d83a"
+              ],
+              "confidence": 92
             }
           ]
         }
@@ -123,7 +123,6 @@
       "referencedFeedItemIds": [
         "local_ca4daf6715ba4c70095079f3",
         "local_3de29708dea065fa0c9dab56",
-        "local_fc9ef8f137225ec76647cd1f",
         "local_0e1a1a256b90c6507a04ba4a",
         "local_a6f4438defb8cc151bd733bd",
         "local_1f938109d10f0a2059ff5d64",
@@ -133,7 +132,7 @@
         "local_737b214fc882cdcda6a0d83a",
         "local_87bea914b42f5f741a4bfe6e"
       ],
-      "generatedAt": "2026-12-25T16:36:58.361Z",
+      "generatedAt": "2026-12-25T21:40:45.849Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -144,18 +143,18 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-25",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「OpenAI explains how your personal data shapes what ChatGPT finds on the web」、「AI agents still struggle to turn meeting videos into finished file edits, study shows」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「OpenAI explains how your personal data shapes what ChatGPT finds on the web」、「AI agents still struggle to turn meeting videos into finished file edits, study shows」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：OpenAI explains how your personal data shapes what ChatGPT finds on the web",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI agents still struggle to turn meeting videos into finished file edits, study shows",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Knowledge Distillation as Conditional Generation"
       ],
       "watchItems": [
         "跟进：OpenAI explains how your personal data shapes what ChatGPT finds on the web",
         "跟进：AI agents still struggle to turn meeting videos into finished file edits, study shows",
-        "跟进：Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
         "跟进：Knowledge Distillation as Conditional Generation",
-        "跟进：Adaptive Gradient Descent Breaks the Silver Rate"
+        "跟进：Adaptive Gradient Descent Breaks the Silver Rate",
+        "跟进：RSIBench: Can AI Agents Improve Their Own Harnesses?"
       ],
       "sections": [
         {
@@ -217,16 +216,6 @@
               "confidence": 90
             },
             {
-              "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of att…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_fc9ef8f137225ec76647cd1f"
-              ],
-              "confidence": 92
-            },
-            {
               "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
               "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term …",
               "insightLabel": "关注",
@@ -255,6 +244,16 @@
                 "local_6404c07152d76877a6d2c43a"
               ],
               "confidence": 92
+            },
+            {
+              "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+              "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier comp…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_737b214fc882cdcda6a0d83a"
+              ],
+              "confidence": 92
             }
           ]
         }
@@ -262,7 +261,6 @@
       "referencedFeedItemIds": [
         "local_ca4daf6715ba4c70095079f3",
         "local_3de29708dea065fa0c9dab56",
-        "local_fc9ef8f137225ec76647cd1f",
         "local_0e1a1a256b90c6507a04ba4a",
         "local_a6f4438defb8cc151bd733bd",
         "local_1f938109d10f0a2059ff5d64",
@@ -272,13 +270,13 @@
         "local_737b214fc882cdcda6a0d83a",
         "local_87bea914b42f5f741a4bfe6e"
       ],
-      "generatedAt": "2026-12-25T16:36:58.362Z",
+      "generatedAt": "2026-12-25T21:40:45.849Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-25T16:36:58.362Z",
+  "generatedAt": "2026-12-25T21:40:45.850Z",
   "collectorName": "local-source-collector"
 }
