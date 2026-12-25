@@ -5,7 +5,7 @@
       "topicId": "ai",
       "reportDate": "2026-12-23",
       "title": "AI日报",
-      "mainLine": "今日筛出 7 条 AI 技术信号，优先看 「Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio」、「Quoting Boris Cherny」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 6 条 AI 技术信号，优先看 「Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio」、「Quoting Boris Cherny」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Boris Cherny",
@@ -15,8 +15,8 @@
         "跟进：Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
         "跟进：Quoting Boris Cherny",
         "跟进：A Sonnet for Another Machine",
-        "跟进：LLM Rankings",
-        "跟进：Cloud Agents"
+        "跟进：Cloud Agents",
+        "跟进：Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)"
       ],
       "sections": [
         {
@@ -65,31 +65,6 @@
           ]
         },
         {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_ab3edafc4f8106814328bda0"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "llm-anthropic 0.32",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm, anthropic, claude",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_af88ed8236c5a8e1dc28b9aa"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
-        {
           "title": "行业与公司",
           "items": [
             {
@@ -103,18 +78,32 @@
               "confidence": 70
             }
           ]
+        },
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "llm-anthropic 0.32",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm, anthropic, claude",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_af88ed8236c5a8e1dc28b9aa"
+              ],
+              "confidence": 92
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
         "local_303d3745de9c4d987da27229",
         "local_425b9dc651ef662bfc18e52a",
         "local_889ba8d350e5b80b2ead448c",
-        "local_ab3edafc4f8106814328bda0",
         "local_14f58a988858517eea767889",
         "local_63a547372ca77686b2e01c96",
         "local_af88ed8236c5a8e1dc28b9aa"
       ],
-      "generatedAt": "2026-12-24T21:36:08.295Z",
+      "generatedAt": "2026-12-25T01:52:21.975Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -152,13 +141,13 @@
       "referencedFeedItemIds": [
         "local_889ba8d350e5b80b2ead448c"
       ],
-      "generatedAt": "2026-12-24T21:36:08.295Z",
+      "generatedAt": "2026-12-25T01:52:21.975Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-24T21:36:08.295Z",
+  "generatedAt": "2026-12-25T01:52:21.975Z",
   "collectorName": "local-source-collector"
 }
