@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-25",
       "title": "AI日报",
-      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「OpenAI explains how your personal data shapes what ChatGPT finds on the web」、「AI agents still struggle to turn meeting videos into finished file edits, study shows」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「OpenAI explains how your personal data shapes what ChatGPT finds on the web」、「AI agents still struggle to turn meeting videos into finished file edits, study shows」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：OpenAI explains how your personal data shapes what ChatGPT finds on the web",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI agents still struggle to turn meeting videos into finished file edits, study shows",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Knowledge Distillation as Conditional Generation"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models"
       ],
       "watchItems": [
         "跟进：OpenAI explains how your personal data shapes what ChatGPT finds on the web",
         "跟进：AI agents still struggle to turn meeting videos into finished file edits, study shows",
+        "跟进：PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
         "跟进：Knowledge Distillation as Conditional Generation",
-        "跟进：Adaptive Gradient Descent Breaks the Silver Rate",
-        "跟进：RSIBench: Can AI Agents Improve Their Own Harnesses?"
+        "跟进：Adaptive Gradient Descent Breaks the Silver Rate"
       ],
       "sections": [
         {
@@ -31,6 +31,16 @@
                 "local_ca4daf6715ba4c70095079f3"
               ],
               "confidence": 82
+            },
+            {
+              "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+              "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when …",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_69d0a7dab865a51f45f9e1b6"
+              ],
+              "confidence": 92
             },
             {
               "title": "Knowledge Distillation as Conditional Generation",
@@ -49,16 +59,6 @@
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
                 "local_a6f4438defb8cc151bd733bd"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-              "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional …",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_e2062150d08128437948e614"
               ],
               "confidence": 92
             }
@@ -118,21 +118,37 @@
               "confidence": 92
             }
           ]
+        },
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_1bbbfdcbf3c768f9e77500f3"
+              ],
+              "confidence": 92
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
         "local_ca4daf6715ba4c70095079f3",
         "local_3de29708dea065fa0c9dab56",
+        "local_69d0a7dab865a51f45f9e1b6",
         "local_0e1a1a256b90c6507a04ba4a",
         "local_a6f4438defb8cc151bd733bd",
         "local_1f938109d10f0a2059ff5d64",
-        "local_e2062150d08128437948e614",
+        "local_1bbbfdcbf3c768f9e77500f3",
         "local_e040117bfb1334c488924383",
         "local_6404c07152d76877a6d2c43a",
         "local_737b214fc882cdcda6a0d83a",
         "local_87bea914b42f5f741a4bfe6e"
       ],
-      "generatedAt": "2026-12-25T21:40:45.849Z",
+      "generatedAt": "2026-12-26T01:51:37.965Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -143,18 +159,18 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-25",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「OpenAI explains how your personal data shapes what ChatGPT finds on the web」、「AI agents still struggle to turn meeting videos into finished file edits, study shows」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「OpenAI explains how your personal data shapes what ChatGPT finds on the web」、「AI agents still struggle to turn meeting videos into finished file edits, study shows」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：OpenAI explains how your personal data shapes what ChatGPT finds on the web",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI agents still struggle to turn meeting videos into finished file edits, study shows",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Knowledge Distillation as Conditional Generation"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models"
       ],
       "watchItems": [
         "跟进：OpenAI explains how your personal data shapes what ChatGPT finds on the web",
         "跟进：AI agents still struggle to turn meeting videos into finished file edits, study shows",
+        "跟进：PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
         "跟进：Knowledge Distillation as Conditional Generation",
-        "跟进：Adaptive Gradient Descent Breaks the Silver Rate",
-        "跟进：RSIBench: Can AI Agents Improve Their Own Harnesses?"
+        "跟进：Adaptive Gradient Descent Breaks the Silver Rate"
       ],
       "sections": [
         {
@@ -169,6 +185,16 @@
                 "local_ca4daf6715ba4c70095079f3"
               ],
               "confidence": 82
+            },
+            {
+              "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+              "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when …",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_69d0a7dab865a51f45f9e1b6"
+              ],
+              "confidence": 92
             },
             {
               "title": "Knowledge Distillation as Conditional Generation",
@@ -187,16 +213,6 @@
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
                 "local_a6f4438defb8cc151bd733bd"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-              "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional …",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_e2062150d08128437948e614"
               ],
               "confidence": 92
             }
@@ -256,27 +272,43 @@
               "confidence": 92
             }
           ]
+        },
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_1bbbfdcbf3c768f9e77500f3"
+              ],
+              "confidence": 92
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
         "local_ca4daf6715ba4c70095079f3",
         "local_3de29708dea065fa0c9dab56",
+        "local_69d0a7dab865a51f45f9e1b6",
         "local_0e1a1a256b90c6507a04ba4a",
         "local_a6f4438defb8cc151bd733bd",
         "local_1f938109d10f0a2059ff5d64",
-        "local_e2062150d08128437948e614",
+        "local_1bbbfdcbf3c768f9e77500f3",
         "local_e040117bfb1334c488924383",
         "local_6404c07152d76877a6d2c43a",
         "local_737b214fc882cdcda6a0d83a",
         "local_87bea914b42f5f741a4bfe6e"
       ],
-      "generatedAt": "2026-12-25T21:40:45.849Z",
+      "generatedAt": "2026-12-26T01:51:37.965Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-25T21:40:45.850Z",
+  "generatedAt": "2026-12-26T01:51:37.966Z",
   "collectorName": "local-source-collector"
 }
