@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-25",
       "title": "AI日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「OpenAI explains how your personal data shapes what ChatGPT finds on the web」、「AI agents still struggle to turn meeting videos into finished file edits, study shows」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「OpenAI explains how your personal data shapes what ChatGPT finds on the web」、「PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI agents still struggle to turn meeting videos into finished file edits, study shows",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Knowledge Distillation as Conditional Generation"
       ],
       "watchItems": [
         "跟进：OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-        "跟进：AI agents still struggle to turn meeting videos into finished file edits, study shows",
         "跟进：PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
         "跟进：Knowledge Distillation as Conditional Generation",
-        "跟进：Adaptive Gradient Descent Breaks the Silver Rate"
+        "跟进：Adaptive Gradient Descent Breaks the Silver Rate",
+        "跟进：RSIBench: Can AI Agents Improve Their Own Harnesses?"
       ],
       "sections": [
         {
@@ -68,16 +68,6 @@
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans com…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_3de29708dea065fa0c9dab56"
-              ],
-              "confidence": 90
-            },
-            {
               "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
               "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term …",
               "insightLabel": "关注",
@@ -116,6 +106,16 @@
                 "local_737b214fc882cdcda6a0d83a"
               ],
               "confidence": 92
+            },
+            {
+              "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+              "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Har…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_87bea914b42f5f741a4bfe6e"
+              ],
+              "confidence": 92
             }
           ]
         },
@@ -137,7 +137,6 @@
       ],
       "referencedFeedItemIds": [
         "local_ca4daf6715ba4c70095079f3",
-        "local_3de29708dea065fa0c9dab56",
         "local_69d0a7dab865a51f45f9e1b6",
         "local_0e1a1a256b90c6507a04ba4a",
         "local_a6f4438defb8cc151bd733bd",
@@ -148,7 +147,7 @@
         "local_737b214fc882cdcda6a0d83a",
         "local_87bea914b42f5f741a4bfe6e"
       ],
-      "generatedAt": "2026-12-26T01:51:37.965Z",
+      "generatedAt": "2026-12-26T08:40:46.593Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -159,18 +158,18 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-25",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「OpenAI explains how your personal data shapes what ChatGPT finds on the web」、「AI agents still struggle to turn meeting videos into finished file edits, study shows」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「OpenAI explains how your personal data shapes what ChatGPT finds on the web」、「PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI agents still struggle to turn meeting videos into finished file edits, study shows",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Knowledge Distillation as Conditional Generation"
       ],
       "watchItems": [
         "跟进：OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-        "跟进：AI agents still struggle to turn meeting videos into finished file edits, study shows",
         "跟进：PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
         "跟进：Knowledge Distillation as Conditional Generation",
-        "跟进：Adaptive Gradient Descent Breaks the Silver Rate"
+        "跟进：Adaptive Gradient Descent Breaks the Silver Rate",
+        "跟进：RSIBench: Can AI Agents Improve Their Own Harnesses?"
       ],
       "sections": [
         {
@@ -222,16 +221,6 @@
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans com…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_3de29708dea065fa0c9dab56"
-              ],
-              "confidence": 90
-            },
-            {
               "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
               "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term …",
               "insightLabel": "关注",
@@ -270,6 +259,16 @@
                 "local_737b214fc882cdcda6a0d83a"
               ],
               "confidence": 92
+            },
+            {
+              "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+              "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Har…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_87bea914b42f5f741a4bfe6e"
+              ],
+              "confidence": 92
             }
           ]
         },
@@ -291,7 +290,6 @@
       ],
       "referencedFeedItemIds": [
         "local_ca4daf6715ba4c70095079f3",
-        "local_3de29708dea065fa0c9dab56",
         "local_69d0a7dab865a51f45f9e1b6",
         "local_0e1a1a256b90c6507a04ba4a",
         "local_a6f4438defb8cc151bd733bd",
@@ -302,13 +300,13 @@
         "local_737b214fc882cdcda6a0d83a",
         "local_87bea914b42f5f741a4bfe6e"
       ],
-      "generatedAt": "2026-12-26T01:51:37.965Z",
+      "generatedAt": "2026-12-26T08:40:46.594Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-26T01:51:37.966Z",
+  "generatedAt": "2026-12-26T08:40:46.594Z",
   "collectorName": "local-source-collector"
 }
