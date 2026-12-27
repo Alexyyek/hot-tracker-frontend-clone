@@ -5,32 +5,19 @@
       "topicId": "ai",
       "reportDate": "2026-12-23",
       "title": "AI日报",
-      "mainLine": "今日筛出 4 条 AI 技术信号，优先看 「Quoting Boris Cherny」、「A Sonnet for Another Machine」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 2 条 AI 技术信号，优先看 「A Sonnet for Another Machine」、「Cloud Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Boris Cherny",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：A Sonnet for Another Machine",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Cloud Agents"
       ],
       "watchItems": [
-        "跟进：Quoting Boris Cherny",
         "跟进：A Sonnet for Another Machine",
-        "跟进：Cloud Agents",
-        "跟进：Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)"
+        "跟进：Cloud Agents"
       ],
       "sections": [
         {
           "title": "Agent 与研发提效",
           "items": [
-            {
-              "title": "Quoting Boris Cherny",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_425b9dc651ef662bfc18e52a"
-              ],
-              "confidence": 92
-            },
             {
               "title": "A Sonnet for Another Machine",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
@@ -52,30 +39,13 @@
               "confidence": 82
             }
           ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_63a547372ca77686b2e01c96"
-              ],
-              "confidence": 70
-            }
-          ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_425b9dc651ef662bfc18e52a",
         "local_889ba8d350e5b80b2ead448c",
-        "local_14f58a988858517eea767889",
-        "local_63a547372ca77686b2e01c96"
+        "local_14f58a988858517eea767889"
       ],
-      "generatedAt": "2026-12-27T10:13:20.809Z",
+      "generatedAt": "2026-12-27T17:04:46.189Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -113,13 +83,13 @@
       "referencedFeedItemIds": [
         "local_889ba8d350e5b80b2ead448c"
       ],
-      "generatedAt": "2026-12-27T10:13:20.809Z",
+      "generatedAt": "2026-12-27T17:04:46.189Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-27T10:13:20.809Z",
+  "generatedAt": "2026-12-27T17:04:46.189Z",
   "collectorName": "local-source-collector"
 }
