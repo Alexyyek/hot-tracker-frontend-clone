@@ -5,12 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-26",
       "title": "AI日报",
-      "mainLine": "今日筛出 1 条 AI 技术信号，优先看 「Quoting Sholto Douglas, Anthropic」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「Quoting Sholto Douglas, Anthropic」、「MiniDots: A Minimalist Harness for Proactive and Personal Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Sholto Douglas, Anthropic"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Sholto Douglas, Anthropic",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：MiniDots: A Minimalist Harness for Proactive and Personal Agents",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Teaching Coding Agents Engineering Judgment"
       ],
       "watchItems": [
-        "跟进：Quoting Sholto Douglas, Anthropic"
+        "跟进：Quoting Sholto Douglas, Anthropic",
+        "跟进：MiniDots: A Minimalist Harness for Proactive and Personal Agents",
+        "跟进：Teaching Coding Agents Engineering Judgment",
+        "跟进：Code2World2Action: Code-Guided World Action Models",
+        "跟进：Agentic AI for Wireless Communications Research: Current State, Domain Challenges, and Future Horizons"
       ],
       "sections": [
         {
@@ -27,12 +33,61 @@
               "confidence": 92
             }
           ]
+        },
+        {
+          "title": "Agent 与研发提效",
+          "items": [
+            {
+              "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
+              "summary": "Personal LLM agents operate in dynamic multi-session workflows where user preferences and needs evolve and agents must proactively address unstated requirements. Existing personal-agent harnesses stack complex modules, yet still conflate storing memory with knowing when it appli…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_c562a3296bcee9db2232dfe7"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Teaching Coding Agents Engineering Judgment",
+              "summary": "Coding agents are trained and graded mostly on whether their code passes tests. Much of what separates a senior engineer from a capable one happens around the code: questioning a requirement nobody confirmed, covering the case a request implies and reporting only what was checke…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_20c2945dce33bd6a3a7ae79e"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Code2World2Action: Code-Guided World Action Models",
+              "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_61258dcb97037055e7906a66"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Agentic AI for Wireless Communications Research: Current State, Domain Challenges, and Future Horizons",
+              "summary": "The rapid advancement of agentic artificial intelligence (AI) is reshaping scientific innovation. Our survey of 310 respondents, mostly working in wireless communications, shows that about three-quarters already use AI tools for research on a near-daily basis, mainly for writing…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_a83ddf1367b416550913089e"
+              ],
+              "confidence": 92
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_d4a07a0ecaad67d7b9c8614d"
+        "local_d4a07a0ecaad67d7b9c8614d",
+        "local_c562a3296bcee9db2232dfe7",
+        "local_20c2945dce33bd6a3a7ae79e",
+        "local_61258dcb97037055e7906a66",
+        "local_a83ddf1367b416550913089e"
       ],
-      "generatedAt": "2026-12-28T20:53:48.652Z",
+      "generatedAt": "2026-12-29T03:45:46.308Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -43,12 +98,18 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-26",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 1 条 AI 技术信号，优先看 「Quoting Sholto Douglas, Anthropic」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「Quoting Sholto Douglas, Anthropic」、「MiniDots: A Minimalist Harness for Proactive and Personal Agents」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Sholto Douglas, Anthropic"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Sholto Douglas, Anthropic",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：MiniDots: A Minimalist Harness for Proactive and Personal Agents",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Teaching Coding Agents Engineering Judgment"
       ],
       "watchItems": [
-        "跟进：Quoting Sholto Douglas, Anthropic"
+        "跟进：Quoting Sholto Douglas, Anthropic",
+        "跟进：MiniDots: A Minimalist Harness for Proactive and Personal Agents",
+        "跟进：Teaching Coding Agents Engineering Judgment",
+        "跟进：Code2World2Action: Code-Guided World Action Models",
+        "跟进：Agentic AI for Wireless Communications Research: Current State, Domain Challenges, and Future Horizons"
       ],
       "sections": [
         {
@@ -65,18 +126,67 @@
               "confidence": 92
             }
           ]
+        },
+        {
+          "title": "Agent 与研发提效",
+          "items": [
+            {
+              "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
+              "summary": "Personal LLM agents operate in dynamic multi-session workflows where user preferences and needs evolve and agents must proactively address unstated requirements. Existing personal-agent harnesses stack complex modules, yet still conflate storing memory with knowing when it appli…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_c562a3296bcee9db2232dfe7"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Teaching Coding Agents Engineering Judgment",
+              "summary": "Coding agents are trained and graded mostly on whether their code passes tests. Much of what separates a senior engineer from a capable one happens around the code: questioning a requirement nobody confirmed, covering the case a request implies and reporting only what was checke…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_20c2945dce33bd6a3a7ae79e"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Code2World2Action: Code-Guided World Action Models",
+              "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_61258dcb97037055e7906a66"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Agentic AI for Wireless Communications Research: Current State, Domain Challenges, and Future Horizons",
+              "summary": "The rapid advancement of agentic artificial intelligence (AI) is reshaping scientific innovation. Our survey of 310 respondents, mostly working in wireless communications, shows that about three-quarters already use AI tools for research on a near-daily basis, mainly for writing…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_a83ddf1367b416550913089e"
+              ],
+              "confidence": 92
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_d4a07a0ecaad67d7b9c8614d"
+        "local_d4a07a0ecaad67d7b9c8614d",
+        "local_c562a3296bcee9db2232dfe7",
+        "local_20c2945dce33bd6a3a7ae79e",
+        "local_61258dcb97037055e7906a66",
+        "local_a83ddf1367b416550913089e"
       ],
-      "generatedAt": "2026-12-28T20:53:48.652Z",
+      "generatedAt": "2026-12-29T03:45:46.308Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-28T20:53:48.653Z",
+  "generatedAt": "2026-12-29T03:45:46.308Z",
   "collectorName": "local-source-collector"
 }
