@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-28",
       "title": "AI日报",
-      "mainLine": "今日筛出 8 条 AI 技术信号，优先看 「Users could be liable for what AI agents do, even when they have little control over them」、「Google will ban AI agents from accessing its ad manager platforms starting in January 2027」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「Users could be liable for what AI agents do, even when they have little control over them」、「A Framework for Assessing Agentic Software Development Environments」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Users could be liable for what AI agents do, even when they have little control over them",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI agents and AI-assisted peer reviews are standardizing statistical methods across science"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：A Framework for Assessing Agentic Software Development Environments",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Google will ban AI agents from accessing its ad manager platforms starting in January 2027"
       ],
       "watchItems": [
         "跟进：Users could be liable for what AI agents do, even when they have little control over them",
+        "跟进：A Framework for Assessing Agentic Software Development Environments",
         "跟进：Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-        "跟进：AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-        "跟进：Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-        "跟进：AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills"
+        "跟进：LLM Rankings",
+        "跟进：Cloud Agents"
       ],
       "sections": [
         {
@@ -33,6 +33,16 @@
               "confidence": 90
             },
             {
+              "title": "A Framework for Assessing Agentic Software Development Environments",
+              "summary": "Organizations that adopt coding agents face a stream of methods, playbooks, and tools, with no stable way to compare them or decide what to adopt and how. This article proposes a framework for assessing the environments in which software is developed with generative AI. Its dime…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_6853d3395ed3d7f0d7236673"
+              ],
+              "confidence": 92
+            },
+            {
               "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The artic…",
               "insightLabel": "关注",
@@ -41,26 +51,6 @@
                 "local_34d6f2d9fe6cf49d1f83128e"
               ],
               "confidence": 86
-            },
-            {
-              "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practice…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_73dc417fa875c279605f6364"
-              ],
-              "confidence": 90
-            },
-            {
-              "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
-              "summary": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skil…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_65293ced1d153b2855ae4f69"
-              ],
-              "confidence": 92
             },
             {
               "title": "Cloud Agents",
@@ -78,26 +68,6 @@
           "title": "模型与基础设施",
           "items": [
             {
-              "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-              "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar obse…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_314d42b5b061d26b101f282f"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
-              "summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies …",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_90df8d802d5760fb4ad93c48"
-              ],
-              "confidence": 92
-            },
-            {
               "title": "LLM Rankings",
               "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
               "insightLabel": "关注",
@@ -112,15 +82,12 @@
       ],
       "referencedFeedItemIds": [
         "local_b412e406b521c22733072543",
+        "local_6853d3395ed3d7f0d7236673",
         "local_34d6f2d9fe6cf49d1f83128e",
-        "local_73dc417fa875c279605f6364",
-        "local_314d42b5b061d26b101f282f",
-        "local_65293ced1d153b2855ae4f69",
-        "local_90df8d802d5760fb4ad93c48",
         "local_e501aec21d59e515e7838662",
         "local_0ccd6c35c4eace63a7e3dd6b"
       ],
-      "generatedAt": "2026-12-29T03:45:46.299Z",
+      "generatedAt": "2026-12-29T12:29:18.585Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -131,18 +98,18 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-28",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 8 条 AI 技术信号，优先看 「Users could be liable for what AI agents do, even when they have little control over them」、「Google will ban AI agents from accessing its ad manager platforms starting in January 2027」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「Users could be liable for what AI agents do, even when they have little control over them」、「A Framework for Assessing Agentic Software Development Environments」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Users could be liable for what AI agents do, even when they have little control over them",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI agents and AI-assisted peer reviews are standardizing statistical methods across science"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：A Framework for Assessing Agentic Software Development Environments",
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Google will ban AI agents from accessing its ad manager platforms starting in January 2027"
       ],
       "watchItems": [
         "跟进：Users could be liable for what AI agents do, even when they have little control over them",
+        "跟进：A Framework for Assessing Agentic Software Development Environments",
         "跟进：Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-        "跟进：AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-        "跟进：Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-        "跟进：AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills"
+        "跟进：LLM Rankings",
+        "跟进：Cloud Agents"
       ],
       "sections": [
         {
@@ -159,6 +126,16 @@
               "confidence": 90
             },
             {
+              "title": "A Framework for Assessing Agentic Software Development Environments",
+              "summary": "Organizations that adopt coding agents face a stream of methods, playbooks, and tools, with no stable way to compare them or decide what to adopt and how. This article proposes a framework for assessing the environments in which software is developed with generative AI. Its dime…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_6853d3395ed3d7f0d7236673"
+              ],
+              "confidence": 92
+            },
+            {
               "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The artic…",
               "insightLabel": "关注",
@@ -167,26 +144,6 @@
                 "local_34d6f2d9fe6cf49d1f83128e"
               ],
               "confidence": 86
-            },
-            {
-              "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practice…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_73dc417fa875c279605f6364"
-              ],
-              "confidence": 90
-            },
-            {
-              "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
-              "summary": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skil…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_65293ced1d153b2855ae4f69"
-              ],
-              "confidence": 92
             },
             {
               "title": "Cloud Agents",
@@ -204,26 +161,6 @@
           "title": "模型与基础设施",
           "items": [
             {
-              "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-              "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar obse…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_314d42b5b061d26b101f282f"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
-              "summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies …",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_90df8d802d5760fb4ad93c48"
-              ],
-              "confidence": 92
-            },
-            {
               "title": "LLM Rankings",
               "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
               "insightLabel": "关注",
@@ -238,21 +175,18 @@
       ],
       "referencedFeedItemIds": [
         "local_b412e406b521c22733072543",
+        "local_6853d3395ed3d7f0d7236673",
         "local_34d6f2d9fe6cf49d1f83128e",
-        "local_73dc417fa875c279605f6364",
-        "local_314d42b5b061d26b101f282f",
-        "local_65293ced1d153b2855ae4f69",
-        "local_90df8d802d5760fb4ad93c48",
         "local_e501aec21d59e515e7838662",
         "local_0ccd6c35c4eace63a7e3dd6b"
       ],
-      "generatedAt": "2026-12-29T03:45:46.299Z",
+      "generatedAt": "2026-12-29T12:29:18.585Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-29T03:45:46.299Z",
+  "generatedAt": "2026-12-29T12:29:18.585Z",
   "collectorName": "local-source-collector"
 }

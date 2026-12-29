@@ -16,7 +16,7 @@
         "跟进：What is Agentic AI? Definition, Examples, and How It Works",
         "跟进：AI agents explained: What they are and how they work",
         "跟进：Reimagining Independence: How Meta&#x2019;s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
-        "跟进：Make it Quick｜企业级 Agent 的工作现场与行业故事_技术洞察_技术趋势_大厂实践_InfoQ精选专题"
+        "跟进：别急着换 Embedding：给 RAG 做一次分环诊断，才知道损失到底在哪一环（附完整代码）_Python_技术无止境_InfoQ写作社区"
       ],
       "sections": [
         {
@@ -28,7 +28,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_1fd5e70db5aeac8ff31e96bf"
+                "local_800028ab1f74b3bf3df23819"
               ],
               "confidence": 92
             },
@@ -38,7 +38,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_9ab19d198e8b7f074d2f9d35"
+                "local_6ea18bddb30a4db648216bcb"
               ],
               "confidence": 92
             },
@@ -48,19 +48,9 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_f42e3ad913d8a84bdd451a94"
+                "local_2af4a497f97da93f66728727"
               ],
               "confidence": 92
-            },
-            {
-              "title": "Make it Quick｜企业级 Agent 的工作现场与行业故事_技术洞察_技术趋势_大厂实践_InfoQ精选专题",
-              "summary": "Make it Quick｜企业级 Agent 的工作现场与行业故事",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_459c6638c73149f2505ee91b"
-              ],
-              "confidence": 82
             },
             {
               "title": "每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？_阿里巴巴_凌敏_InfoQ精选视频",
@@ -68,9 +58,19 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_e3246cf28b39fcd787702384"
+                "local_bb4dc8f2477d187ef7e4febf"
               ],
               "confidence": 82
+            },
+            {
+              "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+              "summary": "完整复盘复杂业务场景下 Agent 持续进化的实践过程，以及当前自动修复面临的挑战。",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_e762f1e7a79e4e253b811935"
+              ],
+              "confidence": 92
             }
           ]
         },
@@ -83,7 +83,7 @@
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_906f1fd1cb519e3f473d5069"
+                "local_57461b4f03a9a88f01b616e1"
               ],
               "confidence": 78
             },
@@ -93,7 +93,7 @@
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_1eeeab849d4c1af93c826e54"
+                "local_29e1ca1ea90468cf6ccb5f7c"
               ],
               "confidence": 82
             }
@@ -103,12 +103,22 @@
           "title": "模型与基础设施",
           "items": [
             {
+              "title": "别急着换 Embedding：给 RAG 做一次分环诊断，才知道损失到底在哪一环（附完整代码）_Python_技术无止境_InfoQ写作社区",
+              "summary": "上周有个同事拿着监控截图来找我：&#34;RAG 准确率从 91% 掉到 84%，是不是该换 embedding 模型了？&#34;我问他：84% 是怎么算出来的？他说：文档召回率，top-3 里命中正确文档的比例。",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_ab6dd2066d87dec5d65065b5"
+              ],
+              "confidence": 78
+            },
+            {
               "title": "从单机、多机、RL 到拼装：AI Infra 演进四个阶段后，下一代引擎该怎么设计？",
               "summary": "AICon 北京站上，蚂蚁集团苏乐介绍了开源的训推一体后训练引擎 AReno。",
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_3ce1d522cf57621853d24f4a"
+                "local_c75e550d0de4b7b856c5360e"
               ],
               "confidence": 86
             },
@@ -118,7 +128,7 @@
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_77d4d1ed206b73d08d995ee7"
+                "local_ef822bf341bb715e3c1643ff"
               ],
               "confidence": 78
             },
@@ -128,7 +138,7 @@
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_435f94e2794be1b520300bca"
+                "local_563977ee9c4860e5adfc6d68"
               ],
               "confidence": 82
             },
@@ -138,50 +148,40 @@
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_66993d0d1807d1044ffefefa"
+                "local_6652a26c9b37bb7e78904661"
               ],
               "confidence": 74
-            },
-            {
-              "title": "Training LLMs to Predict World Events (Guest Post with Mantic)",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：Mantic have been using Tinker since it launched. This guest post is a technical deep dive on what they have built so far. The top AI forecasting systems are approaching superforecaster-level accuracy on geopolitics and …",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_2c02502e9d9fab7321a5baa7"
-              ],
-              "confidence": 92
             }
           ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_1fd5e70db5aeac8ff31e96bf",
-        "local_9ab19d198e8b7f074d2f9d35",
-        "local_f42e3ad913d8a84bdd451a94",
-        "local_906f1fd1cb519e3f473d5069",
-        "local_459c6638c73149f2505ee91b",
-        "local_e3246cf28b39fcd787702384",
-        "local_3ce1d522cf57621853d24f4a",
-        "local_527bce5dcbcaff4ff01683a5",
-        "local_77d4d1ed206b73d08d995ee7",
-        "local_16d13f3d90020dbcd8917fc5",
-        "local_6fbb9db5bd5d3498a46d649b",
+        "local_800028ab1f74b3bf3df23819",
+        "local_6ea18bddb30a4db648216bcb",
+        "local_2af4a497f97da93f66728727",
+        "local_57461b4f03a9a88f01b616e1",
+        "local_ab6dd2066d87dec5d65065b5",
+        "local_bb4dc8f2477d187ef7e4febf",
+        "local_c75e550d0de4b7b856c5360e",
+        "local_e762f1e7a79e4e253b811935",
+        "local_ef822bf341bb715e3c1643ff",
+        "local_f1b7f1c95535ee08cea0c1fc",
+        "local_38685c6a254fe513389f8130",
         "local_fd40352b52dc6a0df6e089f6",
         "local_348155b36a2eac85f7575576",
         "local_142eec37ff02f55c6afbc4ca",
         "local_9ac0229e2548c115bbaf777d",
-        "local_09519f073b71f99de756bd43",
-        "local_8b5251e6686b3342fb0458c3",
-        "local_c9e09393d18357757af861a2",
-        "local_435f94e2794be1b520300bca",
-        "local_1eeeab849d4c1af93c826e54",
-        "local_66993d0d1807d1044ffefefa",
-        "local_2c02502e9d9fab7321a5baa7",
-        "local_eacfa18be0662d33f96138e2",
-        "local_a2142945df1661519d7fa764"
+        "local_82e399a14964a62e0cc3394e",
+        "local_8b3dc57f326c1455c381ee15",
+        "local_e33c285542c04af8407bfa17",
+        "local_563977ee9c4860e5adfc6d68",
+        "local_29e1ca1ea90468cf6ccb5f7c",
+        "local_6652a26c9b37bb7e78904661",
+        "local_8b877e4ad50ab354eda1d65f",
+        "local_9327d0227297399e6c8a6962",
+        "local_f4c3f60569077441c954b8a6"
       ],
-      "generatedAt": "2026-12-29T03:45:46.334Z",
+      "generatedAt": "2026-12-29T12:29:18.622Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -203,7 +203,7 @@
         "跟进：What is Agentic AI? Definition, Examples, and How It Works",
         "跟进：AI agents explained: What they are and how they work",
         "跟进：Reimagining Independence: How Meta&#x2019;s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
-        "跟进：Make it Quick｜企业级 Agent 的工作现场与行业故事_技术洞察_技术趋势_大厂实践_InfoQ精选专题"
+        "跟进：别急着换 Embedding：给 RAG 做一次分环诊断，才知道损失到底在哪一环（附完整代码）_Python_技术无止境_InfoQ写作社区"
       ],
       "sections": [
         {
@@ -215,7 +215,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_1fd5e70db5aeac8ff31e96bf"
+                "local_800028ab1f74b3bf3df23819"
               ],
               "confidence": 92
             },
@@ -225,7 +225,7 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_9ab19d198e8b7f074d2f9d35"
+                "local_6ea18bddb30a4db648216bcb"
               ],
               "confidence": 92
             },
@@ -235,19 +235,9 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_f42e3ad913d8a84bdd451a94"
+                "local_2af4a497f97da93f66728727"
               ],
               "confidence": 92
-            },
-            {
-              "title": "Make it Quick｜企业级 Agent 的工作现场与行业故事_技术洞察_技术趋势_大厂实践_InfoQ精选专题",
-              "summary": "Make it Quick｜企业级 Agent 的工作现场与行业故事",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_459c6638c73149f2505ee91b"
-              ],
-              "confidence": 82
             },
             {
               "title": "每天上千万次创建：Agent Sandbox 为什么会成为新算力形态？_阿里巴巴_凌敏_InfoQ精选视频",
@@ -255,9 +245,19 @@
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_e3246cf28b39fcd787702384"
+                "local_bb4dc8f2477d187ef7e4febf"
               ],
               "confidence": 82
+            },
+            {
+              "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+              "summary": "完整复盘复杂业务场景下 Agent 持续进化的实践过程，以及当前自动修复面临的挑战。",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_e762f1e7a79e4e253b811935"
+              ],
+              "confidence": 92
             }
           ]
         },
@@ -270,7 +270,7 @@
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_906f1fd1cb519e3f473d5069"
+                "local_57461b4f03a9a88f01b616e1"
               ],
               "confidence": 78
             }
@@ -280,12 +280,22 @@
           "title": "模型与基础设施",
           "items": [
             {
+              "title": "别急着换 Embedding：给 RAG 做一次分环诊断，才知道损失到底在哪一环（附完整代码）_Python_技术无止境_InfoQ写作社区",
+              "summary": "上周有个同事拿着监控截图来找我：&#34;RAG 准确率从 91% 掉到 84%，是不是该换 embedding 模型了？&#34;我问他：84% 是怎么算出来的？他说：文档召回率，top-3 里命中正确文档的比例。",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_ab6dd2066d87dec5d65065b5"
+              ],
+              "confidence": 78
+            },
+            {
               "title": "从单机、多机、RL 到拼装：AI Infra 演进四个阶段后，下一代引擎该怎么设计？",
               "summary": "AICon 北京站上，蚂蚁集团苏乐介绍了开源的训推一体后训练引擎 AReno。",
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_3ce1d522cf57621853d24f4a"
+                "local_c75e550d0de4b7b856c5360e"
               ],
               "confidence": 86
             },
@@ -295,7 +305,7 @@
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_77d4d1ed206b73d08d995ee7"
+                "local_ef822bf341bb715e3c1643ff"
               ],
               "confidence": 78
             },
@@ -305,7 +315,7 @@
               "insightLabel": "关注",
               "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
               "sourceFeedItemIds": [
-                "local_2abce93a9f29732c0aebd95e"
+                "local_e5df1e1672f08a1ff056790f"
               ],
               "confidence": 92
             },
@@ -315,7 +325,7 @@
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_c70d2e4f89550da6cb94b135"
+                "local_0ad5c16d9eb446e6dada538b"
               ],
               "confidence": 74
             }
@@ -323,34 +333,34 @@
         }
       ],
       "referencedFeedItemIds": [
-        "local_1fd5e70db5aeac8ff31e96bf",
-        "local_9ab19d198e8b7f074d2f9d35",
-        "local_f42e3ad913d8a84bdd451a94",
-        "local_906f1fd1cb519e3f473d5069",
-        "local_459c6638c73149f2505ee91b",
-        "local_e3246cf28b39fcd787702384",
-        "local_3ce1d522cf57621853d24f4a",
-        "local_527bce5dcbcaff4ff01683a5",
-        "local_77d4d1ed206b73d08d995ee7",
-        "local_16d13f3d90020dbcd8917fc5",
-        "local_6fbb9db5bd5d3498a46d649b",
+        "local_800028ab1f74b3bf3df23819",
+        "local_6ea18bddb30a4db648216bcb",
+        "local_2af4a497f97da93f66728727",
+        "local_57461b4f03a9a88f01b616e1",
+        "local_ab6dd2066d87dec5d65065b5",
+        "local_bb4dc8f2477d187ef7e4febf",
+        "local_c75e550d0de4b7b856c5360e",
+        "local_e762f1e7a79e4e253b811935",
+        "local_ef822bf341bb715e3c1643ff",
+        "local_f1b7f1c95535ee08cea0c1fc",
+        "local_38685c6a254fe513389f8130",
         "local_fd40352b52dc6a0df6e089f6",
         "local_348155b36a2eac85f7575576",
         "local_142eec37ff02f55c6afbc4ca",
         "local_9ac0229e2548c115bbaf777d",
-        "local_c2f827b9518c64ec8cfc3e5d",
-        "local_2abce93a9f29732c0aebd95e",
-        "local_64e362e3f575bc98301dfa2f",
-        "local_c70d2e4f89550da6cb94b135",
-        "local_95c170027ccb9bbd9bc50885"
+        "local_9ddc353399ba3dcd8333dbb5",
+        "local_e5df1e1672f08a1ff056790f",
+        "local_5354f06e64d00e1ddfe323d6",
+        "local_0ad5c16d9eb446e6dada538b",
+        "local_c6563b1125d315e417d3ead2"
       ],
-      "generatedAt": "2026-12-29T03:45:46.334Z",
+      "generatedAt": "2026-12-29T12:29:18.622Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-29T03:45:46.334Z",
+  "generatedAt": "2026-12-29T12:29:18.622Z",
   "collectorName": "local-source-collector"
 }
