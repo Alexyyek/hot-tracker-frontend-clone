@@ -16,7 +16,7 @@
         "跟进：Quoting Helen Toner",
         "跟进：Jarvis",
         "跟进：Quoting Amos Wenger",
-        "跟进：Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models"
+        "跟进：Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging"
       ],
       "sections": [
         {
@@ -66,41 +66,16 @@
                 "local_398bc3061b6f9ae40fc55d76"
               ],
               "confidence": 78
-            }
-          ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
+            },
             {
-              "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
-              "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupl…",
+              "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+              "summary": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a …",
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_850998100479bc92443da98d"
+                "local_429335c961bccdf347f7c90e"
               ],
               "confidence": 92
-            },
-            {
-              "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
-              "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_3c1f4a3b57d90424e3a67233"
-              ],
-              "confidence": 82
-            },
-            {
-              "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alp…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_df22be58deff131ec1c5ba3b"
-              ],
-              "confidence": 82
             }
           ]
         },
@@ -108,22 +83,22 @@
           "title": "Agent 与研发提效",
           "items": [
             {
+              "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+              "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. …",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_81448d47f2323cd2e5a70b3c"
+              ],
+              "confidence": 92
+            },
+            {
               "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
               "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, a…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
                 "local_9ce285abe5c8f16953727881"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
-              "summary": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neu…",
-              "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
-              "sourceFeedItemIds": [
-                "local_8f584004ea5c7d790fdfbbc5"
               ],
               "confidence": 92
             },
@@ -158,6 +133,31 @@
               "confidence": 92
             }
           ]
+        },
+        {
+          "title": "行业与公司",
+          "items": [
+            {
+              "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+              "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupl…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_850998100479bc92443da98d"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alp…",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_df22be58deff131ec1c5ba3b"
+              ],
+              "confidence": 82
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
@@ -165,17 +165,17 @@
         "local_0963a4acd5eb31557e473bb0",
         "local_d6317142b0557575c9dac8ca",
         "local_398bc3061b6f9ae40fc55d76",
+        "local_429335c961bccdf347f7c90e",
+        "local_81448d47f2323cd2e5a70b3c",
         "local_850998100479bc92443da98d",
         "local_9ce285abe5c8f16953727881",
-        "local_3c1f4a3b57d90424e3a67233",
-        "local_8f584004ea5c7d790fdfbbc5",
         "local_66231fa772f823762ebc4ec6",
         "local_df22be58deff131ec1c5ba3b",
         "local_153c4396d1e9e99f19a2619b",
         "local_5f07f3295640e0aaf4886edb",
         "local_837993ef36deeeef4a6ca151"
       ],
-      "generatedAt": "2026-12-30T17:04:31.865Z",
+      "generatedAt": "2026-12-30T22:52:02.263Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -197,7 +197,7 @@
         "跟进：Quoting Helen Toner",
         "跟进：Jarvis",
         "跟进：Quoting Amos Wenger",
-        "跟进：Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models"
+        "跟进：Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging"
       ],
       "sections": [
         {
@@ -247,41 +247,16 @@
                 "local_398bc3061b6f9ae40fc55d76"
               ],
               "confidence": 78
-            }
-          ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
+            },
             {
-              "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
-              "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupl…",
+              "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+              "summary": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a …",
               "insightLabel": "关注",
               "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
               "sourceFeedItemIds": [
-                "local_850998100479bc92443da98d"
+                "local_429335c961bccdf347f7c90e"
               ],
               "confidence": 92
-            },
-            {
-              "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
-              "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_3c1f4a3b57d90424e3a67233"
-              ],
-              "confidence": 82
-            },
-            {
-              "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alp…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_df22be58deff131ec1c5ba3b"
-              ],
-              "confidence": 82
             }
           ]
         },
@@ -289,22 +264,22 @@
           "title": "Agent 与研发提效",
           "items": [
             {
+              "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+              "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. …",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_81448d47f2323cd2e5a70b3c"
+              ],
+              "confidence": 92
+            },
+            {
               "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
               "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, a…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
                 "local_9ce285abe5c8f16953727881"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
-              "summary": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neu…",
-              "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
-              "sourceFeedItemIds": [
-                "local_8f584004ea5c7d790fdfbbc5"
               ],
               "confidence": 92
             },
@@ -339,6 +314,31 @@
               "confidence": 92
             }
           ]
+        },
+        {
+          "title": "行业与公司",
+          "items": [
+            {
+              "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+              "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupl…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_850998100479bc92443da98d"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alp…",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_df22be58deff131ec1c5ba3b"
+              ],
+              "confidence": 82
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
@@ -346,23 +346,23 @@
         "local_0963a4acd5eb31557e473bb0",
         "local_d6317142b0557575c9dac8ca",
         "local_398bc3061b6f9ae40fc55d76",
+        "local_429335c961bccdf347f7c90e",
+        "local_81448d47f2323cd2e5a70b3c",
         "local_850998100479bc92443da98d",
         "local_9ce285abe5c8f16953727881",
-        "local_3c1f4a3b57d90424e3a67233",
-        "local_8f584004ea5c7d790fdfbbc5",
         "local_66231fa772f823762ebc4ec6",
         "local_df22be58deff131ec1c5ba3b",
         "local_153c4396d1e9e99f19a2619b",
         "local_5f07f3295640e0aaf4886edb",
         "local_837993ef36deeeef4a6ca151"
       ],
-      "generatedAt": "2026-12-30T17:04:31.865Z",
+      "generatedAt": "2026-12-30T22:52:02.263Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-30T17:04:31.865Z",
+  "generatedAt": "2026-12-30T22:52:02.263Z",
   "collectorName": "local-source-collector"
 }
