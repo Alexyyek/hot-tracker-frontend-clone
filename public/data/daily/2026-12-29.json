@@ -5,23 +5,33 @@
       "topicId": "ai",
       "reportDate": "2026-12-29",
       "title": "AI日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest」、「DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 5 条 AI 技术信号，优先看 「A Deep Dive into Privileged Critics for Agentic RL」、「AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：A Deep Dive into Privileged Critics for Agentic RL",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LLM Rankings"
       ],
       "watchItems": [
+        "跟进：A Deep Dive into Privileged Critics for Agentic RL",
         "跟进：AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-        "跟进：DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
-        "跟进：Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-        "跟进：Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
-        "跟进：Social Robots and Loneliness: A Meta-Analysis"
+        "跟进：LLM Rankings",
+        "跟进：Vague prompts are holding your AI coding agent back, new benchmark shows",
+        "跟进：Astryx: Building a Design System With the Community"
       ],
       "sections": [
         {
           "title": "Agent 与研发提效",
           "items": [
+            {
+              "title": "A Deep Dive into Privileged Critics for Agentic RL",
+              "summary": "Large language model (LLM) agents need accurate value estimates for effective and sample-efficient reinforcement learning (RL) on long-horizon tasks. Proximal Policy Optimization (PPO) relies on a critic to estimate expected returns and guide policy updates. With only a terminal…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_a47b951978b9e64be231e784"
+              ],
+              "confidence": 92
+            },
             {
               "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of…",
@@ -29,36 +39,6 @@
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
                 "local_2fbd57df5ddd45af1b2da7d9"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-              "summary": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_27d9c0d098f869179533f1d6"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
-              "summary": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observat…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_903bf0ffa5c3c4d76773b819"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
-              "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we intro…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_12750a1c4708041d539ff711"
               ],
               "confidence": 92
             },
@@ -71,47 +51,22 @@
                 "local_cd878a23390e83c760ab7ec7"
               ],
               "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
-              "summary": "Physically based rendering produces much of the synthetic data that vision models train on, and Monte Carlo sampling sets its cost. A denoiser must reconstruct unbounded linear HDR radiance corrupted by heavy-tailed noise, a problem unlike photographic restoration. We ask whethe…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_a30a6c76f7a4c32539c18486"
-              ],
-              "confidence": 92
             },
             {
-              "title": "Social Robots and Loneliness: A Meta-Analysis",
-              "summary": "Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them. We conducted a systematic review and meta-analysis of 53 studies to examine whether social robots reduce loneliness, how loneliness changes across sustai…",
+              "title": "Astryx: Building a Design System With the Community",
+              "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces c…",
               "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_3e8133e96d5aa02972aa1422"
+                "local_ce069ba4449a94dd095417c4"
               ],
-              "confidence": 86
+              "confidence": 78
             }
           ]
         },
         {
           "title": "模型与基础设施",
           "items": [
-            {
-              "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
-              "summary": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substance. We identify covert behavioral attenuation, a phenomenon in which models systematically soften requested social behaviors without explicitly refusing, renderi…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_f7c30b2db198e4286c1abe54"
-              ],
-              "confidence": 92
-            },
             {
               "title": "LLM Rankings",
               "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
@@ -126,19 +81,13 @@
         }
       ],
       "referencedFeedItemIds": [
+        "local_a47b951978b9e64be231e784",
         "local_2fbd57df5ddd45af1b2da7d9",
-        "local_a30a6c76f7a4c32539c18486",
-        "local_27d9c0d098f869179533f1d6",
-        "local_f7c30b2db198e4286c1abe54",
-        "local_3e8133e96d5aa02972aa1422",
         "local_15048ccca0d50ddde32a81aa",
-        "local_903bf0ffa5c3c4d76773b819",
-        "local_12750a1c4708041d539ff711",
         "local_cd878a23390e83c760ab7ec7",
-        "local_fbad638778a13c8a1d25b820",
         "local_ce069ba4449a94dd095417c4"
       ],
-      "generatedAt": "2026-12-30T01:41:36.167Z",
+      "generatedAt": "2026-12-30T08:45:03.499Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -176,13 +125,13 @@
       "referencedFeedItemIds": [
         "local_ce069ba4449a94dd095417c4"
       ],
-      "generatedAt": "2026-12-30T01:41:36.167Z",
+      "generatedAt": "2026-12-30T08:45:03.499Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-30T01:41:36.167Z",
+  "generatedAt": "2026-12-30T08:45:03.499Z",
   "collectorName": "local-source-collector"
 }
