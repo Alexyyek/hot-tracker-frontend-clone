@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2026-12-30",
       "title": "AI日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds」、「Quoting Helen Toner」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 7 条 AI 技术信号，优先看 「Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds」、「Quoting Helen Toner」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Helen Toner",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：ChemScientistBench: can AI agents work as computational chemists?"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Jarvis"
       ],
       "watchItems": [
         "跟进：Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
         "跟进：Quoting Helen Toner",
-        "跟进：ChemScientistBench: can AI agents work as computational chemists?",
-        "跟进：What Heuristic Learning Leaves Behind",
-        "跟进：Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents"
+        "跟进：Jarvis",
+        "跟进：Quoting Amos Wenger",
+        "跟进：LLM Rankings"
       ],
       "sections": [
         {
@@ -83,46 +83,6 @@
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "ChemScientistBench: can AI agents work as computational chemists?",
-              "summary": "Artificial intelligence is moving from performing individual research tasks towards autonomous research. When scientists pose a question without specifying a research plan, to what extent can agents investigate it indepen?dently and draw reliable conclusions? Task success rates …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_24f249221013e550c448cd8f"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "What Heuristic Learning Leaves Behind",
-              "summary": "A rule can be cheap to execute and costly to discover. Coding agents can now run a program, investigate its failures and revise its rules in light of what they find. We study what this process of heuristic learning leaves behind. A long investigation can end in a simple reflex. …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_c5db3554071acacaa2415737"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents",
-              "summary": "Organisations run several language models and agent harnesses against the same business systems and replace them often. Each agent receives the knowledge that governs decisions in its own form, so the same case may be decided differently depending on the agent. We propose a shar…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_0718c48db27e86c96a312488"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos",
-              "summary": "Reconstructing interactive 3D workspaces and object motion from monocular videos of human manipulation offers a scalable Real2Sim bridge for robot learning. Yet hands often occlude the surfaces they grasp, and the objects and constraints that matter vary across tasks. We present…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_9d5a548b389a8c5ad2f7b493"
-              ],
-              "confidence": 92
-            },
-            {
               "title": "Datasette video advent calendar retrospective",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made th…",
               "insightLabel": "关注",
@@ -153,17 +113,13 @@
       "referencedFeedItemIds": [
         "local_6ed926aeff0aead849ace717",
         "local_0963a4acd5eb31557e473bb0",
-        "local_24f249221013e550c448cd8f",
-        "local_c5db3554071acacaa2415737",
-        "local_0718c48db27e86c96a312488",
-        "local_9d5a548b389a8c5ad2f7b493",
         "local_d6317142b0557575c9dac8ca",
         "local_398bc3061b6f9ae40fc55d76",
         "local_fa6ec22ce3bc2282f807b043",
         "local_66231fa772f823762ebc4ec6",
         "local_df22be58deff131ec1c5ba3b"
       ],
-      "generatedAt": "2026-12-31T03:46:41.581Z",
+      "generatedAt": "2026-12-31T12:18:24.488Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -174,18 +130,18 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-30",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds」、「Quoting Helen Toner」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 7 条 AI 技术信号，优先看 「Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds」、「Quoting Helen Toner」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Helen Toner",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：ChemScientistBench: can AI agents work as computational chemists?"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Jarvis"
       ],
       "watchItems": [
         "跟进：Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
         "跟进：Quoting Helen Toner",
-        "跟进：ChemScientistBench: can AI agents work as computational chemists?",
-        "跟进：What Heuristic Learning Leaves Behind",
-        "跟进：Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents"
+        "跟进：Jarvis",
+        "跟进：Quoting Amos Wenger",
+        "跟进：LLM Rankings"
       ],
       "sections": [
         {
@@ -252,46 +208,6 @@
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "ChemScientistBench: can AI agents work as computational chemists?",
-              "summary": "Artificial intelligence is moving from performing individual research tasks towards autonomous research. When scientists pose a question without specifying a research plan, to what extent can agents investigate it indepen?dently and draw reliable conclusions? Task success rates …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_24f249221013e550c448cd8f"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "What Heuristic Learning Leaves Behind",
-              "summary": "A rule can be cheap to execute and costly to discover. Coding agents can now run a program, investigate its failures and revise its rules in light of what they find. We study what this process of heuristic learning leaves behind. A long investigation can end in a simple reflex. …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_c5db3554071acacaa2415737"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents",
-              "summary": "Organisations run several language models and agent harnesses against the same business systems and replace them often. Each agent receives the knowledge that governs decisions in its own form, so the same case may be decided differently depending on the agent. We propose a shar…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_0718c48db27e86c96a312488"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos",
-              "summary": "Reconstructing interactive 3D workspaces and object motion from monocular videos of human manipulation offers a scalable Real2Sim bridge for robot learning. Yet hands often occlude the surfaces they grasp, and the objects and constraints that matter vary across tasks. We present…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_9d5a548b389a8c5ad2f7b493"
-              ],
-              "confidence": 92
-            },
-            {
               "title": "Datasette video advent calendar retrospective",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made th…",
               "insightLabel": "关注",
@@ -322,23 +238,19 @@
       "referencedFeedItemIds": [
         "local_6ed926aeff0aead849ace717",
         "local_0963a4acd5eb31557e473bb0",
-        "local_24f249221013e550c448cd8f",
-        "local_c5db3554071acacaa2415737",
-        "local_0718c48db27e86c96a312488",
-        "local_9d5a548b389a8c5ad2f7b493",
         "local_d6317142b0557575c9dac8ca",
         "local_398bc3061b6f9ae40fc55d76",
         "local_fa6ec22ce3bc2282f807b043",
         "local_66231fa772f823762ebc4ec6",
         "local_df22be58deff131ec1c5ba3b"
       ],
-      "generatedAt": "2026-12-31T03:46:41.581Z",
+      "generatedAt": "2026-12-31T12:18:24.488Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-31T03:46:41.581Z",
+  "generatedAt": "2026-12-31T12:18:24.488Z",
   "collectorName": "local-source-collector"
 }
