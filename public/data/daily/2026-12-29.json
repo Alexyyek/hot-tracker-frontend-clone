@@ -5,32 +5,19 @@
       "topicId": "ai",
       "reportDate": "2026-12-29",
       "title": "AI日报",
-      "mainLine": "今日筛出 4 条 AI 技术信号，优先看 「A Deep Dive into Privileged Critics for Agentic RL」、「AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 2 条 AI 技术信号，优先看 「AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest」、「Astryx: Building a Design System With the Community」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：A Deep Dive into Privileged Critics for Agentic RL",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LLM Rankings"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Astryx: Building a Design System With the Community"
       ],
       "watchItems": [
-        "跟进：A Deep Dive into Privileged Critics for Agentic RL",
         "跟进：AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-        "跟进：LLM Rankings",
         "跟进：Astryx: Building a Design System With the Community"
       ],
       "sections": [
         {
           "title": "Agent 与研发提效",
           "items": [
-            {
-              "title": "A Deep Dive into Privileged Critics for Agentic RL",
-              "summary": "Large language model (LLM) agents need accurate value estimates for effective and sample-efficient reinforcement learning (RL) on long-horizon tasks. Proximal Policy Optimization (PPO) relies on a critic to estimate expected returns and guide policy updates. With only a terminal…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_a47b951978b9e64be231e784"
-              ],
-              "confidence": 92
-            },
             {
               "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
               "summary": "这篇内容聚焦「Agent Skill、Harness、工具调用和自动化研发」。原文摘要显示：Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of…",
@@ -52,30 +39,13 @@
               "confidence": 78
             }
           ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_15048ccca0d50ddde32a81aa"
-              ],
-              "confidence": 92
-            }
-          ]
         }
       ],
       "referencedFeedItemIds": [
-        "local_a47b951978b9e64be231e784",
         "local_2fbd57df5ddd45af1b2da7d9",
-        "local_15048ccca0d50ddde32a81aa",
         "local_ce069ba4449a94dd095417c4"
       ],
-      "generatedAt": "2026-12-30T22:52:02.272Z",
+      "generatedAt": "2026-12-31T03:46:41.587Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -113,13 +83,13 @@
       "referencedFeedItemIds": [
         "local_ce069ba4449a94dd095417c4"
       ],
-      "generatedAt": "2026-12-30T22:52:02.272Z",
+      "generatedAt": "2026-12-31T03:46:41.587Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2026-12-30T22:52:02.272Z",
+  "generatedAt": "2026-12-31T03:46:41.587Z",
   "collectorName": "local-source-collector"
 }
