@@ -5,130 +5,29 @@
       "topicId": "ai",
       "reportDate": "2026-12-31",
       "title": "AI日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「Washington&#039;s latest encryption warning names the algorithms companies should replace first」、「Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 4 条 AI 技术信号，优先看 「Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models」、「Washington&#039;s latest encryption warning names the algorithms companies should replace first」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Washington&#039;s latest encryption warning names the algorithms companies should replace first",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：pyKMC: A modular framework for adaptive kinetic Monte Carlo"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LLM Rankings"
       ],
       "watchItems": [
+        "跟进：Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models",
         "跟进：Washington&#039;s latest encryption warning names the algorithms companies should replace first",
-        "跟进：Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
-        "跟进：pyKMC: A modular framework for adaptive kinetic Monte Carlo",
-        "跟进：A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
-        "跟进：ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?"
+        "跟进：LLM Rankings",
+        "跟进：When AI agents call, South Korea says it&#039;s OK to hang up"
       ],
       "sections": [
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "Washington&#039;s latest encryption warning names the algorithms companies should replace first",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DS…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_fa21945c28c4912c7df99e67"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
-              "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a…",
-              "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
-              "sourceFeedItemIds": [
-                "local_8f7f3db64d0df240053886bf"
-              ],
-              "confidence": 82
-            },
-            {
-              "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
-              "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) …",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_2cb969a40ff63b8c5619d397"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
-              "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds break. Here, we present…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_81eb1c3bab9a19fb4da9c114"
-              ],
-              "confidence": 86
-            }
-          ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
-              "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_45869811517c1be6953e509f"
-              ],
-              "confidence": 86
-            },
-            {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_1833000b0b499ca6a7261b2b"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
         {
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-              "summary": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on…",
+              "title": "Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models",
+              "summary": "Grasp candidate generation by geometry-based methods, which decompose an object into primitive shapes and sample grasps on them, has been replaced by learning-based methods that take a raw point cloud and output grasp candidates. We ask whether this replacement reflects a lack o…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_dc3f126ccd8eb7cafd6c5665"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Video-as-Code: Compressing Videos into Executable Scene Programs",
-              "summary": "Computer graphics can render an entire video from a compact description of a moving scene. Recent advances in large language models (LLMs) enable coding agents to interpret visual scenes and generate code to recreate them. What if we used code to compress video? We present Video…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_d666d9ea662c7cbe5a091914"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-              "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_546c86c2de74eea0b8eb181a"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
-              "summary": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_71c3937257f8097376df63b6"
+                "local_886fa65be39ee16ab8763002"
               ],
               "confidence": 92
             },
@@ -143,22 +42,45 @@
               "confidence": 86
             }
           ]
+        },
+        {
+          "title": "行业与公司",
+          "items": [
+            {
+              "title": "Washington&#039;s latest encryption warning names the algorithms companies should replace first",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DS…",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_fa21945c28c4912c7df99e67"
+              ],
+              "confidence": 92
+            }
+          ]
+        },
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_1833000b0b499ca6a7261b2b"
+              ],
+              "confidence": 92
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
+        "local_886fa65be39ee16ab8763002",
         "local_fa21945c28c4912c7df99e67",
-        "local_8f7f3db64d0df240053886bf",
-        "local_2cb969a40ff63b8c5619d397",
-        "local_81eb1c3bab9a19fb4da9c114",
-        "local_45869811517c1be6953e509f",
         "local_1833000b0b499ca6a7261b2b",
-        "local_dc3f126ccd8eb7cafd6c5665",
-        "local_d666d9ea662c7cbe5a091914",
-        "local_546c86c2de74eea0b8eb181a",
-        "local_71c3937257f8097376df63b6",
         "local_4fd0ff792794ed4c86bb72d7"
       ],
-      "generatedAt": "2027-01-01T01:44:35.298Z",
+      "generatedAt": "2027-01-01T09:46:47.187Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -169,130 +91,29 @@
       "topicId": "big-tech-daily",
       "reportDate": "2026-12-31",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「Washington&#039;s latest encryption warning names the algorithms companies should replace first」、「Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 4 条 AI 技术信号，优先看 「Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models」、「Washington&#039;s latest encryption warning names the algorithms companies should replace first」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Washington&#039;s latest encryption warning names the algorithms companies should replace first",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：pyKMC: A modular framework for adaptive kinetic Monte Carlo"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：LLM Rankings"
       ],
       "watchItems": [
+        "跟进：Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models",
         "跟进：Washington&#039;s latest encryption warning names the algorithms companies should replace first",
-        "跟进：Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
-        "跟进：pyKMC: A modular framework for adaptive kinetic Monte Carlo",
-        "跟进：A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
-        "跟进：ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?"
+        "跟进：LLM Rankings",
+        "跟进：When AI agents call, South Korea says it&#039;s OK to hang up"
       ],
       "sections": [
-        {
-          "title": "行业与公司",
-          "items": [
-            {
-              "title": "Washington&#039;s latest encryption warning names the algorithms companies should replace first",
-              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DS…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_fa21945c28c4912c7df99e67"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
-              "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a…",
-              "insightLabel": "关注",
-              "insightText": "重点看数据采集、链路诊断、排序指标和线上一致性校验，判断是否可迁移到地址 Agent 自进化架构。",
-              "sourceFeedItemIds": [
-                "local_8f7f3db64d0df240053886bf"
-              ],
-              "confidence": 82
-            },
-            {
-              "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
-              "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) …",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_2cb969a40ff63b8c5619d397"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
-              "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds break. Here, we present…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_81eb1c3bab9a19fb4da9c114"
-              ],
-              "confidence": 86
-            }
-          ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
-              "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_45869811517c1be6953e509f"
-              ],
-              "confidence": 86
-            },
-            {
-              "title": "LLM Rankings",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_1833000b0b499ca6a7261b2b"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
         {
           "title": "Agent 与研发提效",
           "items": [
             {
-              "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-              "summary": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on…",
+              "title": "Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models",
+              "summary": "Grasp candidate generation by geometry-based methods, which decompose an object into primitive shapes and sample grasps on them, has been replaced by learning-based methods that take a raw point cloud and output grasp candidates. We ask whether this replacement reflects a lack o…",
               "insightLabel": "关注",
               "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
               "sourceFeedItemIds": [
-                "local_dc3f126ccd8eb7cafd6c5665"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Video-as-Code: Compressing Videos into Executable Scene Programs",
-              "summary": "Computer graphics can render an entire video from a compact description of a moving scene. Recent advances in large language models (LLMs) enable coding agents to interpret visual scenes and generate code to recreate them. What if we used code to compress video? We present Video…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_d666d9ea662c7cbe5a091914"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-              "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent…",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_546c86c2de74eea0b8eb181a"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
-              "summary": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new …",
-              "insightLabel": "关注",
-              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
-              "sourceFeedItemIds": [
-                "local_71c3937257f8097376df63b6"
+                "local_886fa65be39ee16ab8763002"
               ],
               "confidence": 92
             },
@@ -307,28 +128,51 @@
               "confidence": 86
             }
           ]
+        },
+        {
+          "title": "行业与公司",
+          "items": [
+            {
+              "title": "Washington&#039;s latest encryption warning names the algorithms companies should replace first",
+              "summary": "这篇内容聚焦「AI 技术演进和可复用工程实践」。原文摘要显示：Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DS…",
+              "insightLabel": "关注",
+              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
+              "sourceFeedItemIds": [
+                "local_fa21945c28c4912c7df99e67"
+              ],
+              "confidence": 92
+            }
+          ]
+        },
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_1833000b0b499ca6a7261b2b"
+              ],
+              "confidence": 92
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
+        "local_886fa65be39ee16ab8763002",
         "local_fa21945c28c4912c7df99e67",
-        "local_8f7f3db64d0df240053886bf",
-        "local_2cb969a40ff63b8c5619d397",
-        "local_81eb1c3bab9a19fb4da9c114",
-        "local_45869811517c1be6953e509f",
         "local_1833000b0b499ca6a7261b2b",
-        "local_dc3f126ccd8eb7cafd6c5665",
-        "local_d666d9ea662c7cbe5a091914",
-        "local_546c86c2de74eea0b8eb181a",
-        "local_71c3937257f8097376df63b6",
         "local_4fd0ff792794ed4c86bb72d7"
       ],
-      "generatedAt": "2027-01-01T01:44:35.298Z",
+      "generatedAt": "2027-01-01T09:46:47.187Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2027-01-01T01:44:35.299Z",
+  "generatedAt": "2027-01-01T09:46:47.187Z",
   "collectorName": "local-source-collector"
 }
