@@ -5,18 +5,18 @@
       "topicId": "ai",
       "reportDate": "2027-01-01",
       "title": "AI日报",
-      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「Anthropic discloses a second Claude data leak involving fraud detection vendor Sift」、「Quoting Ben Collins」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「Anthropic discloses a second Claude data leak involving fraud detection vendor Sift」、「Quoting Ben Collins」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Ben Collins",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：MatDuet: Agentic Procedural Material Extraction from Generative Video Models"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations"
       ],
       "watchItems": [
         "跟进：Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
         "跟进：Quoting Ben Collins",
+        "跟进：Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
         "跟进：MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
-        "跟进：ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
-        "跟进：Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs"
+        "跟进：ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting"
       ],
       "sections": [
         {
@@ -41,6 +41,61 @@
                 "local_527041d85443a11a7bb18e85"
               ],
               "confidence": 74
+            }
+          ]
+        },
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+              "summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies un…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_be37b85263cb959b10506c83"
+              ],
+              "confidence": 86
+            },
+            {
+              "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+              "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, wherea…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_d4ed938de0a105f148c02a8f"
+              ],
+              "confidence": 86
+            },
+            {
+              "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+              "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppr…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_d1336f910919f93f56be2b71"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_b08c2d86954382fa1198b306"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Grok 5 and River-1-Base",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Te…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_1edce7ea337748460aa6424d"
+              ],
+              "confidence": 92
             }
           ]
         },
@@ -88,66 +143,22 @@
               "confidence": 92
             }
           ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
-              "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, wherea…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_d4ed938de0a105f148c02a8f"
-              ],
-              "confidence": 86
-            },
-            {
-              "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
-              "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppr…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_d1336f910919f93f56be2b71"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
-              "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Object…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_8f1bf95bcae30117c5ddb98d"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Grok 5 and River-1-Base",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Te…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_1edce7ea337748460aa6424d"
-              ],
-              "confidence": 92
-            }
-          ]
         }
       ],
       "referencedFeedItemIds": [
         "local_4c87f3b2391ded1084ffab89",
         "local_527041d85443a11a7bb18e85",
+        "local_be37b85263cb959b10506c83",
         "local_36fe8a0cb093613ec6ccf81a",
         "local_d4ed938de0a105f148c02a8f",
         "local_d1336f910919f93f56be2b71",
-        "local_8f1bf95bcae30117c5ddb98d",
+        "local_b08c2d86954382fa1198b306",
         "local_1edce7ea337748460aa6424d",
         "local_75aa7289e59c46b75aee528d",
         "local_879047117b8f1f7e34f0cf09",
         "local_635e2359d9134d4f8a37eb0a"
       ],
-      "generatedAt": "2027-01-02T00:12:44.913Z",
+      "generatedAt": "2027-01-02T06:06:43.432Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -158,18 +169,18 @@
       "topicId": "big-tech-daily",
       "reportDate": "2027-01-01",
       "title": "大厂 AI 日报",
-      "mainLine": "今日筛出 10 条 AI 技术信号，优先看 「Anthropic discloses a second Claude data leak involving fraud detection vendor Sift」、「Quoting Ben Collins」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
+      "mainLine": "今日筛出 11 条 AI 技术信号，优先看 「Anthropic discloses a second Claude data leak involving fraud detection vendor Sift」、「Quoting Ben Collins」。脉络集中在大模型训练/推理、Agent Skill、Auto-Research/Harness 与可复制工程实践。",
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Ben Collins",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：MatDuet: Agentic Procedural Material Extraction from Generative Video Models"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations"
       ],
       "watchItems": [
         "跟进：Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
         "跟进：Quoting Ben Collins",
+        "跟进：Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
         "跟进：MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
-        "跟进：ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
-        "跟进：Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs"
+        "跟进：ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting"
       ],
       "sections": [
         {
@@ -194,6 +205,61 @@
                 "local_527041d85443a11a7bb18e85"
               ],
               "confidence": 74
+            }
+          ]
+        },
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+              "summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies un…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_be37b85263cb959b10506c83"
+              ],
+              "confidence": 86
+            },
+            {
+              "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+              "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, wherea…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_d4ed938de0a105f148c02a8f"
+              ],
+              "confidence": 86
+            },
+            {
+              "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+              "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppr…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_d1336f910919f93f56be2b71"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "LLM Rankings",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：LLM rankings and AI leaderboard by real-world usage, ranked by tokens processed through the OpenRouter API. See which AI models developers actually use.",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_b08c2d86954382fa1198b306"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Grok 5 and River-1-Base",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Te…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_1edce7ea337748460aa6424d"
+              ],
+              "confidence": 92
             }
           ]
         },
@@ -241,72 +307,28 @@
               "confidence": 92
             }
           ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
-              "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, wherea…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_d4ed938de0a105f148c02a8f"
-              ],
-              "confidence": 86
-            },
-            {
-              "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
-              "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppr…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_d1336f910919f93f56be2b71"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
-              "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Object…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_8f1bf95bcae30117c5ddb98d"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Grok 5 and River-1-Base",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Te…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_1edce7ea337748460aa6424d"
-              ],
-              "confidence": 92
-            }
-          ]
         }
       ],
       "referencedFeedItemIds": [
         "local_4c87f3b2391ded1084ffab89",
         "local_527041d85443a11a7bb18e85",
+        "local_be37b85263cb959b10506c83",
         "local_36fe8a0cb093613ec6ccf81a",
         "local_d4ed938de0a105f148c02a8f",
         "local_d1336f910919f93f56be2b71",
-        "local_8f1bf95bcae30117c5ddb98d",
+        "local_b08c2d86954382fa1198b306",
         "local_1edce7ea337748460aa6424d",
         "local_75aa7289e59c46b75aee528d",
         "local_879047117b8f1f7e34f0cf09",
         "local_635e2359d9134d4f8a37eb0a"
       ],
-      "generatedAt": "2027-01-02T00:12:44.914Z",
+      "generatedAt": "2027-01-02T06:06:43.432Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2027-01-02T00:12:44.914Z",
+  "generatedAt": "2027-01-02T06:06:43.433Z",
   "collectorName": "local-source-collector"
 }
