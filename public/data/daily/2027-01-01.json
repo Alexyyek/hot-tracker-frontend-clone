@@ -9,14 +9,14 @@
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Ben Collins",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：MatDuet: Agentic Procedural Material Extraction from Generative Video Models"
       ],
       "watchItems": [
         "跟进：Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
         "跟进：Quoting Ben Collins",
-        "跟进：ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-        "跟进：PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
-        "跟进：Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter"
+        "跟进：MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+        "跟进：ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+        "跟进：Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs"
       ],
       "sections": [
         {
@@ -41,67 +41,22 @@
                 "local_527041d85443a11a7bb18e85"
               ],
               "confidence": 74
-            },
-            {
-              "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-              "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vu…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_45218ff1e05dd8d41f30a0bd"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
-              "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps …",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_1b997d9b1ee53db125afff58"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
-              "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-c…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_6d843645cf8e53d676a4f019"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
-              "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. …",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_8a82cf8449c8681983969172"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Grok 5 and River-1-Base",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Te…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_1edce7ea337748460aa6424d"
-              ],
-              "confidence": 92
             }
           ]
         },
         {
           "title": "Agent 与研发提效",
           "items": [
+            {
+              "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+              "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitt…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_36fe8a0cb093613ec6ccf81a"
+              ],
+              "confidence": 92
+            },
             {
               "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
               "summary": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on gras…",
@@ -133,21 +88,66 @@
               "confidence": 92
             }
           ]
+        },
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+              "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, wherea…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_d4ed938de0a105f148c02a8f"
+              ],
+              "confidence": 86
+            },
+            {
+              "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+              "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppr…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_d1336f910919f93f56be2b71"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+              "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Object…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_8f1bf95bcae30117c5ddb98d"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Grok 5 and River-1-Base",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Te…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_1edce7ea337748460aa6424d"
+              ],
+              "confidence": 92
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
         "local_4c87f3b2391ded1084ffab89",
         "local_527041d85443a11a7bb18e85",
-        "local_45218ff1e05dd8d41f30a0bd",
-        "local_6d843645cf8e53d676a4f019",
-        "local_1b997d9b1ee53db125afff58",
-        "local_8a82cf8449c8681983969172",
+        "local_36fe8a0cb093613ec6ccf81a",
+        "local_d4ed938de0a105f148c02a8f",
+        "local_d1336f910919f93f56be2b71",
+        "local_8f1bf95bcae30117c5ddb98d",
         "local_1edce7ea337748460aa6424d",
         "local_75aa7289e59c46b75aee528d",
         "local_879047117b8f1f7e34f0cf09",
         "local_635e2359d9134d4f8a37eb0a"
       ],
-      "generatedAt": "2027-01-01T18:14:49.091Z",
+      "generatedAt": "2027-01-02T00:12:44.913Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
@@ -162,14 +162,14 @@
       "actionItems": [
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
         "评估是否可沉淀到团队 AI Native / Agent 自进化链路：Quoting Ben Collins",
-        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks"
+        "评估是否可沉淀到团队 AI Native / Agent 自进化链路：MatDuet: Agentic Procedural Material Extraction from Generative Video Models"
       ],
       "watchItems": [
         "跟进：Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
         "跟进：Quoting Ben Collins",
-        "跟进：ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-        "跟进：PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
-        "跟进：Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter"
+        "跟进：MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+        "跟进：ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+        "跟进：Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs"
       ],
       "sections": [
         {
@@ -194,67 +194,22 @@
                 "local_527041d85443a11a7bb18e85"
               ],
               "confidence": 74
-            },
-            {
-              "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-              "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vu…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_45218ff1e05dd8d41f30a0bd"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
-              "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps …",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_1b997d9b1ee53db125afff58"
-              ],
-              "confidence": 92
-            }
-          ]
-        },
-        {
-          "title": "模型与基础设施",
-          "items": [
-            {
-              "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
-              "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-c…",
-              "insightLabel": "关注",
-              "insightText": "先快速判断它是否包含可复用方法、架构或工程经验，再决定是否进入日报深读。",
-              "sourceFeedItemIds": [
-                "local_6d843645cf8e53d676a4f019"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
-              "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. …",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_8a82cf8449c8681983969172"
-              ],
-              "confidence": 92
-            },
-            {
-              "title": "Grok 5 and River-1-Base",
-              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Te…",
-              "insightLabel": "关注",
-              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
-              "sourceFeedItemIds": [
-                "local_1edce7ea337748460aa6424d"
-              ],
-              "confidence": 92
             }
           ]
         },
         {
           "title": "Agent 与研发提效",
           "items": [
+            {
+              "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+              "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitt…",
+              "insightLabel": "关注",
+              "insightText": "重点看任务拆分、工具编排、验证闭环和可复用工程抽象，判断能否迁移到 Auto-Research / Agent Coding 链路。",
+              "sourceFeedItemIds": [
+                "local_36fe8a0cb093613ec6ccf81a"
+              ],
+              "confidence": 92
+            },
             {
               "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
               "summary": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on gras…",
@@ -286,27 +241,72 @@
               "confidence": 92
             }
           ]
+        },
+        {
+          "title": "模型与基础设施",
+          "items": [
+            {
+              "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+              "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, wherea…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_d4ed938de0a105f148c02a8f"
+              ],
+              "confidence": 86
+            },
+            {
+              "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+              "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppr…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_d1336f910919f93f56be2b71"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+              "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Object…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_8f1bf95bcae30117c5ddb98d"
+              ],
+              "confidence": 92
+            },
+            {
+              "title": "Grok 5 and River-1-Base",
+              "summary": "这篇内容聚焦「大模型训练、推理、RAG、后训练或评测」。原文摘要显示：It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Te…",
+              "insightLabel": "关注",
+              "insightText": "关注数据、训练、推理、RAG 或评测设计，评估是否能沉淀到轨迹/地址大模型架构。",
+              "sourceFeedItemIds": [
+                "local_1edce7ea337748460aa6424d"
+              ],
+              "confidence": 92
+            }
+          ]
         }
       ],
       "referencedFeedItemIds": [
         "local_4c87f3b2391ded1084ffab89",
         "local_527041d85443a11a7bb18e85",
-        "local_45218ff1e05dd8d41f30a0bd",
-        "local_6d843645cf8e53d676a4f019",
-        "local_1b997d9b1ee53db125afff58",
-        "local_8a82cf8449c8681983969172",
+        "local_36fe8a0cb093613ec6ccf81a",
+        "local_d4ed938de0a105f148c02a8f",
+        "local_d1336f910919f93f56be2b71",
+        "local_8f1bf95bcae30117c5ddb98d",
         "local_1edce7ea337748460aa6424d",
         "local_75aa7289e59c46b75aee528d",
         "local_879047117b8f1f7e34f0cf09",
         "local_635e2359d9134d4f8a37eb0a"
       ],
-      "generatedAt": "2027-01-01T18:14:49.091Z",
+      "generatedAt": "2027-01-02T00:12:44.914Z",
       "model": "local-source-collector",
       "raw": {
         "generatedBy": "local-source-collector"
       }
     }
   ],
-  "generatedAt": "2027-01-01T18:14:49.092Z",
+  "generatedAt": "2027-01-02T00:12:44.914Z",
   "collectorName": "local-source-collector"
 }
